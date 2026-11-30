@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presseschau · 2026/11/30（週一）</title>
+<style>
+:root { --bg:#f7f6f2; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --line:#e4e2dc; --accent:#8a2b1f; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#17171a; --card:#222226; --ink:#ececee; --muted:#a0a0a8; --line:#34343a; --accent:#e08a6f; }
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:110px; }
+body { margin:0; background:var(--bg); color:var(--ink);
+  font:16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+a { color:inherit; }
+header { padding:28px 20px 14px; max-width:1180px; margin:0 auto; }
+header h1 { margin:0; font:700 30px/1.15 Georgia, "Times New Roman", serif; letter-spacing:-.01em; }
+header h1 small { font:500 16px/1 inherit; color:var(--muted); margin-left:8px; font-family:inherit; }
+.date { margin-top:6px; color:var(--muted); }
+.date b { color:var(--ink); font-weight:600; }
+.bar { position:sticky; top:0; z-index:5; background:color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+.bar-in { max-width:1180px; margin:0 auto; padding:8px 20px; display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; }
+.chips, .toggles { display:flex; flex-wrap:wrap; gap:6px; }
+.chip, .tog { border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px;
+  padding:4px 11px; font:600 13px/1.4 inherit; cursor:pointer; }
+.chip[aria-pressed="true"] { background:var(--c); border-color:var(--c); color:#fff; }
+.chip[aria-pressed="false"] { opacity:.55; text-decoration:line-through; }
+.tog[aria-pressed="true"] { background:var(--ink); color:var(--bg); border-color:var(--ink); }
+nav { display:flex; gap:4px 14px; flex-wrap:wrap; font-size:14px; width:100%; }
+nav a { text-decoration:none; color:var(--muted); }
+nav a:hover { color:var(--accent); }
+main { max-width:1180px; margin:0 auto; padding:6px 20px 40px; }
+section { margin-top:30px; }
+h2 { font:700 22px/1.3 inherit; margin:0 0 12px; padding-bottom:6px; border-bottom:2px solid var(--ink); }
+h2 span { font:italic 400 17px/1 Georgia, serif; color:var(--muted); margin-left:6px; }
+.hint { color:var(--muted); font-size:14px; margin:-4px 0 12px; }
+.cols { display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:16px; }
+.colhead { margin:0 0 8px; font:700 15px/1.3 inherit; color:var(--c); border-bottom:1px solid var(--line); padding-bottom:4px; }
+.col .item { margin-bottom:10px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(320px, 1fr)); gap:12px; }
+.item { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:11px 13px; }
+.meta { display:flex; gap:8px; align-items:center; font-size:12px; color:var(--muted); margin-bottom:3px; }
+.badge { background:var(--c); color:#fff; border-radius:4px; padding:1px 6px; font-weight:700; letter-spacing:.02em; font-size:11px; }
+.item h3 { margin:0; font:600 16.5px/1.38 Georgia, "Times New Roman", serif; }
+.item h3 a { text-decoration:none; }
+.item h3 a:hover { text-decoration:underline; color:var(--accent); }
+.zh-title { margin:3px 0 0; font-size:15px; color:var(--ink); opacity:.82; }
+.teaser { margin:6px 0 0; font-size:14px; color:var(--muted); }
+.teaser.zh { margin-top:3px; }
+.clusters { display:grid; grid-template-columns:repeat(auto-fill, minmax(340px, 1fr)); gap:14px; }
+.cluster { border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; padding:10px 12px; background:var(--card); }
+.clhead { display:flex; justify-content:space-between; gap:8px; margin-bottom:6px; }
+.clhead strong { font:600 15px/1.3 Georgia, serif; }
+.count { font-size:12px; color:var(--muted); white-space:nowrap; }
+.item.compact { border:0; border-top:1px dashed var(--line); border-radius:0; padding:7px 0 4px; background:none; }
+.item.compact h3 { font-size:15px; }
+.item.compact .zh-title { font-size:14px; }
+body.no-zh .zh { display:none; }
+body.no-teaser .teaser { display:none; }
+[hidden] { display:none !important; }
+footer { max-width:1180px; margin:0 auto; padding:16px 20px 40px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); }
+footer table { border-collapse:collapse; margin-top:8px; }
+footer th { text-align:left; padding:3px 12px 3px 0; vertical-align:top; color:var(--ink); }
+footer td { padding:3px 0; }
+footer td span { display:inline-block; margin:0 10px 2px 0; }
+.ok { color:#2c7a57; } .bad { color:#c0392b; font-weight:600; }
+.empty { color:var(--muted); }
+@media (max-width:600px) {
+  header h1 { font-size:25px; }
+  .grid, .cols, .clusters { grid-template-columns:1fr; }
+  html { scroll-padding-top:130px; }
+  nav { flex-wrap:nowrap; overflow-x:auto; white-space:nowrap; padding-bottom:2px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Presseschau<small>德國報紙每日導覽</small></h1>
+  <div class="date"><b>2026/11/30（週一）</b> · <span lang="de">Montag, 30. November 2026</span> · 更新於 11:30（台灣時間） · <a href="../archiv/">存檔 Archiv</a></div>
+</header>
+<div class="bar"><div class="bar-in">
+  <div class="chips" aria-label="報紙篩選"><button class="chip" data-chip="faz" style="--c:#33598f" aria-pressed="true">FAZ</button><button class="chip" data-chip="sz" style="--c:#2c7a57" aria-pressed="true">SZ</button><button class="chip" data-chip="zeit" style="--c:#6a4c9c" aria-pressed="true">ZEIT</button><button class="chip" data-chip="spiegel" style="--c:#b8432f" aria-pressed="true">SPIEGEL</button><button class="chip" data-chip="focus" style="--c:#c06f00" aria-pressed="true">FOCUS</button></div>
+  <div class="toggles">
+    <button class="tog" id="t-zh" aria-pressed="true" hidden>中文</button>
+    <button class="tog" id="t-teaser" aria-pressed="true">導言 Teaser</button>
+  </div>
+  <nav><a href="#top">頭條 Top</a><a href="#gemeinsam">多報共同 Gemeinsam</a><a href="#politik">德國政治</a><a href="#ausland">國際</a><a href="#wirtschaft">經濟</a><a href="#kultur">文化・藝文</a><a href="#wissen">科學・教育</a><a href="#gesellschaft">社會</a></nav>
+</div></div>
+<main>
+<section id="top"><h2>今日頭條 <span>Die Top-Meldungen</span></h2><div class="cols"><div class="col" data-p="faz"><h3 class="colhead" style="--c:#33598f">Frankfurter Allgemeine Zeitung</h3><article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>06:29</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-pedro-sanchez-scheitert-die-rechten-uebernehmen-201728773.html" target="_blank" rel="noopener">Wahl in Spanien: Die Linke verliert ihre letzte Bastion in Europa</a></h3>
+<p class="teaser" lang="de">Nach acht Jahren lösen die spanischen Konservativen den sozialistischen Ministerpräsidenten Pedro Sánchez ab. Um regieren zu können, brauchen sie die Rechtspopulisten von Vox.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>06:08</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-rechtes-lager-aus-pp-und-vox-siegt-accg-201728153.html" target="_blank" rel="noopener">Wahl in Spanien: Rechtes Lager aus PP und Vox siegt</a></h3>
+<p class="teaser" lang="de">Bei der Parlamentswahl in Spanien geben historisch viele Menschen ihre Stimmen ab. Die Spanier stimmen für einen Regierungswechsel.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>03:41</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/cop31-gescheitert-rwe-haelt-an-erneuerbaren-fest-setzt-in-den-usa-auf-gas-201715256.html" target="_blank" rel="noopener">Klimaschutz: Kommt jetzt die Renaissance von Öl und Gas?</a></h3>
+<p class="teaser" lang="de">Nach dem Scheitern der Klimakonferenz beteuern große Energiekonzerne, an ihren Ausbauplänen für Erneuerbare und Netze festzuhalten. Doch das Signal, dass Fossile allmählich teurer werden, hat einen weiteren Knacks bekommen.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>02:39</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-arbeitsminister-schweitzer-verteidigt-sein-rentenkonzept-faz-110093143.html" target="_blank" rel="noopener">Deutschland Liveblog: Arbeitsminister Schweitzer verteidigt sein Rentenkonzept</a></h3>
+<p class="teaser" lang="de">Minister sieht Vorschlag als Kompromiss und Grundlage für „Zusammenwachsen der Koalition“ +++ Frei greift Schweitzers Rentenkonzept an: „Das ist nicht akzeptabel“ +++ Dobrindt warnt vor „Schattenfront“ in Deutschland +++ alle Entwicklungen im Liveblog</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>04:19</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/sport/mehr-sport/jawochir-sindarow-gewinnt-fuenftes-duell-bei-schach-wm-gegen-gukesh-201728631.html" target="_blank" rel="noopener">Fünftes Duell: Herausforderer nutzt Fehler des Weltmeisters bei Schach-WM</a></h3>
+<p class="teaser" lang="de">Nach vier Remis bei der Schach-Weltmeisterschaft gelingt Jawochir Sindarow der erste Sieg. Der Usbeke profitiert von einem Fehler des Titelverteidigers Gukesh Dommaraju in Zeitnot.</p>
+</article></div><div class="col" data-p="sz"><h3 class="colhead" style="--c:#2c7a57">Süddeutsche Zeitung</h3><article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>08:48</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/spanien-parlamentswahl-alberto-nunez-feijoo-pedro-sanchez-vox-li.3585470" target="_blank" rel="noopener">Spanien: Konservative und Rechte gewinnen Parlamentswahl in Spanien</a></h3>
+<p class="teaser" lang="de">Spanien rückt nach rechts. Der Chef der konservativen Volkspartei PP, Alberto Núñez Feijóo, wird den seit 2018 regierenden Sozialisten Pedro Sánchez als Premier ablösen. Der Preis dafür ist ein Bündnis mit den Rechtspopulisten der Partei Vox.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>06:07</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/wahl-spanien-pedro-sanchez-li.3588093" target="_blank" rel="noopener">Spanien: Rechtsbündnis gewinnt Parlamentswahl</a></h3>
+<p class="teaser" lang="de">87 Prozent der Stimmen sind ausgezählt. Ministerpräsident Pedro Sánchez und seine sozialistische Partei verlieren demnach die Mehrheit.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>04:16</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/sport/schach-wm-partie-5-gukesh-dommaraju-javokhir-sindarov-niederlage-li.3588127" target="_blank" rel="noopener">Schach-WM: Ein fataler Damentausch entscheidet die fünfte Partie</a></h3>
+<p class="teaser" lang="de">Der erste Sieg bei der Schach-WM: Herausforderer Javokhir Sindarov schlägt nach zuvor vier Unentschieden Weltmeister Gukesh Dommaraju, dem ein schwerer Patzer unterläuft.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>00:37</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/landtagswahlen-deutschland-sachsen-anhalt-spd-protest-bundestag-fraktion-li.3540501" target="_blank" rel="noopener">Newsblog zu den Landtagswahlen: SPD-Bundestagsfraktion plant Anti-AfD-Protest in Magdeburg</a></h3>
+<p class="teaser" lang="de">Die Abgeordneten wollen zum 8. Dezember mit Bussen nach Sachsen-Anhalt reisen. An dem Tag will sich AfD-Mann Ulrich Siegmund zum Ministerpräsidenten wählen lassen.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>29.11. 22:35</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/medien/hbo-weihnachtsmarkt-streamingdienste-praterinsel-polizei-li.3585249" target="_blank" rel="noopener">Merchandising: Daran kann nur Voldemort schuld sein</a></h3>
+<p class="teaser" lang="de">In München zeigt sich der erste Harry-Potter-Weihnachtsmarkt der Welt als das, was er ist: eine fatale Idee der Todesser-Unterhaltungsbranche.</p>
+</article></div><div class="col" data-p="zeit"><h3 class="colhead" style="--c:#6a4c9c">DIE ZEIT / ZEIT ONLINE</h3><article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>11:19</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/news/2026-11/30/bus-stuerzt-in-hamburger-kanal" target="_blank" rel="noopener">Bis unters Dach im Wasser: Bus stürzt in Hamburger Kanal</a></h3>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>11:18</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/news/2026-11/30/mehrere-verletzte-bei-brand-in-studentenwohnheim" target="_blank" rel="noopener">Großeinsatz der Feuerwehr: Mehrere Verletzte bei Brand in Studentenwohnheim</a></h3>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>11:16</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/news/2026-11/30/israel-billigt-entsendung-einer-friedenstruppe-nach-gaza" target="_blank" rel="noopener">Gaza-Krieg: Israel billigt Entsendung einer Friedenstruppe nach Gaza</a></h3>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>11:15</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/news/2026-11/30/mit-musik-und-vertrauen-zum-lehrkraeftepreis" target="_blank" rel="noopener">Ausgezeichnete Lehrkraft: Mit Musik und Vertrauen zum Lehrkräftepreis</a></h3>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>11:15</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/news/2026-11/30/deutscher-lehrkraeftepreis-will-lehrerberuf-staerken" target="_blank" rel="noopener">Auszeichnung: Deutscher Lehrkräftepreis will Lehrerberuf stärken</a></h3>
+</article></div><div class="col" data-p="spiegel"><h3 class="colhead" style="--c:#b8432f">DER SPIEGEL</h3><article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>08:04</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/spanien-wahl-im-liveticker-verliert-pedro-sanchez-sein-amt-a-0a7336c9-24b5-4ff5-9630-bfa34f995123#ref=rss" target="_blank" rel="noopener">Spanien-Wahl: Alberto Núñez Feijóo gewinnt, Pedro Sánchez abgewählt – die vier Lehren</a></h3>
+<p class="teaser" lang="de">In Spanien triumphiert das rechte Lager, es profitierte vom Feindbild Sánchez. Künftig regiert wohl der Konservative Alberto Núñez Feijóo, er muss die Rechtsradikalen von Vox in Schach halten. Die vier Erkenntnisse zum Wahltag.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>05:14</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/afd-fdp-gibt-brandmauer-bei-abstimmungen-auf-a-edb734c1-17e0-4bb3-af14-b553584306ab#ref=rss" target="_blank" rel="noopener">AfD: FDP gibt Brandmauer bei Abstimmungen auf</a></h3>
+<p class="teaser" lang="de">Die FDP darf ihre Vorhaben künftig auch mit Stimmen der AfD durchsetzen. Direkte Zusammenarbeit soll es aber weiterhin nicht geben.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>04:41</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/wahl-in-sachsen-anhalt-spd-linke-und-gruene-planen-offenbar-protest-gegen-siegmund-wahl-in-magdeburg-a-ce292371-8e9e-440c-a98e-d882c78c0056#ref=rss" target="_blank" rel="noopener">Wahl in Sachsen-Anhalt: SPD, Linke und Grüne planen offenbar Protest gegen Siegmund-Wahl in Magdeburg</a></h3>
+<p class="teaser" lang="de">Die mögliche Wahl eines AfD-Politikers zum Ministerpräsidenten wird wohl von Protesten mehrerer Bundestagsfraktionen begleitet. SPD, Grüne und Linke fahren einem Bericht zufolge am 8. Dezember nach Magdeburg.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>02:43</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/bundeswehr-was-bringt-der-fragebogen-fuer-den-neuen-wehrdienst-wirklich-a-298fb26a-575c-410f-92d4-cb034832ba42#ref=rss" target="_blank" rel="noopener">Bundeswehr: Was bringt der Fragebogen für den neuen Wehrdienst wirklich?</a></h3>
+<p class="teaser" lang="de">Die Bundeswehr meldet Rekord-Neueinstellungen. Doch die 560.000 Briefe an 18-Jährige haben nur einen Bruchteil dazu beigetragen. Die Zwischenbilanz in Zahlen.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>29.11. 20:49</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wirtschaft/silicon-valley-diese-elite-moechte-die-zukunft-gestalten-aber-nicht-indem-sie-sie-besser-macht-a-aa4af0b5-7385-457c-99c7-e30ad976f001#ref=rss" target="_blank" rel="noopener">US-Tech-Oligarchen: Wie gekränkte Männlichkeit den Rechtsruck im Silicon Valley antreibt</a></h3>
+<p class="teaser" lang="de">Der Stanford-Professor Adrian Daub führt den Rechtsruck im Silicon Valley vor allem auf eins zurück – die gekränkte Männlichkeit seiner Anführer. Er sagt: Wir lassen uns von ein paar Nerds die Welt vernichten.</p>
+</article></div><div class="col" data-p="focus"><h3 class="colhead" style="--c:#c06f00">FOCUS online</h3><article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>05:55</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/ausland/rechtsbuendnis-in-spanien-laut-prognosen-vorn_56d825bd-0377-4ea0-9eaf-245c87674f23.html" target="_blank" rel="noopener">Rechte triumphieren - historischer Machtwechsel in Spanien</a></h3>
+<p class="teaser" lang="de">Machtwechsel in Spanien: Ein Rechtsbündnis hat die vorgezogene Parlamentswahl in der viertgrößten EU-Volkswirtschaft klar gewonnen – und den linken Ministerpräsidenten Pedro Sánchez nach achteinhalb Jahren an der Macht gestürzt.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>05:29</time></div>
+<h3 lang="de"><a href="https://www.focus.de/kultur/stars/koeln-50667-star-pia-tillmann-wird-wieder-mama-eine-horrorschwangerschaft_38d0c2c6-a1ea-4a12-bacb-8557f4ec37be.html" target="_blank" rel="noopener">„Köln 50667“-Star Pia Tillmann wird wieder Mama: „Eine Horrorschwangerschaft“</a></h3>
+<p class="teaser" lang="de">Pia Tillmann und Zico Banach erwarten wieder Nachwuchs – die Freude ist riesig. Doch die Schwangerschaft macht der Schauspielerin derzeit schwer zu schaffen. Seit Wochen kämpft sie mit anhaltender Übelkeit.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>05:16</time></div>
+<h3 lang="de"><a href="https://www.focus.de/sport/fussball/koelner-profi-weint-im-interview-um-verstorbenen-mitspieler_829b2937-9537-4719-916c-65d8500a9425.html" target="_blank" rel="noopener">Kölner Profi weint im Interview um verstorbenen Mitspieler</a></h3>
+<p class="teaser" lang="de">Nach dem 4:1-Derbyerfolg von Viktoria Köln in der 3. Liga gedenkt Tobias Eisenhuth nach seinem tollen Tor unter Tränen dem verstorbenen Ex-Mitspieler Agy Diawusie.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>04:52</time></div>
+<h3 lang="de"><a href="https://www.focus.de/kultur/stars/vanessa-borck-und-lara-denona-haben-heimlich-geheiratet-schon-vor-monaten_6d9dfaed-a705-4749-a568-08dd10b4106e.html" target="_blank" rel="noopener">Vanessa Borck und Lara Denona haben heimlich geheiratet – schon vor Monaten</a></h3>
+<p class="teaser" lang="de">Influencerin Vanessa „Nessi“ Borck und ihre Freundin Lara haben sich in Las Vegas das Jawort gegeben. Auf Instagram teilt das Paar Bilder vom großen Tag. Die Feier fiel dabei alles andere als klassisch aus.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>04:26</time></div>
+<h3 lang="de"><a href="https://www.focus.de/sport/fussball/bundesliga-dortmund-leverkusen-im-liveticker_85fe021b-055a-4305-8eaa-5e291c7a48af.html" target="_blank" rel="noopener">Fußball-Bundesliga: Dortmund verliert gegen Leverkusen mit 1:2</a></h3>
+<p class="teaser" lang="de">Borussia Dortmund hat die große Chance verpasst, die Tabellenführung in der Bundesliga auszubauen. Lange führte der BVB gegen Bayer Leverkusen, steht am Ende aber mit leeren Händen da. Das Spiel im Protokoll.</p>
+</article></div></div></section>
+<section id="gemeinsam"><h2>多家報紙共同報導 <span>Worüber mehrere Zeitungen berichten</span></h2><p class="hint">同一件事，看各報怎麼下標題。（依關鍵字自動比對，偶有誤差）</p><div class="clusters"><div class="cluster"><div class="clhead"><strong lang="de">Sachsen-Anhalt · Magdeburg · Ministerpräsidenten</strong><span class="count">5 家報紙</span></div><article class="item compact" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>06:29</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-pedro-sanchez-scheitert-die-rechten-uebernehmen-201728773.html" target="_blank" rel="noopener">Wahl in Spanien: Die Linke verliert ihre letzte Bastion in Europa</a></h3>
+</article>
+<article class="item compact" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>00:10</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/deutschland/spd-bundestagsfraktion-plant-anti-afd-protest-in-magdeburg_782d47fe-5abe-45c0-8473-4baf2646b241.html" target="_blank" rel="noopener">SPD-Bundestagsfraktion plant Anti-AfD-Protest in Magdeburg</a></h3>
+</article>
+<article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>04:41</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/wahl-in-sachsen-anhalt-spd-linke-und-gruene-planen-offenbar-protest-gegen-siegmund-wahl-in-magdeburg-a-ce292371-8e9e-440c-a98e-d882c78c0056#ref=rss" target="_blank" rel="noopener">Wahl in Sachsen-Anhalt: SPD, Linke und Grüne planen offenbar Protest gegen Siegmund-Wahl in Magdeburg</a></h3>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>00:37</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/landtagswahlen-deutschland-sachsen-anhalt-spd-protest-bundestag-fraktion-li.3540501" target="_blank" rel="noopener">Newsblog zu den Landtagswahlen: SPD-Bundestagsfraktion plant Anti-AfD-Protest in Magdeburg</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>00:30</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-11/spd-sachsen-anhalt-magdeburg-ulrich-siegmund" target="_blank" rel="noopener">Sachsen-Anhalt: SPD-Bundestagsfraktion will gegen Ulrich Siegmund demonstrieren</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>10:03</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-11/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-proteste" target="_blank" rel="noopener">Sachsen-Anhalt: Auch Grüne wollen in Magdeburg gegen AfD protestieren</a></h3>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Spanien · Rechtes · Parlamentswahl</strong><span class="count">5 家報紙</span></div><article class="item compact" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>06:08</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-rechtes-lager-aus-pp-und-vox-siegt-accg-201728153.html" target="_blank" rel="noopener">Wahl in Spanien: Rechtes Lager aus PP und Vox siegt</a></h3>
+</article>
+<article class="item compact" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>05:55</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/ausland/rechtsbuendnis-in-spanien-laut-prognosen-vorn_56d825bd-0377-4ea0-9eaf-245c87674f23.html" target="_blank" rel="noopener">Rechte triumphieren - historischer Machtwechsel in Spanien</a></h3>
+</article>
+<article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>08:04</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/spanien-wahl-im-liveticker-verliert-pedro-sanchez-sein-amt-a-0a7336c9-24b5-4ff5-9630-bfa34f995123#ref=rss" target="_blank" rel="noopener">Spanien-Wahl: Alberto Núñez Feijóo gewinnt, Pedro Sánchez abgewählt – die vier Lehren</a></h3>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>08:48</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/spanien-parlamentswahl-alberto-nunez-feijoo-pedro-sanchez-vox-li.3585470" target="_blank" rel="noopener">Spanien: Konservative und Rechte gewinnen Parlamentswahl in Spanien</a></h3>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>06:07</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/wahl-spanien-pedro-sanchez-li.3588093" target="_blank" rel="noopener">Spanien: Rechtsbündnis gewinnt Parlamentswahl</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>08:44</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-11/parlamentswahl-in-spanien-rechtsbuendnis-laut-prognosen-knapp-vorn" target="_blank" rel="noopener">Spanien: Rechtes Lager erzielt absolute Mehrheit, Sánchez räumt Niederlage ein</a></h3>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Kompromiss · Schweitzer · Koalition</strong><span class="count">4 家報紙</span></div><article class="item compact" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>02:39</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-arbeitsminister-schweitzer-verteidigt-sein-rentenkonzept-faz-110093143.html" target="_blank" rel="noopener">Deutschland Liveblog: Arbeitsminister Schweitzer verteidigt sein Rentenkonzept</a></h3>
+</article>
+<article class="item compact" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>02:02</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/katherina-reiche-cdu-fraktion-torpediert-ihr-heizungsgesetz-201727585.html" target="_blank" rel="noopener">Streit in Union: Reiche sieht Heizungsgesetz durch eigene Fraktion torpediert</a></h3>
+</article>
+<article class="item compact" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>29.11. 23:56</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/politik/inland/rentenreform-schweitzer-sorgt-mit-alleingang-fuer-frust-in-der-koalition-accg-201727071.html" target="_blank" rel="noopener">Rentenreform: Schweitzers Alleingang sorgt für Frust in der Regierung</a></h3>
+</article>
+<article class="item compact" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>03:50</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/deutschland/renten-zoff-frei-poltert-gegen-schweitzers-reform-plan_73ba0eec-492e-4692-90b6-5ff7d249ed6c.html" target="_blank" rel="noopener">Renten-Zoff! Frei poltert gegen Schweitzers Reform-Plan</a></h3>
+</article>
+<article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>00:57</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/rentenreform-spd-sieht-kompromiss-union-widerspricht-nicht-akzeptabel-a-0f01134d-58ea-416b-b7f6-5a3b81ef4972#ref=rss" target="_blank" rel="noopener">Rente: SPD sieht Kompromiss – Union widerspricht: »nicht akzeptabel«</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>03:34</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-11/rentenreform-thorsten-frei-alexander-schweitzer" target="_blank" rel="noopener">Rentenreform: Frei kritisiert Verhalten von Schweitzer als »nicht in Ordnung«</a></h3>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Ministerpräsident · Israel · Niedersachsens</strong><span class="count">3 家報紙</span></div><article class="item compact" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>03:07</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-israel-will-erstmals-palaestinenser-zum-tode-verurteilen-lassen-faz-200583539.html" target="_blank" rel="noopener">Liveblog Nahost: Israel will erstmals Palästinenser zum Tode verurteilen lassen</a></h3>
+</article>
+<article class="item compact" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>29.11. 09:37</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-umweltminister-schneider-plaediert-fuer-umbau-des-rheins-faz-200452404.html" target="_blank" rel="noopener">Business-Ticker: Lies attackiert Volkswagen im Tarifstreit</a></h3>
+</article>
+<article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>06:16</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/wahl-in-israel-gadi-eisenkot-und-benjamin-netanyahu-brechen-koalitionsgespraeche-ab-a-529380fe-f2a7-4400-8a03-0e5ab904eba5#ref=rss" target="_blank" rel="noopener">Wahl in Israel: Gadi Eisenkot und Benjamin Netanyahu brechen Koalitionsgespräche ab</a></h3>
+</article>
+<article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>29.11. 11:57</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wirtschaft/unternehmen/niedersachsen-ministerpraesident-olaf-lies-attackiert-vw-im-tarifstreit-a-375a7cc4-7263-474c-bfab-fe73106ba850#ref=rss" target="_blank" rel="noopener">VW: Ministerpräsident Olaf Lies attackiert Volkswagen im Tarifstreit</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>29.11. 14:26</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/wirtschaft/2026-11/tarifkonflikt-vw-olaf-lies-tarifvertraege-sparprogramm-gamechanger-gxe" target="_blank" rel="noopener">Olaf Lies: Niedersachsens Ministerpräsident kritisiert VW-Führung deutlich</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>02:27</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-11/todesstrafe-israel-palaestinenser-westjordanland-gesetz-gxe" target="_blank" rel="noopener">Todesstrafe: Israel will erstmals Palästinenser zum Tode verurteilen lassen</a></h3>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Zentralrat · Schuster · Juden</strong><span class="count">3 家報紙</span></div><article class="item compact" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>29.11. 23:44</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/politik/inland/josef-schuster-wiedergewaehlt-als-praesident-des-zentralrats-der-juden-accg-201727773.html" target="_blank" rel="noopener">Schuster Wiedergewählt: Zentralrat setzt auf bewährte Führung</a></h3>
+</article>
+<article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>01:23</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/zentralrat-der-juden-schuster-bleibt-praesident-a-c4c8154c-2043-4d95-9f1f-78c1dc37f41e#ref=rss" target="_blank" rel="noopener">Zentralrat der Juden: Schuster bleibt Präsident</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>00:10</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-11/josef-schuster-zentralrat-der-juden-praesident-wahl-frankfurt-gxe" target="_blank" rel="noopener">Zentralrat der Juden: Josef Schuster bleibt Präsident des Zentralrats der Juden</a></h3>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Zwei · Unfall · Teenager</strong><span class="count">3 家報紙</span></div><article class="item compact" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>29.11. 21:41</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/gesellschaft/ungluecke/14-jaehriger-stirbt-in-freizeitbad-auf-der-schwaebischen-alb-accg-201727659.html" target="_blank" rel="noopener">Albstadt: 14-Jähriger stirbt bei Unfall in Freizeitbad</a></h3>
+</article>
+<article class="item compact" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>03:26</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/zwei-teenager-sterben-nach-schwerem-unfall-im-odenwald_343a2950-04ae-4e96-95f9-f2083f830ffe.html" target="_blank" rel="noopener">Zwei Teenager sterben nach schwerem Unfall im Odenwald</a></h3>
+</article>
+<article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>29.11. 21:29</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/freizeitbad-badkap-in-albstadt-teenager-leblos-im-freizeitbad-aufgefunden-a-c27e27d4-9c90-45f6-ba1f-3735922904e5#ref=rss" target="_blank" rel="noopener">Albstadt: Teenager leblos im Freizeitbad badkap aufgefunden</a></h3>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Israel · Gaza · Friedenstruppe</strong><span class="count">2 家報紙</span></div><article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>01:15</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/israel-und-usa-warum-sich-junge-amerikanische-juden-abwenden-a-4e5924af-b483-408a-9162-9e0c759f56db#ref=rss" target="_blank" rel="noopener">Israel und USA: Warum sich junge amerikanische Juden abwenden</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>10:03</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-11/internationale-stabilisierungstruppe-gazastreifen-hamas-benjamin-netanjahu" target="_blank" rel="noopener">Gazastreifen: Israel billigt Entsendung einer Friedenstruppe nach Gaza</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>11:16</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/news/2026-11/30/israel-billigt-entsendung-einer-friedenstruppe-nach-gaza" target="_blank" rel="noopener">Gaza-Krieg: Israel billigt Entsendung einer Friedenstruppe nach Gaza</a></h3>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Herausforderer · Weltmeisters · Schach-WM</strong><span class="count">2 家報紙</span></div><article class="item compact" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>04:19</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/sport/mehr-sport/jawochir-sindarow-gewinnt-fuenftes-duell-bei-schach-wm-gegen-gukesh-201728631.html" target="_blank" rel="noopener">Fünftes Duell: Herausforderer nutzt Fehler des Weltmeisters bei Schach-WM</a></h3>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>04:16</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/sport/schach-wm-partie-5-gukesh-dommaraju-javokhir-sindarov-niederlage-li.3588127" target="_blank" rel="noopener">Schach-WM: Ein fataler Damentausch entscheidet die fünfte Partie</a></h3>
+</article></div></div></section>
+<section id="politik"><h2>德國政治 <span>Politik Deutschland</span></h2><div class="grid"><article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>10:03</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-11/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-proteste" target="_blank" rel="noopener">Sachsen-Anhalt: Auch Grüne wollen in Magdeburg gegen AfD protestieren</a></h3>
+<p class="teaser" lang="de">Neben SPD und Linken wollen auch die Grünen in Magdeburg gegen die AfD protestieren. Dort könnte am 8. Dezember der erste AfD-Ministerpräsident gewählt werden.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>05:02</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/bundesregierung-liveblog-fdp-afd-brandmauer-beschluss-kubicki-li.3587609" target="_blank" rel="noopener">Bundespolitik: FDP kippt Brandmauer bei Abstimmungen</a></h3>
+<p class="teaser" lang="de">Bisher durfte die FDP ihre Vorhaben nicht mit Stimmen der AfD durchsetzen. Nun hat der Parteivorstand den Abgrenzungsbeschluss geändert.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>03:50</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/deutschland/renten-zoff-frei-poltert-gegen-schweitzers-reform-plan_73ba0eec-492e-4692-90b6-5ff7d249ed6c.html" target="_blank" rel="noopener">Renten-Zoff! Frei poltert gegen Schweitzers Reform-Plan</a></h3>
+<p class="teaser" lang="de">Im Streit um die Rentenreform hat Unionsfraktionschef Thorsten Frei (CDU) heftige Kritik am Vorgehen der SPD geäußert: „Das Verhalten ist nicht in Ordnung“, sagte Frei am Sonntagabend in der ARD-Sendung „Bericht aus Berlin“.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>03:34</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-11/rentenreform-thorsten-frei-alexander-schweitzer" target="_blank" rel="noopener">Rentenreform: Frei kritisiert Verhalten von Schweitzer als »nicht in Ordnung«</a></h3>
+<p class="teaser" lang="de">Der Arbeitsminister sei mit einem Gesetzentwurf zur Rente »vorgeprescht«, kritisiert Unionsfraktionschef Thorsten Frei. Alexander Schweitzer weist die Kritik zurück.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>02:41</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/deutschland/druckstopp-fuer-nius-fleischhauer-sieht-zug-ins-totalitaere_438dd757-9f70-4814-b8d8-8e13958fbca1.html" target="_blank" rel="noopener">Druckstopp für Nius: Fleischhauer sieht „Zug ins Totalitäre“</a></h3>
+<p class="teaser" lang="de">Der Verlag gibt SPD und Verdi nach. Der Angriff auf unliebsame Medien birgt die Gefahr, dass politischer Druck nach einem Machtwechsel andere trifft.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>02:20</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/politik/inland/deutsche-katholiken-fuer-pruefung-eines-afd-verbotsverfahrens-201727745.html" target="_blank" rel="noopener">ZdK-Vollversammlung: Deutsche Katholiken für die Prüfung eines AfD-Verbotsverfahrens</a></h3>
+<p class="teaser" lang="de">Das Zentralkomitee der deutschen Katholiken unterstützt die ergebnisoffene Prüfung eines AfD-Verbots. Außerdem spricht es sich für ein Sexkaufverbot nach dem nordischen Modell aus.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>02:05</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/deutschland/cdu-experte-reddig-fordert-stopp-des-rentengesetzes_c29bea0d-d50e-4c2c-8dad-3992d8fe5191.html" target="_blank" rel="noopener">CDU-Experte Reddig fordert Stopp des Rentengesetzes</a></h3>
+<p class="teaser" lang="de">Der Vorsitzende der Jungen Gruppe der Unionsfraktion, Pascal Reddig, hat die SPD im Rentenstreit vor den Folgen weiterer Alleingänge gewarnt.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>01:23</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/zentralrat-der-juden-schuster-bleibt-praesident-a-c4c8154c-2043-4d95-9f1f-78c1dc37f41e#ref=rss" target="_blank" rel="noopener">Zentralrat der Juden: Schuster bleibt Präsident</a></h3>
+<p class="teaser" lang="de">Seit zwölf Jahren steht Josef Schuster an der Spitze des Dachverbands der jüdischen Gemeinden. Nun hat der Zentralrat den 72-Jährigen für weitere vier Jahre im Amt bestätigt. Die beiden großen Kirchen gratulieren.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>01:06</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/2026/51/tiertransporte-schweine-autobahn-kontrolle-polizei-veterinaere" target="_blank" rel="noopener">Tiertransporte: »Der ist tot«</a></h3>
+<p class="teaser" lang="de">Täglich fahren Tausende Tiertransporte durchs Land. Was Veterinäre erleben, wenn sie bei Stichprobenkontrollen an der Autobahn die Klappen der Laderäume öffnen.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>00:57</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/rentenreform-spd-sieht-kompromiss-union-widerspricht-nicht-akzeptabel-a-0f01134d-58ea-416b-b7f6-5a3b81ef4972#ref=rss" target="_blank" rel="noopener">Rente: SPD sieht Kompromiss – Union widerspricht: »nicht akzeptabel«</a></h3>
+<p class="teaser" lang="de">Beim Reizthema Rente kommt die Koalition seit Monaten nicht voran. Die Union zeigt sich unzufrieden mit dem neuen Entwurf des SPD-Arbeitsministers – vor allem über die »Rente mit 63« gibt es Streit.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>00:42</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/news-bsw-afd-rente-schweiz-li.3588116" target="_blank" rel="noopener">SZ am Abend: Nachrichten vom 28. und 29. November 2026</a></h3>
+<p class="teaser" lang="de">Was wichtig war: BSW und AfD, Rentenstreit, Schweizer Rüstungsexporte</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>00:31</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/politik/inland/umgang-mit-der-afd-die-gretchenfrage-201727274.html" target="_blank" rel="noopener">BSW und AfD: Die Gretchenfrage: der Umgang mit Vaterlandsverrätern</a></h3>
+<p class="teaser" lang="de">Das zerrissene BSW hatte immer schon Schnittmengen mit der AfD. Die anderen müssen klare Kante gegenüber Vaterlandsverrätern zeigen, ohne zu erstarren.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>00:30</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-11/spd-sachsen-anhalt-magdeburg-ulrich-siegmund" target="_blank" rel="noopener">Sachsen-Anhalt: SPD-Bundestagsfraktion will gegen Ulrich Siegmund demonstrieren</a></h3>
+<p class="teaser" lang="de">Die Sozialdemokraten wollen am 8.12. an einer Protestkundgebung in Magdeburg teilnehmen. Die gesamte Bundestagsfraktion soll zur Demonstration gegen die AfD anreisen.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>00:29</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/spd-in-der-krise-in-der-partei-waechst-die-lust-auf-disruption-a-7b084fd0-5ba9-48e1-a608-55fd30621daa#ref=rss" target="_blank" rel="noopener">SPD in der Krise: In der Partei wächst die Lust auf Disruption</a></h3>
+<p class="teaser" lang="de">Hubertus Heil kandidiert, Manuela Schwesig überlegt – noch ist offen, wer die SPD künftig führen wird. Bei einem Juso-Treffen am Wochenende zeigt sich aber: Die neue Parteispitze steht vor einem Dilemma.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>00:10</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-11/josef-schuster-zentralrat-der-juden-praesident-wahl-frankfurt-gxe" target="_blank" rel="noopener">Zentralrat der Juden: Josef Schuster bleibt Präsident des Zentralrats der Juden</a></h3>
+<p class="teaser" lang="de">Josef Schuster bleibt für weitere vier Jahre Präsident des Zentralrats der Juden in Deutschland. Er ist seit 2014 im Amt, einen Gegenkandidaten gab es nicht.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>00:10</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/deutschland/spd-bundestagsfraktion-plant-anti-afd-protest-in-magdeburg_782d47fe-5abe-45c0-8473-4baf2646b241.html" target="_blank" rel="noopener">SPD-Bundestagsfraktion plant Anti-AfD-Protest in Magdeburg</a></h3>
+<p class="teaser" lang="de">Die SPD-Bundestagsfraktion will aus Protest gegen die mögliche erstmalige Wahl eines AfD-Politikers zum Ministerpräsidenten in Sachsen-Anhalt am 8. Dezember vor Ort Präsenz zeigen.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>00:08</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/podcast-nachrichten-auf-den-punkt-bsw-afd-wagenknecht-magdeburg-li.3587976" target="_blank" rel="noopener">Podcast: „Auf den Punkt“: Wird das BSW zum Steigbügelhalter der AfD?</a></h3>
+<p class="teaser" lang="de">„Kooperation ohne Koalition“: Das BSW lehnt eine schärfere Abgrenzung von der AfD ab. Für Dutzende Mitglieder ist damit eine Grenze erreicht.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>29.11. 23:56</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/politik/inland/rentenreform-schweitzer-sorgt-mit-alleingang-fuer-frust-in-der-koalition-accg-201727071.html" target="_blank" rel="noopener">Rentenreform: Schweitzers Alleingang sorgt für Frust in der Regierung</a></h3>
+<p class="teaser" lang="de">Die Koalition arbeitet weiter am Kompromiss zur Rente, auch nachdem der Arbeitsminister seinen Entwurf öffentlich gemacht hat. Für die Stimmung war sein Vorgehen aber nicht hilfreich.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>29.11. 23:44</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/politik/inland/josef-schuster-wiedergewaehlt-als-praesident-des-zentralrats-der-juden-accg-201727773.html" target="_blank" rel="noopener">Schuster Wiedergewählt: Zentralrat setzt auf bewährte Führung</a></h3>
+<p class="teaser" lang="de">Josef Schuster führt den Zentralrat der Juden weitere vier Jahre. Bei seiner Wiederwahl warnt er vor AfD-Regierungsplänen.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>29.11. 23:39</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/deutschland/deutschland-zahlt-fuer-gendergerechten-verkehr-in-indien_140a2705-f4fc-49c3-99db-0e5f845dcdf6.html" target="_blank" rel="noopener">Deutschland zahlt für „gendergerechten“ Verkehr in Indien</a></h3>
+<p class="teaser" lang="de">Deutsches Steuergeld fließt im großen Umfang in weltweite Förderprojekte. Trotz wirtschaftlichem Aufstieg erhalten auch florierende Staaten finanzielle Unterstützung aus Berlin.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>29.11. 23:31</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/politik/inland/jusos-und-generationengerechtigkeit-mut-sieht-anders-aus-accg-201728048.html" target="_blank" rel="noopener">Bundeskongress: Die Jusos sind überhaupt nicht mutig</a></h3>
+<p class="teaser" lang="de">Die Jusos wollen die „großen Verteilungsfragen“ stellen und blenden die größte aus: die Generationengerechtigkeit. Nur wer noch an Karl Marx glaubt, kann sie für eine Erfindung des Großkapitals halten.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>29.11. 16:58</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/luigi-pantisano-gruene-werfen-linkenchef-bankrotterklaerung-vor-a-03721067-e9f5-4a30-9a84-d962ec97aac2#ref=rss" target="_blank" rel="noopener">Luigi Pantisano: Grüne werfen Linken-Chef »Bankrotterklärung« vor</a></h3>
+<p class="teaser" lang="de">Der Linkenbundesvorsitzende Luigi Pantisano hat sich dagegen ausgesprochen, mit einem überparteilichen Ministerpräsidenten die Regierungsübernahme der AfD zu verhindern. Grüne nennen das eine »Bankrotterklärung«.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>29.11. 09:07</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-11/rentenreform-lars-klingbeil-kompromiss-alexander-schweitzer" target="_blank" rel="noopener">Rentenreform: Klingbeil verteidigt Rentenpläne als »klugen Kompromiss«</a></h3>
+<p class="teaser" lang="de">Bundesfinanzminister Lars Klingbeil hält die Kritik am Rentenreformvorschlag seines SPD-Parteikollegen Alexander Schweitzer für übertrieben. Er nennt die Pläne gerecht.</p>
+</article></div></section>
+<section id="ausland"><h2>國際 <span>Ausland</span></h2><div class="grid"><article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>10:03</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-11/internationale-stabilisierungstruppe-gazastreifen-hamas-benjamin-netanjahu" target="_blank" rel="noopener">Gazastreifen: Israel billigt Entsendung einer Friedenstruppe nach Gaza</a></h3>
+<p class="teaser" lang="de">Die israelische Regierung hat zugestimmt, dass eine internationale Stabilisierungstruppe in den Gazastreifen einreist. Die Einheiten sollen die Hamas entwaffnen.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>08:48</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-11/pedro-sanchez-wahlniederlage-spanien-donald-trump-pp-vox" target="_blank" rel="noopener">Reaktionen auf Wahl in Spanien: Trump feiert Niederlage von Sánchez als »großartige Nachricht«</a></h3>
+<p class="teaser" lang="de">Spaniens abgewählter Regierungschef hat seine Wahlniederlage Trump zufolge verdient. Der bevorstehende Machtwechsel freut auch die Rechtspopulistin Marine Le Pen.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>08:44</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-11/parlamentswahl-in-spanien-rechtsbuendnis-laut-prognosen-knapp-vorn" target="_blank" rel="noopener">Spanien: Rechtes Lager erzielt absolute Mehrheit, Sánchez räumt Niederlage ein</a></h3>
+<p class="teaser" lang="de">Nach Auszählung fast aller Stimmen ist dem rechten Lager in Spanien eine Mehrheit sicher. Ministerpräsident Sánchez spricht von einer traurigen Nacht für das Land.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>07:37</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-11/proteste-albanien-tirana-edi-rama-hotelprojekt-ivanka-trump-jared-kushner" target="_blank" rel="noopener">Proteste in Albanien: Erneute Zusammenstöße bei Protesten von Regierungsgegnern in Albanien</a></h3>
+<p class="teaser" lang="de">Bei Protesten gegen Albaniens Regierung ist es am zweiten Tag in Folge zu Gewalt gekommen. Die Polizei setzte Tränengas ein. Ein Politiker soll verletzt worden sein.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>06:16</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/wahl-in-israel-gadi-eisenkot-und-benjamin-netanyahu-brechen-koalitionsgespraeche-ab-a-529380fe-f2a7-4400-8a03-0e5ab904eba5#ref=rss" target="_blank" rel="noopener">Wahl in Israel: Gadi Eisenkot und Benjamin Netanyahu brechen Koalitionsgespräche ab</a></h3>
+<p class="teaser" lang="de">Eine Einheitsregierung der beiden größten Parteien in Israel ist wohl vom Tisch. Ministerpräsident Netanyahu und Oppositionsführer Eisenkot haben keinen Durchbruch erzielt. Weitere Gespräche sind nicht geplant.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>03:22</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/politik/ausland/radomir-saii-auf-diesen-mann-hoffen-serbiens-studenten-201727045.html" target="_blank" rel="noopener">Serbien: Ein Mann mit großen Versprechen</a></h3>
+<p class="teaser" lang="de">Radomir Saičić könnte helfen, in Serbien geordnete rechtsstaatliche Verhältnisse herzustellen. Außenpolitisch geben aber nationalistische Töne Anlass zur Sorge.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>03:07</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-israel-will-erstmals-palaestinenser-zum-tode-verurteilen-lassen-faz-200583539.html" target="_blank" rel="noopener">Liveblog Nahost: Israel will erstmals Palästinenser zum Tode verurteilen lassen</a></h3>
+<p class="teaser" lang="de">Erste Anklage seit umstrittener Gesetzesreform im Frühjahr +++ Eisenkot und Netanjahu gehen nach zwei Stunden ohne Einigung auseinander +++ SpaceX weist Starlink-Nutzung von Irans Militär zurück +++ alle Entwicklungen im Liveblog</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>02:27</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-11/todesstrafe-israel-palaestinenser-westjordanland-gesetz-gxe" target="_blank" rel="noopener">Todesstrafe: Israel will erstmals Palästinenser zum Tode verurteilen lassen</a></h3>
+<p class="teaser" lang="de">Die Todesstrafe für verurteilte Terroristen ist seit Frühjahr in Israel Gesetz. Nun kündigte das Militär an, erstmals Anklage gegen einen Palästinenser erheben zu wollen.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>02:21</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/politik/ausland/wahlen-die-taiwaner-lassen-sich-von-china-nicht-einschuechtern-201727168.html" target="_blank" rel="noopener">Wahlen: Die Taiwaner lassen sich nicht einschüchtern</a></h3>
+<p class="teaser" lang="de">Mit Kriegsschiffen, Kampfflugzeugen und Drohungen versucht Peking, Taiwan an sich zu binden. Die Lokalwahlen auf der Insel zeigen: Die Taiwaner wollen selbst bestimmen.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>02:13</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-11/myanmar-luftangriff-bombardierung-zivilisten" target="_blank" rel="noopener">Myanmar: Mindestens 65 Menschen bei Luftangriffen in Myanmar getötet</a></h3>
+<p class="teaser" lang="de">Das Militär in Myanmar hat mehrere zivile Ziele angegriffen. Der Opposition zufolge wurden die Bomben auch nahe eines Flüchtlingslagers und einer Schule abgeworfen.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>02:06</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/iran-hatte-laut-spacex-bei-angriffen-auf-us-truppen-keinen-zugriff-auf-starlink-a-271c9733-a810-4314-9281-ad1378139573#ref=rss" target="_blank" rel="noopener">Iran hatte laut SpaceX bei Angriffen auf US-Truppen keinen Zugriff auf Starlink</a></h3>
+<p class="teaser" lang="de">»Diese Meldung ist offensichtlich falsch«: Das US-Raumfahrtunternehmen SpaceX hat einen Bericht der »Washington Post« dementiert. Darin hieß es, Iran habe bei Attacken auf US-Streitkräfte Starlink eingesetzt.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>01:15</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/israel-und-usa-warum-sich-junge-amerikanische-juden-abwenden-a-4e5924af-b483-408a-9162-9e0c759f56db#ref=rss" target="_blank" rel="noopener">Israel und USA: Warum sich junge amerikanische Juden abwenden</a></h3>
+<p class="teaser" lang="de">Der jüdische Staat war für amerikanische Juden bisher ein emotionaler Anker, ein Symbol der Selbstbehauptung. Doch das ändert sich, heute nehmen einige sogar an Demonstrationen für Gaza teil.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>00:34</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/toxische-pommes-wie-lustig-ist-oesterreich-podcast-a-bae722f1-a9fd-47fc-909b-e63d23d30936#ref=rss" target="_blank" rel="noopener">Toxische Pommes: Wie lustig ist Österreich? – Podcast</a></h3>
+<p class="teaser" lang="de">Sie nennt sich Toxische Pommes: Die österreichische Satirikerin hatte mit Kurzvideos während der Coronapandemie ihren Durchbruch. Bei der Buchmesse in Wien spricht sie über österreichischen Humor und deutsche Brutalität.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>29.11. 23:12</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/politik/ausland/helen-zille-scheitert-anc-verhindert-da-buergermeisterin-in-johannesburg-accg-201727152.html" target="_blank" rel="noopener">Nach Kommunalwahl: Kein Bürgermeisteramt für Südafrikas „Eiserne Lady“</a></h3>
+<p class="teaser" lang="de">Helen Zille verliert die Wahl um den Posten an der Spitze von Johannesburg. Das könnte Auswirkungen auf die nationale Regierung haben.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>29.11. 22:10</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/wahl-in-spanien-ministerpraesident-sanchez-freut-sich-ueber-hohe-wahlbeteiligung-a-104d783c-5ade-4abb-b945-8925e0c12e5b#ref=rss" target="_blank" rel="noopener">Wahl in Spanien: Ministerpräsident Sánchez freut sich über hohe Wahlbeteiligung</a></h3>
+<p class="teaser" lang="de">Bislang haben bei der Parlamentswahl in Spanien mehr Menschen ihre Stimme abgegeben als bei der Wahl 2023. Dem linken Regierungschef Pedro Sánchez gibt das ein »gutes Gefühl«. Umfragen sehen allerdings das rechte Lager vorn.</p>
+</article></div></section>
+<section id="wirtschaft"><h2>經濟 <span>Wirtschaft</span></h2><div class="grid"><article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>05:16</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/klimakonferenz-in-antalya-gescheitert-wie-geht-es-weiter-201716739.html" target="_blank" rel="noopener">Umweltpolitik: Wege aus dem Klimatrotz</a></h3>
+<p class="teaser" lang="de">Die Konferenz von Antalya ist gescheitert. Jetzt beginnt die Suche nach einer Klimapolitik, die weniger Widerstand auslöst. Erste Erfolge gibt es schon.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>04:01</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/hat-mir-viel-ruhe-gebracht-noelle-20-erhielt-ein-jahr-lang-ein-grundeinkommen-von-1400-euro-pro-monat_3cbe2ef5-8ad5-4f36-bb97-12258dacd1a6.html" target="_blank" rel="noopener">„Hat mir viel Ruhe gebracht“: Noëlle (20) erhielt ein Jahr lang ein Grundeinkommen von 1400 Euro pro Monat</a></h3>
+<p class="teaser" lang="de">Ein Jahr lang erhielt Noëlle aus den Niederlanden 1400 Euro im Monat. Statt sich um ihre Existenz zu sorgen, konnte sie an ihrer Zukunft arbeiten und ein Studium beginnen.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>03:49</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/espresso-6-20-euro-ex-gastwirtin-entsetzt-ueber-preise-an-autobahnraststaette-haetten-wir-uns-nicht-getraut_8411aa0a-b421-4090-9088-ba31aa34b768.html" target="_blank" rel="noopener">Espresso 6,20 Euro: Ex-Gastwirtin entsetzt über Preise an Autobahnraststätte: „Hätten wir uns nicht getraut“</a></h3>
+<p class="teaser" lang="de">Ein Espresso für 6,20 Euro sorgt an einer österreichischen Autobahnraststätte bei einer Ex-Gastronomin für Empörung. Der Betreiber rechtfertigt den Preis mit einer besonderen Premium-Mischung.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>02:04</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/streit-um-eeg-novelle-versorgungssicherheit-ist-mit-biogas-guenstiger-als-mit-erdgas-201720039.html" target="_blank" rel="noopener">Streit um neues EEG: Versorgungssicherheit ist mit Biogas günstiger als mit Erdgas</a></h3>
+<p class="teaser" lang="de">26 Ökonomen warnten in der F.A.Z. vor mehr als 50 Milliarden Euro Mehrkosten durch die Biogasförderung. Ihre Rechnung beruht auf Strompreisen, die es derzeit nicht gibt. Eine Gegenrechnung.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>02:03</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/heizungsgesetz-wieder-einmal-droht-es-zu-explodieren-201727941.html" target="_blank" rel="noopener">Biostrom: Wieder einmal droht das Heizungsgesetz zu explodieren</a></h3>
+<p class="teaser" lang="de">Mit übertriebenen Ideen zum Biostrom bremsen CDU und CSU die Wärmewende und ihre eigene Ministerin aus. Das ist ein doppelter Schlag für Katherina Reiche, vor allem aber energiepolitischer Unsinn.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>02:02</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/katherina-reiche-cdu-fraktion-torpediert-ihr-heizungsgesetz-201727585.html" target="_blank" rel="noopener">Streit in Union: Reiche sieht Heizungsgesetz durch eigene Fraktion torpediert</a></h3>
+<p class="teaser" lang="de">Der avisierte Kompromiss zwischen den Fraktionen von Union und SPD zum EEG könnte Biogas knapp und teuer werden lassen. Das bedroht das Heizungsgesetz von Wirtschaftsministerin Reiche.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:08</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/sollten-nach-deutschland-zollbeamte-entdecken-in-container-zwei-gestohlene-us-supercars-fuer-250-000-euro_3f583c43-1094-40bd-9082-6f6fa7a219af.html" target="_blank" rel="noopener">Sollten nach Deutschland: Zollbeamte entdecken in Container zwei gestohlene US-Supercars für 250.000 Euro</a></h3>
+<p class="teaser" lang="de">Im Hafen von Genua haben Zoll und Finanzpolizei zwei in den USA gestohlene Luxusautos entdeckt. Die Fahrzeuge im Wert von rund 250.000 Euro waren in einem Container nach Deutschland unterwegs.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>00:05</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/milliardaer-mark-mateschitz-34-startet-mit-neuem-sharing-konzept-in-der-gastronomie_5ab7f32e-fb5d-4a19-90a6-596cdcc05bca.html" target="_blank" rel="noopener">Milliardär Mark Mateschitz (34) startet mit neuem Sharing-Konzept in der Gastronomie</a></h3>
+<p class="teaser" lang="de">Im Salzburger Gwandhaus soll mit „Talos“ eine neue Gastronomiemarke entstehen. Das Konzept setzt auf gemeinsam servierte Speisen sowie Beratung zu Zutaten und Wein.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>29.11. 23:29</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/schlagzeilen/fake-bankbriefe-ermoeglichen-betruegern-konto-leerzuraeumen_d103f2ba-203f-4a3b-9b83-fa2e96252cc8.html" target="_blank" rel="noopener">Fake-Bankbriefe ermöglichen Betrügern, „Konto leerzuräumen“</a></h3>
+<p class="teaser" lang="de">Wer per Brief aufgefordert wird, den Online-Zugang seiner Bank zu erneuern, sollte genau hinsehen. Wie sich eine aktuelle Betrugsmasche erkennen lässt.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>29.11. 22:57</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/karriere/graziella-66-ist-eigentlich-im-ruhestand-arbeitet-aber-seit-12-jahren-weiter-mehr-als-ein-geschaeft_a6a2eb51-ce67-4730-b898-82b4337fd6f1.html" target="_blank" rel="noopener">Graziella (66) ist eigentlich im Ruhestand, arbeitet aber seit 12 Jahren weiter: „Mehr als ein Geschäft“</a></h3>
+<p class="teaser" lang="de">Seit fast zwölf Jahren ist Graziella pensioniert – trotzdem öffnet sie ihr Geschäft in Italien jeden Morgen um fünf Uhr. Ihr Laden ist seit Jahrzehnten ein wichtiger Treffpunkt im Ort.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>29.11. 21:14</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/spritpreisdeckel-benzinpreis-tankrabatt-hoechstpreis-tankstelle-li.3587872" target="_blank" rel="noopener">Tanken: Der Spritpreisdeckel kommt – so soll er aussehen</a></h3>
+<p class="teaser" lang="de">Der Nachfolger des Tankrabatts nimmt Gestalt an. Doch wie genau funktioniert die Preisobergrenze, die vom 4. Januar an gelten soll? Und hilft sie überhaupt? Das Wichtigste im Überblick.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>29.11. 20:55</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/weihnachtsgeschaeft-einzelhandel-konsum-black-friday-hde-li.3587974" target="_blank" rel="noopener">Weihnachtsgeschäft: Einzelhandel unzufrieden – Verbraucher kaufen zögerlich</a></h3>
+<p class="teaser" lang="de">Noch sind die Menschen in Deutschland beim Kauf der Geschenke für Weihnachten zurückhaltend. Die Händler hoffen auf einen starken Schlussspurt.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>29.11. 20:31</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/wirtschaft/2026-11/weihnachtsgeschaeft-einzelhandel-umfrage-umsatz-handelsverband-gxe" target="_blank" rel="noopener">HDE: Viele Einzelhändler unzufrieden mit Start ins Weihnachtsgeschäft</a></h3>
+<p class="teaser" lang="de">Laut einer Umfrage zieht das Weihnachtsgeschäft bisher wenige Besucher an, die Umsätze sind niedrig. Grund ist laut dem Handelsverband Deutschland die politische Lage.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>29.11. 19:53</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/markus-krebber-rwe-auktion-netzpaket-gasspeicher-li.3582634" target="_blank" rel="noopener">RWE-Chef Markus Krebber: „Ein Energiesystem sollte nicht auf Kante genäht sein“</a></h3>
+<p class="teaser" lang="de">RWE ist Deutschlands größter Kraftwerkskonzern. Vorstandschef Krebber fordert mehr Tempo beim Netzausbau und ein anderes Preismodell für Strom: KI-Konzerne sollen mehr zahlen.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>29.11. 19:52</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/ezb-hernandez-de-cos-frankreich-staatsanleihen-leitzins-kommentar-li.3587115" target="_blank" rel="noopener">Geldpolitik: Der neue EZB-Chef braucht ein kühles Herz</a></h3>
+<p class="teaser" lang="de">Pablo Hernández de Cos sollte im französischen Wahlkampf klarstellen: Die Europäische Zentralbank ist nicht dazu da, die Finanzprobleme des Landes zu lösen.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>29.11. 19:52</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/cartoon-meissners-strategen-li.3587848" target="_blank" rel="noopener">Cartoon: Meissners Strategen</a></h3>
+<p class="teaser" lang="de">Meissners Strategen</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>29.11. 19:45</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/plug-in-hybride-eu-kommission-emissionsbewertung-utility-factor-autoindustrie-li.3587875" target="_blank" rel="noopener">Plug-in-Hybride: EU verschiebt neue Emissionsbewertung auf 2030</a></h3>
+<p class="teaser" lang="de">Die EU-Kommission will die Anpassung des sogenannten Utility Factor für Plug-in-Hybride verschieben. Was bedeutet das für Hersteller und Verbraucher?</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>29.11. 19:15</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/2026/51/jellycat-plueschtiere-kadewe-berlin-pop-up" target="_blank" rel="noopener">Jellycat: Diese Brezel heißt Heinrich. Wie kann sie helfen?</a></h3>
+<p class="teaser" lang="de">Jellycat verkauft höchst erfolgreich Stoffbratwürste und Textilcroissants. Kunden geben viel Geld aus, fliegen zu den Shops und kriegen Fantasiesahne serviert. Nur warum?</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>29.11. 18:39</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/wirtschaft/2026-11/knds-ruestungskonzern-bewerber-jobs-florian-hohenwarter-gxe" target="_blank" rel="noopener">Rüstungsindustrie: Rüstungskonzern KNDS rechnet bis Jahresende mit 100.000 Bewerbungen</a></h3>
+<p class="teaser" lang="de">Das Rüstungsunternehmen KNDS meldet einen deutlichen Anstieg an Bewerbungen. Bis Jahresende rechne man mit 100.000 Bewerbungen – nach jeweils etwa 4.000 in den Vorjahren.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>29.11. 16:00</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/wirtschaft/2026-11/gummi-indonesien-lieferung-eu-entwaldungsverordnung-2027-reifen-knappheit" target="_blank" rel="noopener">Gummi aus Indonesien: Werden bald die Reifen knapp?</a></h3>
+<p class="teaser" lang="de">Die EU verlangt ab Januar einen Nachweis, woher der Kautschuk stammt. Den Preis zahlen Autofahrer in Europa – und Kleinbauern auf Sumatra.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>29.11. 15:14</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wirtschaft/weihnachten-geschenke-oder-festessen-wie-deutsche-an-den-feiertagen-sparen-wollen-a-989b8435-1791-4177-967a-ac21306bd628#ref=rss" target="_blank" rel="noopener">Weihnachten: Geschenke oder Festessen? Wie Deutsche an den Feiertagen sparen wollen</a></h3>
+<p class="teaser" lang="de">In diesem Jahr wird das Budget für Weihnachten zusammengeschnürt. Eine Umfrage zeigt: Ein Teil der Menschen in Deutschland will beim Fest sparen. Fürs Festessen gilt aber überwiegend: Gönn dir.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>29.11. 14:26</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/wirtschaft/2026-11/tarifkonflikt-vw-olaf-lies-tarifvertraege-sparprogramm-gamechanger-gxe" target="_blank" rel="noopener">Olaf Lies: Niedersachsens Ministerpräsident kritisiert VW-Führung deutlich</a></h3>
+<p class="teaser" lang="de">»Keine Art des Umgangs«: Ministerpräsident Olaf Lies geht im Tarifstreit bei VW die Konzernspitze an. Diese müsse zurück zu einer »vernünftigen Form des Miteinanders«.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>29.11. 11:57</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wirtschaft/unternehmen/niedersachsen-ministerpraesident-olaf-lies-attackiert-vw-im-tarifstreit-a-375a7cc4-7263-474c-bfab-fe73106ba850#ref=rss" target="_blank" rel="noopener">VW: Ministerpräsident Olaf Lies attackiert Volkswagen im Tarifstreit</a></h3>
+<p class="teaser" lang="de">Niedersachsen hält ein Fünftel der Stimmrechte bei Volkswagen. Entsprechend genießen die Worte des Ministerpräsidenten einiges Gewicht. Und was Olaf Lies nun in Richtung Wolfsburg loswurde, hat es in sich.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>29.11. 09:37</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-umweltminister-schneider-plaediert-fuer-umbau-des-rheins-faz-200452404.html" target="_blank" rel="noopener">Business-Ticker: Lies attackiert Volkswagen im Tarifstreit</a></h3>
+<p class="teaser" lang="de">Das Verhalten von VW sei „keine Art des Umgangs“, klagt Niedersachsens Ministerpräsident +++ OpenAI reicht Gegenklage gegen Apple ein +++ Weiteres Urteil gegen Benko +++ alle Neuigkeiten im Unternehmen-Liveblog</p>
+</article></div></section>
+<section id="kultur"><h2>文化・藝文 <span>Kultur &amp; Feuilleton</span></h2><div class="grid"><article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>03:54</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/feuilleton/musik-und-buehne/theater/lena-brasch-adaptiert-ein-drehbuch-ihres-onkels-thomas-brasch-201718830.html" target="_blank" rel="noopener">Theater Berlin: Gockelei mit Absolutheitsanspruch</a></h3>
+<p class="teaser" lang="de">Schrecklich nette Familie: Lena Brasch inszeniert das Drehbuch „Alles Glück der Welt“ ihres Onkels Thomas Brasch an der Berliner Volksbühne und beweist damit, dass Namedropping nicht alles ist.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>03:46</time></div>
+<h3 lang="de"><a href="https://www.focus.de/kultur/stars/die-politiker-ballern-die-kohle-raus-dieter-bohlen-mahnt-vor-deutscher-finanzpolitik_7d9c8fd3-9565-452c-b8b2-5175ebf48e22.html" target="_blank" rel="noopener">„Die Politiker ballern die Kohle raus“: Dieter Bohlen mahnt vor deutscher Finanzpolitik</a></h3>
+<p class="teaser" lang="de">Dieter Bohlen äußert sich auf Instagram zur geplanten Neuverschuldung der Bundesregierung. Der Poptitan warnt vor den Folgen für kommende Generationen und veranschaulicht seine Kritik mit einem ungewöhnlichen Vergleich.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>03:44</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/kultur/harry-potter-weihnachtsmarkt-in-muenchen-vor-dem-eingang-bilden-sich-schlangen-des-schreckens-a-ab46ae7d-18a4-43d6-a3e9-bf9cc6d66f61#ref=rss" target="_blank" rel="noopener">Harry-Potter-Weihnachtsmarkt in München: Vor dem Eingang bilden sich »Schlangen des Schreckens«</a></h3>
+<p class="teaser" lang="de">In München hat der erste Harry-Potter-Weihnachtsmarkt der Welt aufgemacht. Der Andrang ist riesig, 10.000 Menschen sind gekommen, 500 durften gleichzeitig rein. Es gab viel Frust – doch bei manchen wirkt der Zauber.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>03:41</time></div>
+<h3 lang="de"><a href="https://www.focus.de/kultur/kino-tv/ratiopharm-zwillinge-reden-ralf-duemmel-in-grund-und-boden-er-kam-ueberhaupt-nicht-zu-wort_4d8ee620-8af1-4917-92fe-f863efa52511.html" target="_blank" rel="noopener">Ratiopharm-Zwillinge reden Ralf Dümmel in Grund und Boden: „Er kam überhaupt nicht zu Wort“</a></h3>
+<p class="teaser" lang="de">Die aus der Ratiopharm-Werbung bekannten Zwillinge waren in der neuen Show von Ralf Dümmel. Von der Idee der Schwestern zeigte sich der „Die Höhle der Löwen“-Star überzeugt, musste sie am Ende aber trotzdem enttäuschen.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>03:30</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/kultur/schoener-schreiben-wie-johanna-schopenhauer-ihren-sohn-arthur-sprachlich-massregelt-a-2fc091e8-08c6-4335-8032-7d007feae9bb#ref=rss" target="_blank" rel="noopener">Schöner schreiben: Wie Johanna Schopenhauer ihren Sohn Arthur sprachlich maßregelt</a></h3>
+<p class="teaser" lang="de">Unser Kolumnist zeigt an Beispielen aus der Literatur, wie kraftvoll die deutsche Sprache sein kann. Folge 140: Johanna Schopenhauer maßregelt ihren Sohn Arthur.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>03:09</time></div>
+<h3 lang="de"><a href="https://www.focus.de/kultur/kino-tv/du-bist-mir-weit-voraus-ralf-duemmel-von-20-jaehrigem-erfinder-begeistert_0ca815d0-ce56-41d3-8777-94faf32f0358.html" target="_blank" rel="noopener">„Du bist mir weit voraus“: Ralf Dümmel von 20-jährigem Erfinder begeistert</a></h3>
+<p class="teaser" lang="de">Ralf Dümmel und sein Team waren vom 20-jährigen Erfinder Florian direkt begeistert. Am Ende durfte er jubeln – auch über ein ganz besonderes Kompliment von dem „Die Höhle der Löwen“-Star.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>02:42</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/feuilleton/kunstmarkt/moderne-und-schweizer-kunst-vorschau-auf-die-auktionen-bei-koller-in-zuerich-accg-201709485.html" target="_blank" rel="noopener">Kunstauktion in Zürich: Bereit zum Höhenflug</a></h3>
+<p class="teaser" lang="de">Eine Farbexplosion aus Augusto Giacomettis Florentiner Jahren, ländliche Idyllen von Albert Anker und ein geheimnisvolles Bild mit Drachen von Paul Delvaux: Vorschau auf die Dezember-Auktionen bei Koller in Zürich.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>02:10</time></div>
+<h3 lang="de"><a href="https://www.focus.de/kultur/kino-tv/technische-panne-zdf-traumschiff-sitzt-fest-gaeste-muessen-von-bord_3d41ed20-67a7-4d86-aff2-e5e12e7f98ed.html" target="_blank" rel="noopener">Technische Panne: ZDF-„Traumschiff“ sitzt fest – Gäste müssen von Bord</a></h3>
+<p class="teaser" lang="de">Eine technische Panne verhindert das Auslaufen der MS Amadea. Das ZDF-„Traumschiff“ muss zurück in die Werft, die Gäste von Bord. Dabei stehen bald neue Dreharbeiten an.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>00:05</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/das-hoerspiel-der-unendliche-gipfel-mit-jens-wawrczeck-201716931.html" target="_blank" rel="noopener">Bergsteigen im Hörspiel: Echte Kletterer sterben am Berg</a></h3>
+<p class="teaser" lang="de">„Um der Verletzlichkeit zu entkommen, darum besteigen wir die Berge“: Das Hörspiel „Der unendliche Gipfel“ setzt ganz auf die Ausdruckskraft einer Stimme. Eine gute Entscheidung.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>29.11. 23:50</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/polizeiruf-110-stalker-handelt-von-brutalem-femizid-201645804.html" target="_blank" rel="noopener">„Polizeiruf“ aus Brandenburg: Die Kommissarin ist auf Hundertachtzig</a></h3>
+<p class="teaser" lang="de">Ein Femizid unter Freunden: Gisa Flake ermittelt als ansteckend wütende Kommissarin im „Polizeiruf 110: Stalker“. Das ist unbedingt sehenswert.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>29.11. 23:40</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/kultur/tv/polizeiruf-heute-mit-gisa-flake-stalker-ueber-toxische-maennlichkeit-a-7517162d-df84-4ce2-a566-97c177fba43c#ref=rss" target="_blank" rel="noopener">»Polizeiruf 110« heute mit Gisa Flake: »Stalker« über toxische Männlichkeit</a></h3>
+<p class="teaser" lang="de">Nackt im Internet ausstellen, mit Gift zerstören: Der »Polizeiruf« zeigt die brutalsten Auswüchse von toxischer Männlichkeit, zum Teil mit Ähnlichkeiten zu Fällen aus der jüngsten Vergangenheit.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>29.11. 23:05</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/der-jugendfilm-insel-der-schwaene-von-herrmann-zschoche-accg-110812501.html" target="_blank" rel="noopener">„Insel der Schwäne“: Romantik als Resilienz</a></h3>
+<p class="teaser" lang="de">Herrmann Zschoche verfilmte 1982 den Jugendroman „Insel der Schwäne“ von Benno Pludra. Der Film wurde als Frontalangriff auf das staatliche Wohnungsbauprogramm der DDR gewertet.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>29.11. 22:55</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/2026/51/schoenheit-attraktivitaet-frauen-maenner-aussehen" target="_blank" rel="noopener">Schönheit: 61 Fakten über Schönheit</a></h3>
+<p class="teaser" lang="de">So viel Zeit verbringen Menschen laut einer Studie im Schnitt damit. Wann wir uns selbst attraktiv finden. Wie oft Männer operiert werden. 61 Fakten über Schönheit</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>29.11. 21:49</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/morgenandacht-des-dlf-ueberfluessig-am-neuen-sendeplatz-201725973.html" target="_blank" rel="noopener">Programmreform beim DLF: Eine Morgenandacht um diese Uhrzeit braucht niemand</a></h3>
+<p class="teaser" lang="de">Viereinhalb Minuten Leben: Man musste nicht gläubig sein, um die frühmorgendliche Andacht im Deutschlandfunk nicht missen zu wollen. Ab jetzt wird sie versendet.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>29.11. 21:29</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/kultur/anne-lenk-schiller-kabale-liebe-deutsches-theater-berlin-li.3574420" target="_blank" rel="noopener">Theater: Nur ein kaltes Lüftchen</a></h3>
+<p class="teaser" lang="de">Anne Lenk ist seit Jahren eine der interessantesten Klassiker-Regisseurinnen. Nun hat sie sich am Deutschen Theater Berlin Schillers „Kabale und Liebe“ vorgenommen.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>29.11. 21:28</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/2026/51/missbrauch-pflegeheim-giessen-pfleger-frauen-ermittlung" target="_blank" rel="noopener">Missbrauch im Pflegeheim: Sie haben einen Verdacht. Man will ihn nicht hören</a></h3>
+<p class="teaser" lang="de">In einem Heim bei Gießen missbraucht ein Pfleger eine ältere Frau. Womöglich gibt es weitere Opfer. Publik wird das durch Angestellte, gegen den Willen der Heimleitung.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>29.11. 20:50</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/kultur/frankreich-staatspleite-eu-staatsschulden-christine-lagarde-li.3581419" target="_blank" rel="noopener">Frankreich: Die größte Nachricht, von der Sie nie gehört haben</a></h3>
+<p class="teaser" lang="de">Niemand redet darüber, aber in Frankreich rückt die Staatspleite jeden Tag ein Stückchen näher. Um eine Krise dieser Dimension zu bewältigen, müsste sich die EU völlig neu erfinden.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>29.11. 20:49</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/kultur/halli-galli-staatstheater-augsburg-kritik-li.3586275" target="_blank" rel="noopener">Theater: Ein bisschen Spaß muss sein</a></h3>
+<p class="teaser" lang="de">„Halli Galli“ am Staatstheater Augsburg ist eine Hommage an die großen Showmaster wie Hans Rosenthal und fragt, wie viel Unterhaltung vor dem Hintergrund des Grauens möglich ist.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>29.11. 20:27</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/kultur/literatur/cartoons-der-woche-von-thomas-plassmann-klaus-stuttmann-miriam-wurster-a-c924adbf-4148-43fc-8639-8668930defeb#ref=rss" target="_blank" rel="noopener">Cartoons der Woche von Thomas Plaßmann, Klaus Stuttmann, Miriam Wurster</a></h3>
+<p class="teaser" lang="de">Die Probleme der Bundesregierung sind so komplex, dass keine KI sie lösen kann. Und: Katherina Reiche mit Sonderangeboten, das wär&#x27;s doch. Die Cartoons der Woche.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>29.11. 19:50</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/kultur/marina-abramovic-geburtstag-80-biografie-li.3586283" target="_blank" rel="noopener">Performance: Die vielen Leben der Marina Abramović</a></h3>
+<p class="teaser" lang="de">Eigentlich müsste sie schon viele Male tot sein, sagt die Performance-Ikone selbst, so abenteuerlich ist ihre Kunst. Zu ihrem 80. Geburtstag erscheint nun die berühmteste Biografie über sie erstmals auf Deutsch.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>29.11. 17:08</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/kultur/literatur/yang-shuang-zi-ich-wollte-darueber-schreiben-dass-frauen-ein-begehren-haben-a-cda24b5d-458d-4bfc-9f6d-3e9d94df8057#ref=rss" target="_blank" rel="noopener">Yang Shuang-zi: »Ich wollte darüber schreiben, dass Frauen ein Begehren haben«</a></h3>
+<p class="teaser" lang="de">Ihr Roman erzählt eine homosexuelle Beziehungsgeschichte im kolonialen Taiwan und wird mit Preisen überschüttet. Hier spricht Yang Shuang-zi über die Erotik des Essens und die Sorge um ihr Land.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>29.11. 14:43</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/kultur/blade-runner-2099-ist-das-die-zukunft-von-der-jeff-bezos-traeumt-neue-prime-video-serie-a-9300d410-7e13-499d-9d5a-c0031e9f4759#ref=rss" target="_blank" rel="noopener">»Blade Runner 2099«: Ist das die Zukunft, von der Jeff Bezos träumt? – neue Prime-Video-Serie</a></h3>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>29.11. 13:50</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/kultur/beach-boys-mike-love-tot-nachruf-li.3587813" target="_blank" rel="noopener">Nachruf: Die Fundamentalopposition</a></h3>
+<p class="teaser" lang="de">Der sehr klagefreudige Sänger Mike Love, der ein paar der allerschönsten Chöre des Pop in diese Welt geschickt hat, ist tot. Nachruf auf einen, der viel dafür getan hat, sich den Ruf zu ruinieren.</p>
+</article></div></section>
+<section id="wissen"><h2>科學・教育 <span>Wissen &amp; Bildung</span></h2><div class="grid"><article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>03:34</time></div>
+<h3 lang="de"><a href="https://www.focus.de/wissen/surreal-tiefseeforscher-entdecken-frachtcontainer-voller-haushaltsgeraete-in-1500-metern-tiefe_9d639fe0-0263-4a8c-833e-af20782425f9.html" target="_blank" rel="noopener">„Surreal“: Tiefseeforscher entdecken Frachtcontainer voller Haushaltsgeräte in 1500 Metern Tiefe</a></h3>
+<p class="teaser" lang="de">In 1500 Metern Tiefe entdeckten Forscher ein skurriles Trümmerfeld aus Waschmaschinen, Kühlschränken und anderen Haushaltsgeräten. Die Herkunft der Geräte gibt Rätsel auf.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:16</time></div>
+<h3 lang="de"><a href="https://www.focus.de/wissen/rekord-in-6800-metern-meerestiefe-spuren-eines-vulkanausbruchs-am-hang-des-marianengrabens-entdeckt_caaf606b-ec0e-4e81-9b39-d3680e14510f.html" target="_blank" rel="noopener">Rekord in 6800 Metern Meerestiefe: Spuren eines Vulkanausbruchs am Hang des Marianengrabens entdeckt</a></h3>
+<p class="teaser" lang="de">Am Marianengraben haben Geologen Überreste eines explosiven Vulkanausbruchs in mehr als 6000 Meter Tiefe gefunden. Es handelt sich um die tiefste bekannte Unterwasser-Eruption.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:00</time></div>
+<h3 lang="de"><a href="https://www.focus.de/wissen/55-316-plastikboxen-entdeckt-illegale-oktopusfischerei-im-thrakischen-meer-ausser-kontrolle_6e83f57b-27c7-4cc8-96d1-009110d2dbb4.html" target="_blank" rel="noopener">55.316 Plastikboxen entdeckt: Illegale Oktopusfischerei im Thrakischen Meer außer Kontrolle</a></h3>
+<p class="teaser" lang="de">Illegale Fischerei mit Plastikboxen belastet das Thrakische Meer schwer – und gefährdet Oktopusse und das gesamte Ökosystem. Freiwillige und Behörden räumten bereits Zehntausende Boxen aus dem Wasser.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>00:35</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wissenschaft/natur/haustiere-ein-hund-kann-deine-angst-riechen-das-stimmt-wirklich-a-75a5e3eb-f317-4bc1-ab1c-0ac275ca2265#ref=rss" target="_blank" rel="noopener">Haustiere: »›Ein Hund kann Deine Angst riechen‹ – das stimmt wirklich«</a></h3>
+<p class="teaser" lang="de">Eine eigene Persönlichkeit auf vier Pfoten: Forscherin Friederike Range untersucht, wie Hunde und Menschen miteinander umgehen, was Tiere begreifen und ob ihre Liebe echt ist.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>00:00</time></div>
+<h3 lang="de"><a href="https://www.focus.de/wissen/mensch/koennte-einen-europaeischen-rekord-brechen-forscher-entdecken-70-millionen-jahre-alte-ueberreste-eines-titanosauriers_1809e1f9-314d-4b55-9382-619d126e93a8.html" target="_blank" rel="noopener">Könnte einen europäischen Rekord brechen: Forscher entdecken 70 Millionen Jahre alte Überreste eines Titanosauriers</a></h3>
+<p class="teaser" lang="de">In Katalonien wurde ein riesiger Saurierhals gefunden. Jetzt untersuchen Forscher, ob es sich dabei um eine neue Art handeln könnte – und ob er der größte Europas ist.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>29.11. 23:32</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/wissen/geist-soziales/goetz-aly-malinowskis-zitat-von-general-kleemann-ist-eine-montage-accg-201696258.html" target="_blank" rel="noopener">Streit um DHM-Ausstellung: Das vermeintliche Zitat des Generals ist eine Montage</a></h3>
+<p class="teaser" lang="de">Ein ernsthafter Streit um militärische Logik und völkermörderischen Wahn setzt die Einhaltung der Regeln der Quellenkritik voraus. Noch einmal zu Stephan Malinowski und zur Deportation der Juden von Rhodos.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>29.11. 22:55</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wissen/antarctica-insync-antarktis-expedition-meereis-li.3581802" target="_blank" rel="noopener">Antarktis: „El-Niño-Ereignisse können der Startpunkt für große Umbrüche sein“</a></h3>
+<p class="teaser" lang="de">Die Antarktis hat sich zuletzt abrupt verändert. Stehen jetzt weitere Kipppunkte an? Und wie lange wirkt der Südozean noch als Klima-Puffer? Das soll die größte Antarktis-Mission bislang klären. EIn Gespräch mit den Leitern.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>29.11. 21:56</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wissenschaft/mensch/zukunft-der-raumfahrt-koennen-wir-bald-menschen-in-winterschlaf-versetzen-a-7df894de-75b9-4dcc-a336-97755a7c1a7e#ref=rss" target="_blank" rel="noopener">Zukunft der Raumfahrt: Können wir bald Menschen in Winterschlaf versetzen?</a></h3>
+<p class="teaser" lang="de">Ein japanischer Forscher versetzt den Körper von Mäusen in einen Dauerschlummer. Gelänge das auch beim Menschen, könnte es Krankheiten aufhalten – und weite Reisen ins All erleichtern.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>29.11. 20:44</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wissen/jason-arday-queen-s-university-belfast-plagiat-entlastung-li.3587901" target="_blank" rel="noopener">Forschung: Weitere Uni entlastet Jason Arday von Plagiatsvorwurf</a></h3>
+<p class="teaser" lang="de">Auch die Queen’s University Belfast hat in einer Arbeit des umstrittenen Forschers keine Hinweise auf akademisches Fehlverhalten gefunden.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>29.11. 18:45</time></div>
+<h3 lang="de"><a href="https://www.focus.de/wissen/mensch/hier-koennte-ein-uraltes-riesiges-koenigsgrab-gestanden-haben-archaeologen-analysieren-in-alexandria-grabstaette_e5d38ed7-d1b4-49a8-a0bb-d5fa378fbae9.html" target="_blank" rel="noopener">Hier könnte ein uraltes, riesiges Königsgrab gestanden haben: Archäologen analysieren in Alexandria Grabstätte</a></h3>
+<p class="teaser" lang="de">Ein aktueller archäologischer Fund in Ägypten zeigt eine Reihe großer Fundamente. Sie gehörten womöglich zu einem Königsgrab.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>29.11. 18:30</time></div>
+<h3 lang="de"><a href="https://www.focus.de/wissen/in-der-natur-ausgestorben-neu-geborenes-ara-kueken-hope-soll-seine-papageien-art-retten_adeae0d0-0dda-43fa-911d-49ffaacd8aba.html" target="_blank" rel="noopener">In der Natur ausgestorben: Neu geborenes Ara-Küken „Hope“ soll seine Papageien-Art retten</a></h3>
+<p class="teaser" lang="de">Ein winziges, neu geborenes Küken könnte für eine der seltensten Papageienarten der Welt große Bedeutung haben. Der Spix-Ara gilt in freier Wildbahn als ausgestorben, jetzt gibt es neue Hoffnung.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>29.11. 18:23</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wissen/social-media-psychologie-studie-smartphone-zeitlimit-li.3585562" target="_blank" rel="noopener">Psychologie: Macht weniger Social-Media-Nutzung glücklicher? Müsste man mal versuchen</a></h3>
+<p class="teaser" lang="de">Studienergebnisse sind unklar, was es bewirkt, wenn man weniger Zeit mit sozialen Medien verbringt. Nun vermuten Forscher: Das liegt auch daran, dass es kaum einer schafft.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>29.11. 18:00</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/wissen/medizin-ernaehrung/diese-17-faktoren-schaden-der-gesundheit-am-meisten-viele-haben-wir-selbst-in-der-hand-accg-201709934.html" target="_blank" rel="noopener">Prävention: Was hält uns wirklich gesund?</a></h3>
+<p class="teaser" lang="de">Übergewicht, Bildung, Weltkriege: Wissenschaftler haben 17 Faktoren gefunden, die unsere Gesundheit in Gefahr bringen. Vieles hat man selbst in der Hand.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>29.11. 15:00</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/wissen/netzraetsel/netzraetsel-zurueck-in-die-zeit-der-hartgummitasten-accg-201715424.html" target="_blank" rel="noopener">Netzrätsel: Tasten aus Gummi</a></h3>
+<p class="teaser" lang="de">Es gibt so gut wie nichts, was es nicht gibt im Netz der Netze: Geniales, Kurioses, Nostalgisches und liebevoll Zweckfreies. Diesmal: der ultimative Heimcomputer-Emulator?</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>29.11. 13:10</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/arbeit/2026-11/lehrerin-gehalt-geld-sparen-kontoauszug" target="_blank" rel="noopener">Lehrerin: »Meine Eltern haben mir 150.000 Euro geschenkt«</a></h3>
+<p class="teaser" lang="de">Claudia, 38, verdient am Gymnasium in Teilzeit 4.000 Euro. Die Vorurteile über Lehrer nerven sie – auf die Pension allerdings schaut sie kritisch. Der Kontoauszug</p>
+</article></div></section>
+<section id="gesellschaft"><h2>社會 <span>Gesellschaft &amp; Panorama</span></h2><div class="grid"><article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>10:39</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/leute/judi-dench-ueber-kris-jenner-facelifts-und-das-geheimnis-eines-langen-lebens-a-aee9c879-81f7-413b-876f-d9de0a1428ca#ref=rss" target="_blank" rel="noopener">Judi Dench über Kris Jenner, Facelifts und das Geheimnis eines langen Lebens</a></h3>
+<p class="teaser" lang="de">Die britische Schauspielerin Judi Dench wird in Kürze 92 Jahre alt. In einem Interview hat sie nun über Schönheits-OPs und das Geheimnis für ein langes Leben gesprochen. Und einen Seitenhieb auf Kris Jenner untergebracht.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>09:30</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/gesellschaft/gesundheit/ebola-epidemie-im-kongo-mehr-als-6000-tote-accg-201728890.html" target="_blank" rel="noopener">Kongo: Bereits mehr als 6000 Tote durch Ebola-Epidemie</a></h3>
+<p class="teaser" lang="de">Fachleute gehen davon aus, dass sich das Virus mehrere Monate lang unentdeckt ausgebreitet hat. Die Todesrate bei dem Ausbruch in der Demokratischen Republik Kongo liegt bei schätzungsweise rund 50 Prozent.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>08:42</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/leute/harry-styles-in-melbourne-frau-stuerzt-von-absperrung-und-verletzt-sich-a-c837f73f-88b4-4313-a62b-ad2599419a9c#ref=rss" target="_blank" rel="noopener">Harry Styles in Melbourne: Frau stürzt von Absperrung und verletzt sich</a></h3>
+<p class="teaser" lang="de">Der Auftritt von Harry Styles war gerade vorbei, da posierte eine Frau im Stadion auf einem Metallgeländer für Fotos. Sie verlor das Gleichgewicht – und stürzte mehrere Meter in die Tiefe. Nun wird sie im Krankenhaus behandelt.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>05:06</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/gesellschaft/kriminalitaet/riese-von-tarapaca-sportler-dringen-in-chiles-nationalmonument-ein-14-festgenommen-201728729.html" target="_blank" rel="noopener">„Inakzeptabel“: 14 Läufer nach Betreten von archäologischer Stätte festgenommen</a></h3>
+<p class="teaser" lang="de">Eine Gruppe französischer Langstreckenläufer soll zu dem „Riese von Tarapacá“ in der chilenischen Wüste vorgedrungen sein. Chiles Kulturminister spricht von einer Straftat.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>04:36</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/gesellschaft/2026-11/collien-fernandes-christian-ulmen-mallorca-ermittlungen-spanien-gxe" target="_blank" rel="noopener">Collien Fernandes und Christian Ulmen: Ermittlungen gegen Christian Ulmen werden in Spanien fortgesetzt</a></h3>
+<p class="teaser" lang="de">Im Fall der von Collien Fernandes erhobenen Vorwürfe gegen Ulmen wird nun doch in Spanien ermittelt. Zuvor hatte das Gericht den Fall nach Deutschland überwiesen.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>04:34</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/katharina-thalbach-schauspielerin-findet-sich-als-privatperson-relativ-uninteressant-a-b9e0bf0e-80bf-420e-9cb9-987ba8ab1f11#ref=rss" target="_blank" rel="noopener">Katharina Thalbach: Schauspielerin findet sich »als Privatperson relativ uninteressant«</a></h3>
+<p class="teaser" lang="de">Sie liebt es, in andere Rollen zu schlüpfen: In einem Interview hat die Schauspielerin Katharina Thalbach verraten, warum das so ist – und wie man sich die Lust am Leben bewahrt.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>03:49</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/welt/senioren-bekommen-neue-sitzbank-fuer-bushaltestelle-neben-ueberdachtem-wartehaeuschen-man-moechte-nicht-im-regen-sitzen-muessen_da1fc282-ba16-448b-8250-b66c3b882ab5.html" target="_blank" rel="noopener">Senioren bekommen neue Sitzbank für Bushaltestelle – neben überdachtem Wartehäuschen: „Man möchte nicht im Regen sitzen müssen“</a></h3>
+<p class="teaser" lang="de">Eine neue Sitzbank an der Bushaltestelle eines Pensionistenwohnhauses in Wien sorgt bei den Senioren für wenig Freude. Sie steht ungeschützt neben dem überdachten Wartehäuschen.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>03:31</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/justiz/im-verhoer-korrupte-justiz-4-der-16-tonnen-koks-deal-spiegel-tv-a-67ae0c50-2623-408b-b300-ec05ccab1288#ref=rss" target="_blank" rel="noopener">»Im Verhör«: Korrupte Justiz (4): Der 16-Tonnen-Koks-Deal - SPIEGEL TV)</a></h3>
+<p class="teaser" lang="de">Mehr als Tausend Polizisten stürmen rund 60 Wohnungen: Doch die Gangster entgehen der Festnahme – dank einem gekauften Staatsanwalt.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>03:26</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/zwei-teenager-sterben-nach-schwerem-unfall-im-odenwald_343a2950-04ae-4e96-95f9-f2083f830ffe.html" target="_blank" rel="noopener">Zwei Teenager sterben nach schwerem Unfall im Odenwald</a></h3>
+<p class="teaser" lang="de">Bei einem schweren Verkehrsunfall im Odenwaldkreis sind zwei junge Menschen im Alter von 17 und 19 Jahren ums Leben gekommen.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>02:00</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/welt/anja-48-wagt-neuanfang-deutsche-gruendet-in-spanischem-5000-einwohner-dorf-eine-sprachschule_256f424e-2ca6-40b5-b548-91b130888633.html" target="_blank" rel="noopener">Anja (48) wagt Neuanfang: Deutsche gründet in spanischem 5000-Einwohner-Dorf eine Sprachschule</a></h3>
+<p class="teaser" lang="de">Trotz sicherem Job in Deutschland wagte Anja vor mehr als 20 Jahren den Neuanfang. Heute betreibt sie mit ihrem Mann eine Sprachschule in einem spanischen Dorf mit nur 5000 Einwohnern.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>02:00</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/welt/noch-nie-so-etwas-schoenes-gesehen-tom-verwandelt-seine-blumen-in-tausende-eiskugeln_67d849d1-909f-424c-8031-dd07ec309e14.html" target="_blank" rel="noopener">„Noch nie so etwas Schönes gesehen“: Tom verwandelt seine Blumen in Tausende Eiskugeln</a></h3>
+<p class="teaser" lang="de">Tausende kleine Eiskugeln bedecken ein Hortensienfeld in den Niederlanden und sorgen für einen ungewöhnlichen Anblick. Gärtner Tom van den Berg will damit seine Pflanzen schützen.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>01:57</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/familie/2026-11/ki-kinder-gehirn-dana-suskind" target="_blank" rel="noopener">Kindheit und KI: »Keiner kann wollen, dass Kinder Teil eines Menschenexperiments sind«</a></h3>
+<p class="teaser" lang="de">KI durchdringt den Alltag, auch den unserer Kinder. Was bewirkt der Umgang damit in einem so jungen Gehirn? Die Kinderärztin Dana Suskind erforscht genau das.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:50</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/welt/12-meter-lang-und-6-meter-hoch-marco-55-baut-riesigen-reptilienschaedel-aus-entwurzelten-baeumen_ccf78f6b-b7c2-48c2-995f-0fa9c160b135.html" target="_blank" rel="noopener">12 Meter lang und 6 Meter hoch: Marco (55) baut riesigen Reptilienschädel aus entwurzelten Bäumen</a></h3>
+<p class="teaser" lang="de">Aus den Wurzeln vom Sturm Vaia schuf Marco Martalar in Südtirol einen sechs Meter hohen Schädel. „Lacerta Prima“ erinnert an ein urzeitliches Reptil.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:42</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/welt/werden-nachts-davon-wach-seit-zwei-jahren-leitet-ein-dorf-unter-gestank-von-faulendem-fleisch_23e496ea-393d-4827-b79e-f48ff554d880.html" target="_blank" rel="noopener">„Werden nachts davon wach“: Seit zwei Jahren leitet ein Dorf unter Gestank von faulendem Fleisch</a></h3>
+<p class="teaser" lang="de">Seit zwei Jahren berichten Bewohner von Appels über penetranten Gestank. Die geplante neue Kläranlage soll frühestens 2027 für Entlastung sorgen.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>01:07</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/2026/51/soest-fall-krankenpfleger-gefangenschaft" target="_blank" rel="noopener">Fall in Soest: Die Unsichtbare</a></h3>
+<p class="teaser" lang="de">Eine Frau wird obdachlos, sucht Schutz bei ihrer einzigen Freundin und deren Partner. Dort wird sie gequält und erniedrigt. Wie entsteht derart Monströses?</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>00:51</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/gesellschaft/menschen/pfarrer-in-schottland-geht-glauben-nur-auf-deutsch-accg-201665746.html" target="_blank" rel="noopener">Pfarrer in Schottland: „In seiner Muttersprache macht man zwei Dinge: zählen und beten“</a></h3>
+<p class="teaser" lang="de">Pfarrer Matthias Kaffka betreut von Edinburgh aus 250 deutschstämmige Gemeindemitglieder in Schottland und Nordengland. Er versteht seinen Dienst auch als gelebte Völkerverständigung.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>00:30</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/kelly-osbourne-nach-tod-ihres-vaters-ich-sehe-meinen-dad-jeden-tag-laecheln-ist-das-nicht-wunderschoen-a-095917c3-d3e3-41e3-98cf-2449fb75b11e#ref=rss" target="_blank" rel="noopener">Kelly Osbourne nach Tod ihres Vaters Ozzy Osbourne: »Ich sehe meinen Dad jeden Tag lächeln«</a></h3>
+<p class="teaser" lang="de">Als ihr Vater im vergangenen Jahr starb, brach für Kelly Osbourne eine Welt zusammen. Im Interview mit dem britischen »Telegraph« spricht die Tochter des Black-Sabbath-Frontmanns über ihre Trauer – und den Hass im Netz.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>00:14</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/gesellschaft/starkoch-juan-amador-tot-ein-kuenstler-an-herd-und-leinwand-accg-201727402.html" target="_blank" rel="noopener">Juan Amador gestorben: Ein Künstler an Herd und Leinwand</a></h3>
+<p class="teaser" lang="de">Jeweils drei Michelin-Sterne in drei verschiedenen Städten hat er sich erkocht und dabei die deutsche und österreichische Spitzenküche geprägt wie kaum ein Zweiter. Jetzt ist Juan Amador im Alter von 57 Jahren in Wien gestorben.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>29.11. 21:41</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/gesellschaft/ungluecke/14-jaehriger-stirbt-in-freizeitbad-auf-der-schwaebischen-alb-accg-201727659.html" target="_blank" rel="noopener">Albstadt: 14-Jähriger stirbt bei Unfall in Freizeitbad</a></h3>
+<p class="teaser" lang="de">Zwei Besucher fanden den Jungen am Samstag leblos in einer Wildwasserrutsche. Versuche, ihn wiederzubeleben scheiterten. Das Bad will sich zu dem Unfall nicht äußern.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>29.11. 21:29</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/freizeitbad-badkap-in-albstadt-teenager-leblos-im-freizeitbad-aufgefunden-a-c27e27d4-9c90-45f6-ba1f-3735922904e5#ref=rss" target="_blank" rel="noopener">Albstadt: Teenager leblos im Freizeitbad badkap aufgefunden</a></h3>
+<p class="teaser" lang="de">Zwei Besucher entdeckten den Jungen in einem Becken der Rutsche: In einem Freizeitbad in Albstadt wurde ein 14-Jähriger leblos aufgefunden. Wie es zu dem tödlichen Unfall kommen konnte, ist noch unklar.</p>
+</article>
+<article class="item" data-p="faz">
+<div class="meta"><span class="badge" style="--c:#33598f">FAZ</span><time>29.11. 21:21</time></div>
+<h3 lang="de"><a href="https://www.faz.net/aktuell/gesellschaft/frachtkahn-rammt-bir-hakeim-bruecke-in-paris-accg-201727819.html" target="_blank" rel="noopener">Beim Eiffelturm: Frachtkahn rammt berühmte Brücke in Paris</a></h3>
+<p class="teaser" lang="de">Sie ist für ihren Blick auf den Eiffelturm berühmt: Nun hat ein Frachtschiff einen Pfeiler der Bir-Hakeim-Brücke in Paris gerammt. Ein Architekt hat Schäden festgestellt.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>29.11. 18:30</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/panorama/katy-perry-justin-trudeau-thomas-haessler-ralf-duemmel-leute-li.3587272" target="_blank" rel="noopener">Leute: Weltstars im Luxusabteil</a></h3>
+<p class="teaser" lang="de">Katy Perry und Justin Trudeau machen eine Glamour-Bahnreise nach Venedig, „Icke“ Häßler rettet seine Berliner Stammkneipe, und Judi Dench hatte Angst vor ihrer Rolle in den „James Bond“-Filmen.</p>
+</article></div></section>
+</main>
+<footer>
+  <p>本次未產生中文翻譯（deep-translator: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand u）。標題與導言著作權屬各報社，點標題閱讀原文（部分為付費內容）。時間為台灣時間。</p>
+  <details><summary>來源狀態 Quellenstatus：35/35 正常</summary><table><tr><th>FAZ</th><td><span class="ok" title="https://www.faz.net/rss/aktuell/ — 5 Artikel">✓ 頭條</span> <span class="ok" title="https://www.faz.net/rss/aktuell/politik/inland/ — 6 Artikel">✓ 德國政治</span> <span class="ok" title="https://www.faz.net/rss/aktuell/politik/ausland/ — 6 Artikel">✓ 國際</span> <span class="ok" title="https://www.faz.net/rss/aktuell/wirtschaft/ — 6 Artikel">✓ 經濟</span> <span class="ok" title="https://www.faz.net/rss/aktuell/feuilleton/ — 6 Artikel">✓ 文化・藝文</span> <span class="ok" title="https://www.faz.net/rss/aktuell/wissen/ — 3 Artikel">✓ 科學・教育</span> <span class="ok" title="https://www.faz.net/rss/aktuell/gesellschaft/ — 6 Artikel">✓ 社會</span></td></tr><tr><th>SZ</th><td><span class="ok" title="https://rss.sueddeutsche.de/rss/Topthemen — 5 Artikel">✓ 頭條</span> <span class="ok" title="https://rss.sueddeutsche.de/rss/Politik — 6 Artikel">✓ 德國政治</span> <span class="ok" title="https://rss.sueddeutsche.de/rss/Wirtschaft — 6 Artikel">✓ 經濟</span> <span class="ok" title="https://rss.sueddeutsche.de/rss/Kultur — 5 Artikel">✓ 文化・藝文</span> <span class="ok" title="https://rss.sueddeutsche.de/rss/Wissen — 3 Artikel">✓ 科學・教育</span> <span class="ok" title="https://rss.sueddeutsche.de/rss/Bildung — 0 Artikel">✓ 科學・教育</span> <span class="ok" title="https://rss.sueddeutsche.de/rss/Panorama — 1 Artikel">✓ 社會</span></td></tr><tr><th>ZEIT</th><td><span class="ok" title="https://newsfeed.zeit.de/index — 5 Artikel">✓ 頭條</span> <span class="ok" title="https://newsfeed.zeit.de/politik/deutschland/index — 6 Artikel">✓ 德國政治</span> <span class="ok" title="https://newsfeed.zeit.de/politik/ausland/index — 6 Artikel">✓ 國際</span> <span class="ok" title="https://newsfeed.zeit.de/wirtschaft/index — 6 Artikel">✓ 經濟</span> <span class="ok" title="https://newsfeed.zeit.de/entdecken/index — 6 Artikel">✓ 文化・藝文</span> <span class="ok" title="https://newsfeed.zeit.de/gesundheit/index — 0 Artikel">✓ 科學・教育</span> <span class="ok" title="https://newsfeed.zeit.de/arbeit/index — 4 Artikel">✓ 科學・教育</span> <span class="ok" title="https://newsfeed.zeit.de/gesellschaft/index — 5 Artikel">✓ 社會</span></td></tr><tr><th>SPIEGEL</th><td><span class="ok" title="https://www.spiegel.de/schlagzeilen/tops/index.rss — 5 Artikel">✓ 頭條</span> <span class="ok" title="https://www.spiegel.de/politik/deutschland/index.rss — 6 Artikel">✓ 德國政治</span> <span class="ok" title="https://www.spiegel.de/ausland/index.rss — 6 Artikel">✓ 國際</span> <span class="ok" title="https://www.spiegel.de/wirtschaft/index.rss — 3 Artikel">✓ 經濟</span> <span class="ok" title="https://www.spiegel.de/kultur/index.rss — 6 Artikel">✓ 文化・藝文</span> <span class="ok" title="https://www.spiegel.de/wissenschaft/index.rss — 2 Artikel">✓ 科學・教育</span> <span class="ok" title="https://www.spiegel.de/panorama/index.rss — 6 Artikel">✓ 社會</span></td></tr><tr><th>FOCUS</th><td><span class="ok" title="https://rss.focus.de/ — 5 Artikel">✓ 頭條</span> <span class="ok" title="https://rss.focus.de/politik/ — 6 Artikel">✓ 德國政治</span> <span class="ok" title="https://rss.focus.de/finanzen/ — 6 Artikel">✓ 經濟</span> <span class="ok" title="https://rss.focus.de/kultur/ — 6 Artikel">✓ 文化・藝文</span> <span class="ok" title="https://rss.focus.de/wissen/ — 6 Artikel">✓ 科學・教育</span> <span class="ok" title="https://rss.focus.de/panorama/ — 6 Artikel">✓ 社會</span></td></tr></table></details>
+</footer>
+<script>
+(function () {
+  var KEY = "presseschau-prefs", prefs = { zh: true, teaser: true, hidden: [] };
+  try { var s = JSON.parse(localStorage.getItem(KEY) || "{}"); for (var k in s) prefs[k] = s[k]; } catch (e) {}
+  function apply() {
+    document.body.classList.toggle("no-zh", !prefs.zh);
+    document.body.classList.toggle("no-teaser", !prefs.teaser);
+    document.getElementById("t-zh").setAttribute("aria-pressed", prefs.zh);
+    document.getElementById("t-teaser").setAttribute("aria-pressed", prefs.teaser);
+    document.querySelectorAll("[data-chip]").forEach(function (b) {
+      b.setAttribute("aria-pressed", prefs.hidden.indexOf(b.dataset.chip) < 0);
+    });
+    document.querySelectorAll("[data-p]").forEach(function (el) {
+      el.hidden = prefs.hidden.indexOf(el.dataset.p) >= 0;
+    });
+    try { localStorage.setItem(KEY, JSON.stringify(prefs)); } catch (e) {}
+  }
+  document.getElementById("t-zh").onclick = function () { prefs.zh = !prefs.zh; apply(); };
+  document.getElementById("t-teaser").onclick = function () { prefs.teaser = !prefs.teaser; apply(); };
+  document.querySelectorAll("[data-chip]").forEach(function (b) {
+    b.onclick = function () {
+      var id = b.dataset.chip, i = prefs.hidden.indexOf(id);
+      if (i >= 0) prefs.hidden.splice(i, 1); else prefs.hidden.push(id);
+      apply();
+    };
+  });
+  apply();
+})();
+</script>
+</body>
+</html>

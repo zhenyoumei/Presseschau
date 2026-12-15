@@ -1,0 +1,1728 @@
+{
+ "generated": "2026-12-16T00:04:09.916483+08:00",
+ "translated": true,
+ "translation_errors": [],
+ "items": [
+  {
+   "paper": "sz",
+   "topic": "top",
+   "title": "USA: Merz: Keine Normalisierung der Russland-Beziehungen",
+   "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-merz-putin-g20-gipfel-russland-li.3593852",
+   "key": "https://www.sueddeutsche.de/politik/usa-news-liveblog-merz-putin-g20-gipfel-russland-li.3593852",
+   "summary": "Beim G-20-Gipfel hätten die Redner Kremlchef Putin aufgefordert, den Ukraine-Krieg zu beenden und Friedensverhandlungen zu ermöglichen. Bis dahin werde man den Druck auf Moskau erhöhen.",
+   "time": "2026-12-15T15:40:01+00:00",
+   "title_zh": "美國：梅爾茲：未實現與俄羅斯關係正常化",
+   "summary_zh": "在二十國集團峰會上，發言者呼籲克里姆林宮領導人普丁結束烏克蘭戰爭並啟動和平談判。到那時，莫斯科面臨的壓力將會加大。"
+  },
+  {
+   "paper": "sz",
+   "topic": "top",
+   "title": "Quantencomputing und KI: Bayern treibt seine Hightech-Agenda voran",
+   "link": "https://www.sueddeutsche.de/bayern/bayern-hightech-agenda-soeder-blume-li.3596532",
+   "key": "https://www.sueddeutsche.de/bayern/bayern-hightech-agenda-soeder-blume-li.3596532",
+   "summary": "Der Freistaat will auch in den kommenden Jahren viel Geld in Hightech, KI und andere Spitzentechnologie investieren, kündigt Ministerpräsident Markus Söder an.",
+   "time": "2026-12-15T14:41:20+00:00",
+   "title_zh": "量子運算與人工智慧：巴伐利亞正在推進其高科技議程",
+   "summary_zh": "總理馬庫斯·索德宣布，自由州希望在未來幾年在高科技、人工智慧和其他尖端技術上投入大量資金。"
+  },
+  {
+   "paper": "sz",
+   "topic": "top",
+   "title": "G-20-Gipfel: Merz, Meloni und Burnham retten die Ehre Europas",
+   "link": "https://www.sueddeutsche.de/meinung/merz-trump-putin-g20-li.3596502",
+   "key": "https://www.sueddeutsche.de/meinung/merz-trump-putin-g20-li.3596502",
+   "summary": "Die Mittelmächte behaupten sich auf Trumps Bühne mit klaren Ansagen an Putin. Aber der Gastgeber besteht auch hier darauf, dass nur er die Regeln festlegt.",
+   "time": "2026-12-15T14:14:53+00:00",
+   "title_zh": "G-20 高峰會：梅爾茨、梅洛尼和伯納姆拯救歐洲榮譽",
+   "summary_zh": "中等強國在川普的舞台上維護自己的地位，向普丁發出明確的訊息。但在這裡，主持人也堅持只有他才能訂定規則。"
+  },
+  {
+   "paper": "sz",
+   "topic": "top",
+   "title": "Sachsen-Anhalt: Die Doppelrolle des Ulrich Siegmund",
+   "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-afd-siegmund-regierunsgerklaerung-li.3596244",
+   "key": "https://www.sueddeutsche.de/politik/sachsen-anhalt-afd-siegmund-regierunsgerklaerung-li.3596244",
+   "summary": "In seiner ersten Regierungserklärung gibt der AfD-Ministerpräsident von Sachsen-Anhalt den Versöhner und Verkäufer – und wird umgehend von seinem Fraktionschef konterkariert. Der holt zum Rundumschlag aus.",
+   "time": "2026-12-15T14:13:13+00:00",
+   "title_zh": "薩克森-安哈特：烏爾里希·西格蒙德的雙重角色",
+   "summary_zh": "在他的第一份政府聲明中，薩克森-安哈特州選擇黨總理似乎是調解人和賣家，但他的議會黨團領導人立即反駁。他揮拳打出全能拳。"
+  },
+  {
+   "paper": "sz",
+   "topic": "top",
+   "title": "FC Bayern: Alte, neue Problemposition",
+   "link": "https://www.sueddeutsche.de/sport/fc-bayern-probleme-abwehr-stanisic-laimer-li.3596550",
+   "key": "https://www.sueddeutsche.de/sport/fc-bayern-probleme-abwehr-stanisic-laimer-li.3596550",
+   "summary": "Schwachstelle rechts hinten: Die TSG Hoffenheim attackierte den FC Bayern vor allem über die Seite, auf der Josip Stanisic den verletzten Konrad Laimer vertritt – und sich dabei gerade schwertut.",
+   "time": "2026-12-15T14:10:54+00:00",
+   "title_zh": "拜仁慕尼黑：舊的、新的問題位置",
+   "summary_zh": "右後衛的弱點：霍芬海姆主要從約瑟普·斯坦尼西奇代表受傷的康拉德·萊默的一側進攻拜仁慕尼黑，但目前正在掙扎。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "top",
+   "title": "Angriff in Solingen: Mann mit Kippa in Solingen angegriffen und verletzt",
+   "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/angriff-solingen-antisemitismus-kippa-staatsschutz",
+   "key": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/angriff-solingen-antisemitismus-kippa-staatsschutz",
+   "summary": "In einer Unterführung im Solinger Bahnhof ist ein Mann bei einem mutmaßlich antisemitisch motivierten Angriff durch Schläge verletzt worden. Der Staatsschutz ermittelt.",
+   "time": "2026-12-15T15:56:14+00:00",
+   "title_zh": "索林根襲擊：戴著圓頂小帽的男子在索林根遭到襲擊並受傷",
+   "summary_zh": "在索林根火車站的地下通道中，一名男子在一次據稱出於反猶太情緒的襲擊中被毆打受傷。國家安全部門正在調查。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "top",
+   "title": "Ulrich Siegmund: Wie weit kann die AfD in Sachsen-Anhalt gehen?",
+   "link": "https://www.zeit.de/politik/2026-12/ulrich-siegmund-afd-sachsen-anhalt-kurswechsel-nachrichtenpodcast",
+   "key": "https://www.zeit.de/politik/2026-12/ulrich-siegmund-afd-sachsen-anhalt-kurswechsel-nachrichtenpodcast",
+   "summary": "Ulrich Siegmund kündigt einen radikalen Kurswechsel und harte Einsparungen an. Kann er auf die Opposition zählen? Und: Etappensieg für den Bund im Maskenstreit.",
+   "time": "2026-12-15T15:54:22+00:00",
+   "title_zh": "烏爾里希·西格蒙德：德國選擇黨在薩克森-安哈特州能走多遠？",
+   "summary_zh": "齊格蒙德 (Ulrich Siegmund) 宣布徹底改變路線並進行巨額節省。他能指望反對派嗎？並且：聯邦政府在口罩糾紛中取得階段性勝利。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "top",
+   "title": "Gesundheitskosten: Was steckt im großen Reformplan für stabile Beiträge?",
+   "link": "https://www.zeit.de/news/2026-12/15/kommission-weitere-massnahmen-fuer-stabile-beitraege-noetig",
+   "key": "https://www.zeit.de/news/2026-12/15/kommission-weitere-massnahmen-fuer-stabile-beitraege-noetig",
+   "summary": "",
+   "time": "2026-12-15T15:53:51+00:00",
+   "title_zh": "醫療費用：穩定繳費的大改革方案有哪些內容？",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "top",
+   "title": "Kampf gegen Steuerbetrug: Kampf gegen Steuerkriminalität: Neues Zentrum eröffnet",
+   "link": "https://www.zeit.de/news/2026-12/15/kampf-gegen-steuerkriminalitaet-neues-zentrum-eroeffnet",
+   "key": "https://www.zeit.de/news/2026-12/15/kampf-gegen-steuerkriminalitaet-neues-zentrum-eroeffnet",
+   "summary": "",
+   "time": "2026-12-15T15:52:38+00:00",
+   "title_zh": "打擊稅務詐欺：打擊稅務犯罪：新中心開業",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "top",
+   "title": "Merz dringt bei G20-Gipfel auf strukturierte Ukraine-Friedensverhandlungen",
+   "link": "https://www.zeit.de/video/2026-12/merz-dringt-bei-g20-gipfel-auf-strukturierte-ukraine-friedensverhandlungen",
+   "key": "https://www.zeit.de/video/2026-12/merz-dringt-bei-g20-gipfel-auf-strukturierte-ukraine-friedensverhandlungen",
+   "summary": "O-Ton Bundeskanzler Friedrich Merz: \"Wir wollen jetzt endlich Friedensverhandlungen. Diese sollten einer vereinbarten Agenda folgen.",
+   "time": "2026-12-15T15:50:42+00:00",
+   "title_zh": "梅爾茨在 G20 峰會上推動烏克蘭結構化和平談判",
+   "summary_zh": "原聲總理弗里德里希·梅爾茨：「我們現在終於希望進行和平談判。這些應該遵循商定的議程。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "top",
+   "title": "Ulrich Siegmund (AfD): Die erste Regierungserklärung - und was sie bedeutet",
+   "link": "https://www.spiegel.de/politik/deutschland/ulrich-siegmund-afd-die-erste-regierungserklaerung-und-was-sie-bedeutet-a-9f44c32e-40c4-4b9d-8e03-dca493597fed#ref=rss",
+   "key": "https://www.spiegel.de/politik/deutschland/ulrich-siegmund-afd-die-erste-regierungserklaerung-und-was-sie-bedeutet-a-9f44c32e-40c4-4b9d-8e03-dca493597fed",
+   "summary": "Ulrich Siegmund hat in seiner ersten Regierungserklärung viel gesagt, aber wenig erklärt. Klar scheint nun aber, mit welcher Strategie er seine Minderheitsregierung in Sachsen-Anhalt führen will.",
+   "time": "2026-12-15T14:39:00+00:00",
+   "title_zh": "烏爾里希·西格蒙德（AfD）：第一份政府聲明及其意義",
+   "summary_zh": "烏爾里希·西格蒙德在他的第一份政府聲明中說了很多，但解釋得很少。但現在似乎很清楚他想用哪種策略來領導薩克森-安哈特州的少數政府。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "top",
+   "title": "Ukraine: In der Ukrainefrage hat Merz jetzt ein neues Problem – seine Koalitionspartner",
+   "link": "https://www.spiegel.de/politik/deutschland/ukraine-in-der-ukrainefrage-hat-merz-jetzt-ein-neues-problem-seine-koalitionspartner-a-493bcc79-6b8d-4435-bb16-f23a042674a0#ref=rss",
+   "key": "https://www.spiegel.de/politik/deutschland/ukraine-in-der-ukrainefrage-hat-merz-jetzt-ein-neues-problem-seine-koalitionspartner-a-493bcc79-6b8d-4435-bb16-f23a042674a0",
+   "summary": "Der G20-Gipfel hat wieder gezeigt, dass die Europäer in der Auseinandersetzung auf sich gestellt sind. Umso wichtiger wäre, dass die Koalition in dieser Frage steht. Doch auch dort schwindet der Rückhalt.",
+   "time": "2026-12-15T14:30:00+00:00",
+   "title_zh": "烏克蘭：談到烏克蘭問題，梅爾茲現在有了新問題──他的聯盟夥伴",
+   "summary_zh": "G20峰會再次表明，歐洲人在這場爭端中只能靠自己。聯盟在這個議題上的立場就顯得格外重要。但那裡的支持也在減少。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "top",
+   "title": "Ukraine: Uno wirft Russland Auslöschung ukrainischer Identität vor",
+   "link": "https://www.spiegel.de/ausland/ukraine-uno-wirft-russland-ausloeschung-ukrainischer-identitaet-vor-a-b9fe6b99-1693-4886-a6e4-8b2e5c147101#ref=rss",
+   "key": "https://www.spiegel.de/ausland/ukraine-uno-wirft-russland-ausloeschung-ukrainischer-identitaet-vor-a-b9fe6b99-1693-4886-a6e4-8b2e5c147101",
+   "summary": "Wer sein Kind nicht an eine russische Schule schickt, dem droht der Verlust des Sorgerechts: Russland indoktriniert laut einem Uno-Bericht in den besetzten Gebieten Hunderttausende ukrainische Minderjährige.",
+   "time": "2026-12-15T15:52:00+00:00",
+   "title_zh": "烏克蘭：聯合國指責俄羅斯消除烏克蘭身份",
+   "summary_zh": "任何不將孩子送到俄羅斯學校的人都有可能失去監護權：根據聯合國的一份報告，俄羅斯正在被佔領土上對數十萬烏克蘭未成年人進行洗腦。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "top",
+   "title": "Bundesgerichtshof: BGH entscheidet in Verfahren um Corona-Masken",
+   "link": "https://www.spiegel.de/panorama/justiz/bundesgerichtshof-bgh-entscheidet-in-verfahren-um-corona-masken-a-38e79f0d-f989-4ff6-a986-67b3c14febf8#ref=rss",
+   "key": "https://www.spiegel.de/panorama/justiz/bundesgerichtshof-bgh-entscheidet-in-verfahren-um-corona-masken-a-38e79f0d-f989-4ff6-a986-67b3c14febf8",
+   "summary": "Der Bundesgerichtshof verhindert bei den Maskendeals von Jens Spahn das Schlimmste für den Bundeshaushalt. Vorbei ist der juristische Streit damit aber noch nicht.",
+   "time": "2026-12-15T14:08:00+00:00",
+   "title_zh": "聯邦法院：BGH 在有關電暈口罩的訴訟中做出裁決",
+   "summary_zh": "聯邦法院阻止延斯·斯潘 (Jens Spahn) 的口罩交易對聯邦預算造成最嚴重的影響。但法律糾紛尚未結束。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "top",
+   "title": "Krankenkassen, Ärzte und Co.: So soll das Gesundheitssystem gerettet werden",
+   "link": "https://www.spiegel.de/wirtschaft/service/hoehere-selbstbehalte-neue-hausaerzte-und-weniger-alkohol-so-soll-das-gesundheitssystem-gerettet-werden-a-b2ebdabd-2557-4257-8a65-97512156385b#ref=rss",
+   "key": "https://www.spiegel.de/wirtschaft/service/hoehere-selbstbehalte-neue-hausaerzte-und-weniger-alkohol-so-soll-das-gesundheitssystem-gerettet-werden-a-b2ebdabd-2557-4257-8a65-97512156385b",
+   "summary": "Die Kosten der Krankenkassen laufen aus dem Ruder. Eine Regierungskommission will mit einem Umbau des Gesundheitssystems gegensteuern. Für die Bürger würde das Umstellungen bedeuten.",
+   "time": "2026-12-15T12:37:00+00:00",
+   "title_zh": "健康保險公司、醫生和公司：這才是拯救醫療系統的方式",
+   "summary_zh": "健康保險費用正在失控。政府委員會希望透過重組衛生系統來解決這個問題。這對公民來說意味著改變。"
+  },
+  {
+   "paper": "focus",
+   "topic": "top",
+   "title": "23,5 Zentimeter lang: Biologen dokumentieren ersten Oktopus einer Tiefwasserart mit zwei Fortpflanzungsarmen",
+   "link": "https://www.focus.de/wissen/23-5-zentimeter-lang-biologen-dokumentieren-ersten-oktopus-einer-tiefwasserart-mit-zwei-fortpflanzungsarmen_41d616a4-5530-4dc5-b190-362325cf38a7.html",
+   "key": "https://www.focus.de/wissen/23-5-zentimeter-lang-biologen-dokumentieren-ersten-oktopus-einer-tiefwasserart-mit-zwei-fortpflanzungsarmen_41d616a4-5530-4dc5-b190-362325cf38a7.html",
+   "summary": "Biologen dokumentieren ersten Oktopus einer Tiefwasserart mit zwei Fortpflanzungsarmen",
+   "time": "2026-12-15T15:54:00+00:00",
+   "title_zh": "23.5公分長：生物學家記錄了第一隻有兩條生殖臂的深水章魚",
+   "summary_zh": "生物學家記錄了第一隻有兩條生殖臂的深水章魚"
+  },
+  {
+   "paper": "focus",
+   "topic": "top",
+   "title": "Victor (80) und Rita (74) gehen viermal pro Woche essen: „Wir können unser ganzes Geld ausgeben, wir haben keinen Grund zu sparen“",
+   "link": "https://www.focus.de/finanzen/victor-80-und-rita-74-gehen-viermal-pro-woche-essen-wir-koennen-unser-ganzes-geld-ausgeben-wir-haben-keinen-grund-zu-sparen_a60d31c2-e06c-4bc6-a0e3-ff242bb3b9b2.html",
+   "key": "https://www.focus.de/finanzen/victor-80-und-rita-74-gehen-viermal-pro-woche-essen-wir-koennen-unser-ganzes-geld-ausgeben-wir-haben-keinen-grund-zu-sparen_a60d31c2-e06c-4bc6-a0e3-ff242bb3b9b2.html",
+   "summary": "Vier Restaurantbesuche pro Woche, Reisen und Genuss: Victor und Rita wollen ihr Geld lieber zu Lebzeiten ausgeben. Für mögliche Erben zu sparen, sehen die beiden keinen Grund.",
+   "time": "2026-12-15T15:52:00+00:00",
+   "title_zh": "維克多（80 歲）和麗塔（74 歲）每週外出就餐四次：“我們可以花掉所有的錢，我們沒有理由存錢”",
+   "summary_zh": "每週去四次餐廳、旅行和享受：維克多和麗塔寧願在還活著的時候花錢。他們認為沒有理由為可能的繼承人儲蓄。"
+  },
+  {
+   "paper": "focus",
+   "topic": "top",
+   "title": "Kia PV7 Passenger: Großer Bruder für den erfolgreichen PV5",
+   "link": "https://www.focus.de/auto/fahrberichte/kia-pv7-passenger-grosser-bruder-fuer-den-erfolgreichen-pv5_d0ae9d31-1eff-4f3e-89a8-8d5cdfd54f89.html",
+   "key": "https://www.focus.de/auto/fahrberichte/kia-pv7-passenger-grosser-bruder-fuer-den-erfolgreichen-pv5_d0ae9d31-1eff-4f3e-89a8-8d5cdfd54f89.html",
+   "summary": "Entweder verhinderte 400-Volt-Technik Langstreckentauglichkeit oder die hohen Preise von E-Vans trieben Kunden in die Flucht. Wir zeigen, was der neue PV7 kann.",
+   "time": "2026-12-15T15:50:00+00:00",
+   "title_zh": "Kia PV7 Passenger：成功 PV5 的老大哥",
+   "summary_zh": "要么是 400 伏特技術使它們不適合長距離行駛，要么是電動貨車的高價格趕走了顧客。我們展示了新款 PV7 的功能。"
+  },
+  {
+   "paper": "focus",
+   "topic": "top",
+   "title": "Bei grober Fahrlässigkeit wird der Adventskranz-Brand teuer",
+   "link": "https://www.focus.de/finanzen/adventskranz-in-flammen-wann-die-versicherung-die-zahlung-kuerzt_3e5a2b1c-493a-4a8c-9f44-1f27a7a6f703.html",
+   "key": "https://www.focus.de/finanzen/adventskranz-in-flammen-wann-die-versicherung-die-zahlung-kuerzt_3e5a2b1c-493a-4a8c-9f44-1f27a7a6f703.html",
+   "summary": "Weihnachtskerzen können Wohnungsbrände auslösen. Wann Hausrat- und Wohngebäudeversicherungen zahlen und bei grober Fahrlässigkeit kürzen dürfen.",
+   "time": "2026-12-15T15:47:00+00:00",
+   "title_zh": "如果出現重大疏忽，降臨花圈火災的代價將會高昂",
+   "summary_zh": "聖誕蠟燭可能會引起房屋火災。當家庭財物和住宅建築保險可以支付並在發生重大過失時減少。"
+  },
+  {
+   "paper": "focus",
+   "topic": "top",
+   "title": "Landkreis Aschaffenburg: Frau schwer verletzt, Polizei fasst mutmaßlichen Täter",
+   "link": "https://www.focus.de/panorama/landkreis-aschaffenburg-frau-schwer-verletzt-taeter-flieht-keine-anhalter-mitnehmen_8fa61cc6-9287-4301-ac68-483939f22c41.html",
+   "key": "https://www.focus.de/panorama/landkreis-aschaffenburg-frau-schwer-verletzt-taeter-flieht-keine-anhalter-mitnehmen_8fa61cc6-9287-4301-ac68-483939f22c41.html",
+   "summary": "Eine Frau ist in Hösbach unweit der Landesgrenze von Bayern zu Hessen bei einer Gewalttat schwer verletzt worden.",
+   "time": "2026-12-15T15:46:00+00:00",
+   "title_zh": "阿沙芬堡地區：婦女重傷，警方逮捕犯罪嫌疑人",
+   "summary_zh": "一名婦女在距離巴伐利亞和黑森州邊界不遠的霍斯巴赫發生的暴力事件中受重傷。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "politik",
+   "title": "Medienstaatsverträge: Öffentlich-Rechtliche wollen weiter aus Sachsen-Anhalt berichten",
+   "link": "https://www.zeit.de/politik/deutschland/2026-12/medienstaatsvertraege-sachsen-anhalt-kuendigung-afd-bsw",
+   "key": "https://www.zeit.de/politik/deutschland/2026-12/medienstaatsvertraege-sachsen-anhalt-kuendigung-afd-bsw",
+   "summary": "Auch wenn der Magdeburger Landtag die Medienstaatsverträge kündigen sollte: ARD, ZDF und Deutschlandradio wollen ihre Berichterstattung aus Sachsen-Anhalt fortsetzen.",
+   "time": "2026-12-15T15:49:12+00:00",
+   "title_zh": "全國媒體合約：公共廣播公司希望繼續從薩克森-安哈特州報道",
+   "summary_zh": "即使馬格德堡州議會終止與國家媒體的合約：ARD、ZDF 和德國廣播電台仍希望繼續從薩克森-安哈特州進行報告。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "politik",
+   "title": "Bayern: Hubert Aiwangers Lebensgefährtin will nicht Chefin der Freien Wähler werden",
+   "link": "https://www.spiegel.de/politik/deutschland/bayern-hubert-aiwangers-lebensgefaehrtin-will-nicht-chefin-der-freien-waehler-werden-a-6d5884c8-9e3b-45f0-9159-c9062b2c5445#ref=rss",
+   "key": "https://www.spiegel.de/politik/deutschland/bayern-hubert-aiwangers-lebensgefaehrtin-will-nicht-chefin-der-freien-waehler-werden-a-6d5884c8-9e3b-45f0-9159-c9062b2c5445",
+   "summary": "Tanja Schweiger wird nach dem Tod ihres Partners Hubert Aiwanger nicht für den Parteivorsitz der Freien Wähler in Bayern kandidieren. Die Regensburger Landrätin sagte, sie müsse erst einmal für ihre Familie da sein.",
+   "time": "2026-12-15T15:32:00+00:00",
+   "title_zh": "巴伐利亞：休伯特·艾旺格的合夥人不想成為自由選民的領袖",
+   "summary_zh": "在她的伴侶休伯特·艾萬格去世後，塔妮亞·施威格將不會競選巴伐利亞自由選民黨的領導權。雷根斯堡地區行政長官表示，她必須先陪伴家人。"
+  },
+  {
+   "paper": "focus",
+   "topic": "politik",
+   "title": "21 Kommunalchefs fordern Burkhard Jung als Co-Chef der SPD",
+   "link": "https://www.focus.de/politik/deutschland/21-kommunalchefs-fordern-burkhard-jung-als-co-chef-der-spd_1369fa71-69fb-4fe8-8a94-b7bffcdc7851.html",
+   "key": "https://www.focus.de/politik/deutschland/21-kommunalchefs-fordern-burkhard-jung-als-co-chef-der-spd_1369fa71-69fb-4fe8-8a94-b7bffcdc7851.html",
+   "summary": "In einem Brief an Manuela Schwesig und Lars Klingbeil fordern 21 SPD-Kommunalchefs Burkhard Jung als Co-Chef der Partei.",
+   "time": "2026-12-15T15:04:00+00:00",
+   "title_zh": "21 名市領導人呼籲布克哈德·榮格 (Burkhard Jung) 擔任社會民主黨聯合領導人",
+   "summary_zh": "在寫給 Manuela Schwesig 和 Lars Klingbeil 的信中，21 位社會民主黨地方領導人要求 Burkhard Jung 擔任該黨聯合領導人。"
+  },
+  {
+   "paper": "focus",
+   "topic": "politik",
+   "title": "G20-Gipfel im Ticker: Merz nennt Putins G20-Auftritt „gründlich misslungen“",
+   "link": "https://www.focus.de/politik/ausland/g20-gipfel-im-ticker-merz-trifft-xi-und-modi-noch-vor-dem-start_6b163d24-ef73-4558-b35a-049121caf130.html",
+   "key": "https://www.focus.de/politik/ausland/g20-gipfel-im-ticker-merz-trifft-xi-und-modi-noch-vor-dem-start_6b163d24-ef73-4558-b35a-049121caf130.html",
+   "summary": "Ab Montag beraten etwa 30 Staats- und Regierungschefs beim G20-Gipfel in Miami. Bundeskanzler Merz knöpft sich in seiner Rede Russlands Außenminister Sergei Lawrow vor. Der G20-Gipfel im Ticker.",
+   "time": "2026-12-15T15:03:00+00:00",
+   "title_zh": "G20峰會預告：默茨稱普丁的G20亮相“徹底不成功”",
+   "summary_zh": "從週一開始，大約 30 位國家元首和政府首長將在邁阿密舉行的 G20 峰會上舉行會議。默茨總理在演講中將矛頭指向了俄羅斯外長拉夫羅夫。 G20 高峰會在行情中。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "politik",
+   "title": "Union und SPD schieben sich gegenseitig die Schuld für Reformblockade zu",
+   "link": "https://www.spiegel.de/politik/deutschland/union-und-spd-schieben-sich-gegenseitig-die-schuld-fuer-reformblockade-zu-a-19224727-79dc-4ed9-8047-15c212121e72#ref=rss",
+   "key": "https://www.spiegel.de/politik/deutschland/union-und-spd-schieben-sich-gegenseitig-die-schuld-fuer-reformblockade-zu-a-19224727-79dc-4ed9-8047-15c212121e72",
+   "summary": "Nach der Rente vertagt die schwarz-rote Koalition auch die Reform von Einkommensteuer und Arbeitsrecht. Nun streiten Union und SPD darüber, wer den politischen Schaden verursacht hat.",
+   "time": "2026-12-15T14:54:00+00:00",
+   "title_zh": "工會和社民黨互相指責對方阻礙改革",
+   "summary_zh": "退休金之後，黑紅聯盟也延後了所得稅和勞動法的改革。現在，工會和社民黨正在爭論誰造成了政治損害。"
+  },
+  {
+   "paper": "focus",
+   "topic": "politik",
+   "title": "Steuerreform scheitert: Bürokratiewelle droht, weil sich Union und SPD misstrauen",
+   "link": "https://www.focus.de/politik/deutschland/steuerreform-scheitert-buerokratiewelle-droht-weil-sich-union-und-spd-misstrauen_b8290126-4f38-4fa2-bb2f-dc244fa97f4c.html",
+   "key": "https://www.focus.de/politik/deutschland/steuerreform-scheitert-buerokratiewelle-droht-weil-sich-union-und-spd-misstrauen_b8290126-4f38-4fa2-bb2f-dc244fa97f4c.html",
+   "summary": "Union und SPD wollten Familien und Beschäftigte zum Jahreswechsel entlasten. Dank eines Streits über die Reichensteuer und das Arbeitsrecht kommt jetzt nicht einmal eine kleine Reform.",
+   "time": "2026-12-15T14:53:00+00:00",
+   "title_zh": "稅改失敗：由於工會和社民黨不信任，官僚主義浪潮威脅",
+   "summary_zh": "工會和社民黨希望在新年之際減輕家庭和員工的負擔。由於富人稅和勞動法的爭議，連一項小改革都不會到來。"
+  },
+  {
+   "paper": "sz",
+   "topic": "politik",
+   "title": "Helfer im Gazastreifen: Zwischen Angriff und Unterwanderung",
+   "link": "https://www.sueddeutsche.de/politik/gazastreifen-unrwa-hilfsorganisationen-hamas-aerzte-ohne-grenzen-israel-li.3594080",
+   "key": "https://www.sueddeutsche.de/politik/gazastreifen-unrwa-hilfsorganisationen-hamas-aerzte-ohne-grenzen-israel-li.3594080",
+   "summary": "Dort Israel, das Bomben schickt – hier die Hamas, die Macht ausübt: Hilfsorganisationen wie das UNRWA müssen sich im Gazastreifen gleichzeitig arrangieren und distanzieren.",
+   "time": "2026-12-15T14:39:27+00:00",
+   "title_zh": "加薩走廊的援助者：攻擊與滲透之間",
+   "summary_zh": "那裡是以色列發射炸彈，這裡是哈馬斯行使權力：像近東救濟工程處這樣的援助組織必須同時在加薩走廊做好安排並保持距離。"
+  },
+  {
+   "paper": "focus",
+   "topic": "politik",
+   "title": "Belgien sucht Ersatz für niederländische Fregatten: Frankreich bietet FDI für weniger Geld an an",
+   "link": "https://www.focus.de/politik/ausland/belgien-sucht-ersatz-fuer-niederlaendische-fregatten-frankreich-bietet-fdi-fuer-weniger-geld-an-an_be4c28f0-1f9e-431c-b70a-b79827a68934.html",
+   "key": "https://www.focus.de/politik/ausland/belgien-sucht-ersatz-fuer-niederlaendische-fregatten-frankreich-bietet-fdi-fuer-weniger-geld-an-an_be4c28f0-1f9e-431c-b70a-b79827a68934.html",
+   "summary": "Die neuen Fregatten für Belgien kommen später als geplant. Frankreich bietet nun eine Alternative an – und verspricht die erste Lieferung schon für 2030.",
+   "time": "2026-12-15T14:30:00+00:00",
+   "title_zh": "比利時正在尋找荷蘭護衛艦的替代品：法國以更少的資金提供外國直接投資",
+   "summary_zh": "比利時的新護衛艦交貨時間比計畫晚。法國現在提供了一種替代方案，並承諾最早於 2030 年首次交付。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "politik",
+   "title": "Bundeswehr: Was er sieht, gefällt ihm",
+   "link": "https://www.zeit.de/politik/deutschland/2026-12/bundeswehr-boris-pistorius-verteidigungsminister-standorte-musterung-restrukturierung",
+   "key": "https://www.zeit.de/politik/deutschland/2026-12/bundeswehr-boris-pistorius-verteidigungsminister-standorte-musterung-restrukturierung",
+   "summary": "Aber ist es auch genug? Lange wollte Boris Pistorius eine große Reform der Bundeswehr vermeiden. Nun setzt er sie doch durch. Die Kritik an ihm wächst.",
+   "time": "2026-12-15T14:29:50+00:00",
+   "title_zh": "德國聯邦國防軍：他喜歡他所看到的",
+   "summary_zh": "但這就足夠了嗎？長期以來，鮑里斯·皮斯托利斯希望避免對聯邦國防軍進行重大改革。現在他正在執行它。對他的批評越來越多。"
+  },
+  {
+   "paper": "focus",
+   "topic": "politik",
+   "title": "USA und Südkorea verhandeln über gemeinsames Militärkommando",
+   "link": "https://www.focus.de/politik/ausland/usa-und-suedkorea-verhandeln-ueber-gemeinsames-militaerkommando_47c784e8-20a5-47a4-82a0-b7cd6253df59.html",
+   "key": "https://www.focus.de/politik/ausland/usa-und-suedkorea-verhandeln-ueber-gemeinsames-militaerkommando_47c784e8-20a5-47a4-82a0-b7cd6253df59.html",
+   "summary": "Die US-Armee vernetzt ihre Luftabwehr in Südkorea. Zugleich verhandeln Seoul und Washington über die Führung ihrer Truppen im Kriegsfall.",
+   "time": "2026-12-15T14:29:00+00:00",
+   "title_zh": "美國和韓國正在談判聯合軍事指揮",
+   "summary_zh": "美國陸軍正在韓國建立防空網路。與此同時，首爾和華盛頓正在就發生戰爭時軍隊的領導權問題進行談判​​。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "politik",
+   "title": "Martin Sellner: Sparkasse Magdeburg muss kein Konto für Martin Sellner eröffnen",
+   "link": "https://www.zeit.de/politik/deutschland/2026-12/martin-sellner-sparkasse-magdeburg-konto-remigration-ovg",
+   "key": "https://www.zeit.de/politik/deutschland/2026-12/martin-sellner-sparkasse-magdeburg-konto-remigration-ovg",
+   "summary": "Mit seinem »Institut für Remigration« will der Rechtsextremist Martin Sellner in Sachsen-Anhalt politische Arbeit machen. Ein Geschäftskonto bleibt ihm vorerst verwehrt.",
+   "time": "2026-12-15T14:19:35+00:00",
+   "title_zh": "馬丁·塞爾納：馬格德堡儲蓄銀行不必為馬丁·塞爾納開設帳戶",
+   "summary_zh": "右翼極端分子馬丁·塞爾納希望透過他的「移民研究所」在薩克森-安哈特州開展政治工作。目前他的商業帳戶被拒絕。"
+  },
+  {
+   "paper": "sz",
+   "topic": "politik",
+   "title": "Sachsen-Anhalt: Siegmund kündigt harte Einsparungen an",
+   "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-ulrich-siegmund-afd-regierungserklaerung-sparmassnahmen-remigration-li.3596620",
+   "key": "https://www.sueddeutsche.de/politik/sachsen-anhalt-ulrich-siegmund-afd-regierungserklaerung-sparmassnahmen-remigration-li.3596620",
+   "summary": "Eine „Koordinierungsstelle Remigration“, weniger Fördermittel und neue Lehrpläne: Der neue AfD-Ministerpräsident gibt seine erste Regierungserklärung ab – geht aber selten ins Detail.",
+   "time": "2026-12-15T13:51:25+00:00",
+   "title_zh": "薩克森-安哈特：齊格蒙德宣布大幅節省開支",
+   "summary_zh": "「移民協調辦公室」、更少的資金和新課程：新選擇黨總理發表了他的第一份政府聲明，但很少詳細說明。"
+  },
+  {
+   "paper": "sz",
+   "topic": "politik",
+   "title": "Region Gomel: Größter Gefangenenaustausch im Ukraine-Krieg läuft",
+   "link": "https://www.sueddeutsche.de/politik/region-gomel-groesster-gefangenenaustausch-im-ukraine-krieg-laeuft-li.3596794",
+   "key": "https://www.sueddeutsche.de/politik/region-gomel-groesster-gefangenenaustausch-im-ukraine-krieg-laeuft-li.3596794",
+   "summary": "",
+   "time": "2026-12-15T13:51:07+00:00",
+   "title_zh": "戈梅利地區：烏克蘭戰爭中最大規模的戰俘交換正在進行",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "politik",
+   "title": "Trump-Gegner: US-Gericht weist Klage gegen Ex-FBI-Chef Comey ab",
+   "link": "https://www.sueddeutsche.de/politik/trump-gegner-us-gericht-weist-klage-gegen-ex-fbi-chef-comey-ab-li.3596788",
+   "key": "https://www.sueddeutsche.de/politik/trump-gegner-us-gericht-weist-klage-gegen-ex-fbi-chef-comey-ab-li.3596788",
+   "summary": "",
+   "time": "2026-12-15T13:43:01+00:00",
+   "title_zh": "川普對手：美國法院駁回對前聯邦調查局局長科米的訴訟",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "politik",
+   "title": "Außenkanzler Merz legt die Latte hoch für Schwesig und Söder",
+   "link": "https://www.focus.de/politik/ausland/aussenkanzler-merz-legt-die-latte-hoch-fuer-schwesig-und-soeder_5f0963d3-7c34-46cd-a346-c2ced50fbf45.html",
+   "key": "https://www.focus.de/politik/ausland/aussenkanzler-merz-legt-die-latte-hoch-fuer-schwesig-und-soeder_5f0963d3-7c34-46cd-a346-c2ced50fbf45.html",
+   "summary": "Beim G20-Gipfel überzeugt Friedrich Merz als Außenkanzler. Seine Attacke auf Lawrow richtet sich aber vor allem an die Menschen in Deutschland.",
+   "time": "2026-12-15T13:35:00+00:00",
+   "title_zh": "外國總理默茨為施韋西格和索德爾設定了很高的標準",
+   "summary_zh": "弗里德里希·梅爾茨 (Friedrich Merz) 作為外國總理在 G20 峰會上給人留下了深刻的印象。但他對拉夫羅夫的攻擊主要針對的是德國人民。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "politik",
+   "title": "Sachsen-Anhalt: Tillschneider empört sich über Debatte um sogenannte Bürgerwacht",
+   "link": "https://www.zeit.de/politik/deutschland/2026-12/buergerwacht-sachsen-anhalt-afd-hans-thomas-tillschneider-polizei-bayerische-sicherheitswacht",
+   "key": "https://www.zeit.de/politik/deutschland/2026-12/buergerwacht-sachsen-anhalt-afd-hans-thomas-tillschneider-polizei-bayerische-sicherheitswacht",
+   "summary": "Die AfD will in Sachsen-Anhalt eine Hilfspolizei gründen. Die sei explizit keine »Miliz«, sagt Hans-Thomas Tillschneider – und verweist auf Bayerns Sicherheitswacht.",
+   "time": "2026-12-15T12:56:58+00:00",
+   "title_zh": "薩克森-安哈特：蒂爾施奈德對所謂公民觀察的辯論感到憤怒",
+   "summary_zh": "德國選擇黨希望在薩克森-安哈特州建立一支輔助警察部隊。漢斯·托馬斯·蒂爾施奈德 (Hans-Thomas Tillschneider) 表示，這顯然不是“民兵”，他指的是巴伐利亞的保安人員。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "politik",
+   "title": "Corona-Masken: BGH entscheidet im Streit um Masken zugunsten der Bundesregierung",
+   "link": "https://www.zeit.de/politik/deutschland/2026-12/bgh-entscheidet-im-streit-um-masken-zugunsten-der-bundesregierung",
+   "key": "https://www.zeit.de/politik/deutschland/2026-12/bgh-entscheidet-im-streit-um-masken-zugunsten-der-bundesregierung",
+   "summary": "In mehreren Urteilen war der Bund verpflichtet worden, zu spät gelieferte Corona-Masken zu bezahlen. Der BGH hob die Entscheidungen auf. Insgesamt geht es um Milliarden.",
+   "time": "2026-12-15T12:46:21+00:00",
+   "title_zh": "電暈口罩：BGH 在口罩糾紛中作出有利於聯邦政府的裁決",
+   "summary_zh": "在多項判決中，聯邦政府有義務為延遲交付的新冠口罩支付費用。 BGH 推翻了這些決定。整體來說是數十億。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "politik",
+   "title": "Regierungserklärung in Sachsen-Anhalt: Das war die Regierungserklärung von Ulrich Siegmund",
+   "link": "https://www.zeit.de/politik/deutschland/2026-12/regierungserklaerung-ulrich-siegmund-sachsen-anhalt-liveblog",
+   "key": "https://www.zeit.de/politik/deutschland/2026-12/regierungserklaerung-ulrich-siegmund-sachsen-anhalt-liveblog",
+   "summary": "Der AfD-Ministerpräsident hat im Landtag aufgezeigt, wohin er Sachsen-Anhalt lenken will. Die Opposition warnt und mahnt. Das Liveblog zum Nachlesen",
+   "time": "2026-12-15T12:43:33+00:00",
+   "title_zh": "薩克森-安哈特州政府聲明：這是烏爾里希·西格蒙德 (Ulrich Siegmund) 的政府聲明",
+   "summary_zh": "德國選擇黨總理在州議會中表明了他希望領導薩克森-安哈特州的方向。反對派警告再警告。可供閱讀的即時博客"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "politik",
+   "title": "Sachsen-Anhalt: Wie rechtsextrem ist der neue Staatskanzleichef Laurens Nothdurft?",
+   "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-wie-rechtsextrem-ist-der-neue-staatskanzleichef-laurens-nothdurft-a-e799a326-9f0d-4ee2-a604-73b582f7d6df#ref=rss",
+   "key": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-wie-rechtsextrem-ist-der-neue-staatskanzleichef-laurens-nothdurft-a-e799a326-9f0d-4ee2-a604-73b582f7d6df",
+   "summary": "Die Verbindungen von Laurens Nothdurft zum Nationalsozialismus werden von der AfD meist abgewiegelt. Ein Bücherregal und ein Artikel aus seiner Zeit bei der HDJ werfen Fragen zur Radikalität des Neuen in Siegmunds Kabinett auf.",
+   "time": "2026-12-15T12:09:00+00:00",
+   "title_zh": "薩克森-安哈特：新任總理勞倫斯‧諾特杜夫特 (Laurens Nothdurft) 是多麼的右翼極端分子？",
+   "summary_zh": "勞倫斯·諾杜夫特與國家社會主義的連結大多被德國選擇黨淡化。一個書架和一篇他在 HDJ 期間發表的文章引發了人們對齊格蒙德內閣中新事物的激進主義的質疑。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "politik",
+   "title": "Sachsen-Anhalt: Ulrich Siegmund kündigt Sparmaßnahmen an",
+   "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ministerpraesident-ulrich-siegmund-kuendigt-sparmassnahmen-an-a-53da3d52-b4e1-4002-ad61-f45d17288596#ref=rss",
+   "key": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ministerpraesident-ulrich-siegmund-kuendigt-sparmassnahmen-an-a-53da3d52-b4e1-4002-ad61-f45d17288596",
+   "summary": "Die neue AfD-Regierung in Sachsen-Anhalt hat viel vor. Das Problem: der spärliche Haushalt. Ministerpräsident Siegmund will nun sparen – und gleichzeitig das 100-Tage-Programm seiner Partei umsetzen.",
+   "time": "2026-12-15T11:57:00+00:00",
+   "title_zh": "薩克森-安哈特：烏爾里希·西格蒙德宣布緊縮措施",
+   "summary_zh": "薩克森-安哈特州的新選擇黨政府有宏偉的計劃。問題是：預算微薄。西格蒙德總理現在想要省錢，同時實施黨的百日計畫。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wirtschaft",
+   "title": "AfD in Sachsen-Anhalt: Firmen stellen ihre Pläne für Investitionen infrage",
+   "link": "https://www.spiegel.de/wirtschaft/afd-in-sachsen-anhalt-firmen-stellen-ihre-plaene-fuer-investitionen-infrage-a-e62c992b-8ab5-47df-a263-f5603643c57f#ref=rss",
+   "key": "https://www.spiegel.de/wirtschaft/afd-in-sachsen-anhalt-firmen-stellen-ihre-plaene-fuer-investitionen-infrage-a-e62c992b-8ab5-47df-a263-f5603643c57f",
+   "summary": "AfD-Ministerpräsident Ulrich Siegmund will Firmen und Investoren anlocken. Das dürfte schwierig werden: Mehrere Unternehmen stellen ihre Investitionspläne auf den Prüfstand.",
+   "time": "2026-12-15T15:46:00+00:00",
+   "title_zh": "薩克森-安哈特州的選擇黨：公司正在質疑他們的投資計劃",
+   "summary_zh": "德國選擇黨總理烏爾里希·西格蒙德希望吸引公司和投資者。這可能很困難：幾家公司正在測試他們的投資計畫。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "wirtschaft",
+   "title": "BGH-Urteil zur Maskenaffäre : Wer von Verzeihen spricht, sollte sich selbst nicht ausnehmen",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/bgh-urteil-maskenaffaere-jens-spahn-bundesregierung",
+   "key": "https://www.zeit.de/wirtschaft/2026-12/bgh-urteil-maskenaffaere-jens-spahn-bundesregierung",
+   "summary": "Der Bund muss einen Großteil der bestellten Coronamasken wohl nicht bezahlen, sagt der Bundesgerichtshof. Doch schlechtes Regierungshandeln rechtfertigt das Urteil nicht.",
+   "time": "2026-12-15T15:16:52+00:00",
+   "title_zh": "BGH對口罩事件的裁決：任何談論寬恕的人都不應該排除自己",
+   "summary_zh": "聯邦法院表示，聯邦政府可能不需要支付大部分訂購的新冠口罩的費用。但糟糕的政府行為並不能證明這項判決是合理的。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "wirtschaft",
+   "title": "EZB-Präsident: EU-Parlament billigt Hernández de Cos als EZB-Präsidenten",
+   "link": "https://www.zeit.de/geld/2026-12/ezb-praesident-pablo-hernandez-de-cos-eu-parlament-christine-lagarde",
+   "key": "https://www.zeit.de/geld/2026-12/ezb-praesident-pablo-hernandez-de-cos-eu-parlament-christine-lagarde",
+   "summary": "Pablo Hernández de Cos soll Nachfolger von Christine Lagarde an der Spitze der Europäischen Zentralbank werden. Eine Mehrheit der EU-Abgeordneten unterstützt ihn.",
+   "time": "2026-12-15T15:14:37+00:00",
+   "title_zh": "歐洲央行行長：歐盟議會批准埃爾南德斯·德科斯擔任歐洲央行行長",
+   "summary_zh": "巴勃羅·埃爾南德斯·德科斯將接替克里斯蒂娜·拉加德擔任歐洲央行總裁。大多数欧盟议员支持他。"
+  },
+  {
+   "paper": "sz",
+   "topic": "wirtschaft",
+   "title": "Geld: Sie haben die neuen Euro-Scheine entworfen",
+   "link": "https://www.sueddeutsche.de/wirtschaft/euro-design-ezb-gisela-goppel-florian-toperngpong-li.3596510",
+   "key": "https://www.sueddeutsche.de/wirtschaft/euro-design-ezb-gisela-goppel-florian-toperngpong-li.3596510",
+   "summary": "Das Künstlerduo Gisela Goppel und Florian Toperngpong aus Regensburg gewinnt mit seinen Vogelmotiven den Wettbewerb der Europäischen Zentralbank.",
+   "time": "2026-12-15T14:26:09+00:00",
+   "title_zh": "貨幣：你設計了新的歐元紙幣",
+   "summary_zh": "來自雷根斯堡的藝術家組合 Gisela Goppel 和 Florian Toperngpong 憑藉其鳥類圖案贏得了歐洲央行競賽。"
+  },
+  {
+   "paper": "sz",
+   "topic": "wirtschaft",
+   "title": "Cyberangriffe: Im Kreuzfeuer der KI-Agenten",
+   "link": "https://www.sueddeutsche.de/wirtschaft/ergo-dkv-munich-re-hackerangriff-li.3596538",
+   "key": "https://www.sueddeutsche.de/wirtschaft/ergo-dkv-munich-re-hackerangriff-li.3596538",
+   "summary": "Die Webseite der Munich-Re-Tochter Ergo ist weiter nicht erreichbar, elf Tage nachdem der Konzern sie wegen Cyberattacken abgeschaltet hat. Auch andere Finanzdienstleister sehen die wachsende Zahl der Angriffe mit Sorge.",
+   "time": "2026-12-15T14:06:45+00:00",
+   "title_zh": "網路攻擊：人工智慧代理的交火",
+   "summary_zh": "慕尼黑再保險子公司 Ergo 的網站在該公司因網路攻擊而關閉十一天后，其網站仍然無法存取。其他金融服務提供者也對不斷增加的攻擊數量感到擔憂。"
+  },
+  {
+   "paper": "sz",
+   "topic": "wirtschaft",
+   "title": "Autoindustrie: EU-Parlament stimmt für Lockerung des „Verbrenner-Aus“",
+   "link": "https://www.sueddeutsche.de/wirtschaft/verbrenner-aus-eu-parlament-verbrennungsmotor-klimaregeln-autoindustrie-li.3596795",
+   "key": "https://www.sueddeutsche.de/wirtschaft/verbrenner-aus-eu-parlament-verbrennungsmotor-klimaregeln-autoindustrie-li.3596795",
+   "summary": "Wie viele Autos mit Verbrennungsmotor dürfen künftig noch neu zugelassen werden? Deutlich mehr als bislang vorgesehen, wenn es nach den Abgeordneten geht.",
+   "time": "2026-12-15T13:55:19+00:00",
+   "title_zh": "汽車業：歐盟議會投票放寬內燃機禁令",
+   "summary_zh": "未来将允许注册多少辆内燃机汽车？議員們表示，數量大大超過了先前的計畫。"
+  },
+  {
+   "paper": "focus",
+   "topic": "wirtschaft",
+   "title": "USA greifen in „historischem“ Deal nach Venezuelas Öl, aber jetzt wenden sich die Raffinerien wegen Qualitätsproblemen ab",
+   "link": "https://www.focus.de/finanzen/news/qualitaetsprobleme-verringern-die-us-nachfrage-nach-venezolanischem-oel-trotz-historischem-us-deal_d8d633aa-5bfa-4304-a284-1f92c7ed4e05.html",
+   "key": "https://www.focus.de/finanzen/news/qualitaetsprobleme-verringern-die-us-nachfrage-nach-venezolanischem-oel-trotz-historischem-us-deal_d8d633aa-5bfa-4304-a284-1f92c7ed4e05.html",
+   "summary": "Die Vereinigten Staaten wollten mehr Öl aus Venezuela kaufen. Jetzt nehmen die US-Raffinerien weniger ab. Dahinter stecken Qualitätsprobleme.",
+   "time": "2026-12-15T13:46:00+00:00",
+   "title_zh": "美國以「歷史性」交易攫取委內瑞拉石油，但現在煉油廠因品質問題而拒絕購買",
+   "summary_zh": "美国想从委内瑞拉购买更多石油。现在美国炼油厂的进口量正在减少。这背后存在着质量问题。"
+  },
+  {
+   "paper": "sz",
+   "topic": "wirtschaft",
+   "title": "Daniela Cavallo: VW-Betriebsratschefin fordert die Ablösung des Vorstands",
+   "link": "https://www.sueddeutsche.de/wirtschaft/volkswagen-daniela-cavallo-betriebsrat-ig-metall-tarifkonflikt-li.3596772",
+   "key": "https://www.sueddeutsche.de/wirtschaft/volkswagen-daniela-cavallo-betriebsrat-ig-metall-tarifkonflikt-li.3596772",
+   "summary": "„Mit diesem Konzernvorstand kannst du nicht mehr arbeiten“: Der Ton im Streit über die Zukunft bei Volkswagen verschärft sich deutlich.",
+   "time": "2026-12-15T13:36:06+00:00",
+   "title_zh": "丹妮拉·卡瓦洛：大眾勞資委員會主席呼籲更換董事會",
+   "summary_zh": "「你不能再與這個董事會合作」：關於大眾汽車未來的爭論的語氣明顯變得更加緊張。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wirtschaft",
+   "title": "VW-Betriebsratschefin Cavallo attackiert Vorstand und fordert personelle Konsequenzen",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-vw-betriebsratschefin-cavallo-attackiert-vorstand-und-fordert-personelle-konsequenzen-a-7cae3baf-4661-4b51-b910-c0647608ccef#ref=rss",
+   "key": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-vw-betriebsratschefin-cavallo-attackiert-vorstand-und-fordert-personelle-konsequenzen-a-7cae3baf-4661-4b51-b910-c0647608ccef",
+   "summary": "Bei einer Kundgebung in Zwickau rechnet Daniela Cavallo mit der VW-Führung ab. Kurz vor der zweiten Tarifrunde wirft sie dem Vorstand vor, Zusagen infrage zu stellen und Vertrauen zu zerstören.",
+   "time": "2026-12-15T13:23:00+00:00",
+   "title_zh": "大眾勞資委員會主席卡瓦洛攻擊董事會並要求人事後果",
+   "summary_zh": "在茨維考的一次集會上，丹妮拉·卡瓦洛與大眾領導層算帳。在第二輪集體談判前不久，她指責董事會質疑承諾並破壞信任。"
+  },
+  {
+   "paper": "sz",
+   "topic": "wirtschaft",
+   "title": "Einzelhandel: Geiz ist nicht mehr geil: Saturn-Läden schließen",
+   "link": "https://www.sueddeutsche.de/wirtschaft/saturn-ceconomy-media-markt-einzelhandel-berlin-li.3596529",
+   "key": "https://www.sueddeutsche.de/wirtschaft/saturn-ceconomy-media-markt-einzelhandel-berlin-li.3596529",
+   "summary": "Nach 65 Jahren verschwindet die Elektronikmarke Saturn. Die neuen chinesischen Eigentümer wollen nur eine Filiale behalten. Damit endet auch eine große Schwindelei.",
+   "time": "2026-12-15T13:18:54+00:00",
+   "title_zh": "零售：吝嗇不再酷：土星商店即將關閉",
+   "summary_zh": "65 年后，土星电子品牌消失了。新的中国业主只想保留一间分店。这也结束了一场重大欺诈。"
+  },
+  {
+   "paper": "focus",
+   "topic": "wirtschaft",
+   "title": "Warum Arbeitslose über 60 schwer einen neuen Job finden und wie sich das ändern lässt",
+   "link": "https://www.focus.de/finanzen/warum-arbeitslose-ueber-60-schwer-einen-neuen-job-finden-und-wie-sich-das-aendern-laesst_403fa6f9-71b6-44cb-839f-9eb30b268d52.html",
+   "key": "https://www.focus.de/finanzen/warum-arbeitslose-ueber-60-schwer-einen-neuen-job-finden-und-wie-sich-das-aendern-laesst_403fa6f9-71b6-44cb-839f-9eb30b268d52.html",
+   "summary": "Die Arbeitslosenquote der 60- bis 65-Jährigen liegt deutlich über dem Durchschnitt. Welche Regionen besonders betroffen sind und was Betroffene tun können.",
+   "time": "2026-12-15T13:11:00+00:00",
+   "title_zh": "為什麼60歲以上失業者很難找到新工作以及如何改變這種狀況",
+   "summary_zh": "60至65歲族群的失業率遠高於平均。哪些地區受到的影響尤其嚴重以及受影響者可以做些什麼。"
+  },
+  {
+   "paper": "sz",
+   "topic": "wirtschaft",
+   "title": "G-20-Gipfel: China braucht Europa und Europa sollte das wissen",
+   "link": "https://www.sueddeutsche.de/wirtschaft/g20-xi-jinping-china-europa-miami-li.3596567",
+   "key": "https://www.sueddeutsche.de/wirtschaft/g20-xi-jinping-china-europa-miami-li.3596567",
+   "summary": "Xi Jinping gibt sich beim G-20-Gipfel überraschend versöhnlich gegenüber der EU. Warum, ist klar: Peking ist dringend auf offene europäische Märkte angewiesen.",
+   "time": "2026-12-15T13:00:48+00:00",
+   "title_zh": "G-20峰會：中國需要歐洲，歐洲應該知道這一點",
+   "summary_zh": "令人驚訝的是，習近平在二十國集團峰會上對歐盟表現出令人驚訝的和解態度。原因很明顯：北京迫切依賴開放的歐洲市場。"
+  },
+  {
+   "paper": "focus",
+   "topic": "wirtschaft",
+   "title": "Schufa und Banken müssen bestimmte Auskünfte geben, wenn Ihr Kredit abgelehnt wurde",
+   "link": "https://www.focus.de/finanzen/schufa-und-banken-muessen-bestimmte-auskuenfte-geben-wenn-ihr-kredit-abgelehnt-wurde_3c4cdf7e-e5d3-40a0-b313-5a65cb9e6473.html",
+   "key": "https://www.focus.de/finanzen/schufa-und-banken-muessen-bestimmte-auskuenfte-geben-wenn-ihr-kredit-abgelehnt-wurde_3c4cdf7e-e5d3-40a0-b313-5a65cb9e6473.html",
+   "summary": "Kredit abgelehnt? Erfahren Sie, welche Auskünfte Schufa und Banken geben müssen und wie Sie Ihre Bonitätsbewertung überprüfen können.",
+   "time": "2026-12-15T12:56:00+00:00",
+   "title_zh": "如果您的貸款被拒絕，Schufa 和銀行必須提供某些信息",
+   "summary_zh": "貸款被拒絕？了解 Schufa 和銀行必須提供哪些資訊以及如何檢查您的信用評級。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wirtschaft",
+   "title": "EU-Parlament stimmt für Abkehr von Verbrenner-Aus",
+   "link": "https://www.spiegel.de/wirtschaft/autoindustrie-eu-parlament-stimmt-fuer-abkehr-von-verbrenner-aus-a-aab4bc6b-1f0f-4327-b628-8f6d63ec2b5c#ref=rss",
+   "key": "https://www.spiegel.de/wirtschaft/autoindustrie-eu-parlament-stimmt-fuer-abkehr-von-verbrenner-aus-a-aab4bc6b-1f0f-4327-b628-8f6d63ec2b5c",
+   "summary": "Das Aus für Diesel und Benziner soll gelockert werden: Das Europaparlament hat sich für eine Aufweichung europäischer Klimaregeln für Neuwagen ausgesprochen. Nun muss der Kompromiss noch mit den Mitgliedstaaten verhandelt werden.",
+   "time": "2026-12-15T12:24:00+00:00",
+   "title_zh": "歐盟國會投票決定放棄內燃機",
+   "summary_zh": "對柴油和汽油引擎的禁令將放寬：歐洲議會已公開表示支持削弱歐洲對新車的氣候規則。現在仍需與成員國協商妥協方案。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "wirtschaft",
+   "title": "Gesundheitsreform: »Wer ohne Überweisung zum Facharzt will, muss selbst zahlen«",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/gesundheitsreform-leonie-sundmacher-krankenkasse-beitrag-aerzte-termine",
+   "key": "https://www.zeit.de/wirtschaft/2026-12/gesundheitsreform-leonie-sundmacher-krankenkasse-beitrag-aerzte-termine",
+   "summary": "Auf viele Patienten könnten bald deutlich höhere Kosten zukommen. Aus Sicht der Gesundheitsökonomin Leonie Sundmacher ist das unumgänglich. Hier erklärt sie, warum.",
+   "time": "2026-12-15T12:14:04+00:00",
+   "title_zh": "醫療改革：“如果你想在沒有轉介的情況下看專科醫生，你必須自己付費”",
+   "summary_zh": "許多患者很快就會面臨顯著更高的費用。從健康經濟學家 Leonie Sundmacher 的角度來看，這是不可避免的。她在這裡解釋了原因。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wirtschaft",
+   "title": "Katherina Reiche: 1komma5° klagt gegen Reiches Kraftwerkstrategie",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/katherina-reiche-erstmals-klage-gegen-reiches-kraftwerkstrategie-a-301965f2-6a95-4a08-b629-066217529de4#ref=rss",
+   "key": "https://www.spiegel.de/wirtschaft/unternehmen/katherina-reiche-erstmals-klage-gegen-reiches-kraftwerkstrategie-a-301965f2-6a95-4a08-b629-066217529de4",
+   "summary": "Wirtschaftsministerin Katherina Reiche will neue Gaskraftwerke mit Milliarden fördern. Die deutsche Energiefirma 1komma5° zieht dagegen nun vor ein EU-Gericht. Kern der Vorwürfe: Wettbewerbsverzerrung.",
+   "time": "2026-12-15T11:30:00+00:00",
+   "title_zh": "Katherina Reiche：1komma5° 正在起訴 Reiche 的發電廠策略",
+   "summary_zh": "經濟部長凱瑟琳娜·賴什(Katherina Reiche)希望為新的天然氣發電廠提供數十億美元的資金。另一方面，德國能源公司 1komma5° 目前正在向歐盟法院提起訴訟。指控的核心：扭曲競爭。"
+  },
+  {
+   "paper": "focus",
+   "topic": "wirtschaft",
+   "title": "Europa muss aufrüsten und dabei stehen 3 Aktien im Fokus",
+   "link": "https://www.focus.de/finanzen/europa-muss-aufruesten-und-dabei-stehen-3-aktien-im-fokus_3b13fbfe-f8bc-4f6d-a55e-21e7457f52ee.html",
+   "key": "https://www.focus.de/finanzen/europa-muss-aufruesten-und-dabei-stehen-3-aktien-im-fokus_3b13fbfe-f8bc-4f6d-a55e-21e7457f52ee.html",
+   "summary": "Mehr russische Angriffe und hybride Bedrohungen: Hensoldt, Rheinmetall und Saab könnten 2027 von Europas wachsendem Rüstungsbedarf profitieren.",
+   "time": "2026-12-15T11:03:00+00:00",
+   "title_zh": "歐洲需升級，重點在3檔股票",
+   "summary_zh": "更多俄羅斯襲擊和混合威脅：亨索爾特、萊茵金屬和薩博可能會從 2027 年歐洲不斷增長的武器需求中受益。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "wirtschaft",
+   "title": "Lohnniveau: Reallöhne steigen langsamer als 2025",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/tarifloehne-2026-lohnerhoehung-inflation-reallohn-gxe",
+   "key": "https://www.zeit.de/wirtschaft/2026-12/tarifloehne-2026-lohnerhoehung-inflation-reallohn-gxe",
+   "summary": "Die Tariflöhne steigen in diesem Jahr unter Berücksichtigung der Inflation um nur 0,2 Prozent. Damit liegen sie weiterhin deutlich unter dem Niveau von 2020.",
+   "time": "2026-12-15T10:38:18+00:00",
+   "title_zh": "薪資水準：實質薪資成長速度低於 2025 年",
+   "summary_zh": "考慮通貨膨脹，今年集體談判薪資僅上漲0.2%。這意味著它們仍遠低於 2020 年的水平。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wirtschaft",
+   "title": "Krankenkassen: Gesundheitskommission warnt vor Milliardenloch und Reformbedarf",
+   "link": "https://www.spiegel.de/wirtschaft/krankenkassen-gesundheitskommission-warnt-vor-milliardenloch-und-reformbedarf-a-dcc00081-89b0-4d6d-ba3d-645db7c394f5#ref=rss",
+   "key": "https://www.spiegel.de/wirtschaft/krankenkassen-gesundheitskommission-warnt-vor-milliardenloch-und-reformbedarf-a-dcc00081-89b0-4d6d-ba3d-645db7c394f5",
+   "summary": "Die Regierung spart kräftig bei der Gesundheit, manche Kassen senken Beiträge. Doch schon bald könnten die Ausgaben wieder eskalieren, warnt die Gesundheitskommission – und fordert einen Systemumbau.",
+   "time": "2026-12-15T09:56:00+00:00",
+   "title_zh": "健康保險公司：衛健委警告存在數十億美元的缺口並需要改革",
+   "summary_zh": "政府正在大力節省醫療保健費用，一些健康保險公司正在減少繳費。但衛生健康委員會警告稱，支出可能很快就會再次升級，並呼籲系統重組。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "wirtschaft",
+   "title": "Euro und Inflation: Euro-Einführung sorgte nicht für deutliche Preissteigerungen",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/euro-inflation-teuerung-bargeldeinfuehrung-2002-gxe",
+   "key": "https://www.zeit.de/wirtschaft/2026-12/euro-inflation-teuerung-bargeldeinfuehrung-2002-gxe",
+   "summary": "Den Euro gibt es seit fast 25 Jahren. Danach stieg die Inflation laut Statistischem Bundesamt nicht überdurchschnittlich. Als »Teuro« habe sich der Euro nicht erwiesen.",
+   "time": "2026-12-15T08:58:16+00:00",
+   "title_zh": "歐元與通貨膨脹：歐元的引進並未導致物價大幅上漲",
+   "summary_zh": "歐元已經存在了近 25 年。據聯邦統計局稱，此後通膨並未升至平均水平之上。歐元尚未被證明“昂貴”。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "wirtschaft",
+   "title": "Statistisches Bundesamt: Großhandelspreise steigen langsamer",
+   "link": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/grosshandelspreise-inflation-mineraloel-verbraucherpreise-gxe",
+   "key": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/grosshandelspreise-inflation-mineraloel-verbraucherpreise-gxe",
+   "summary": "Die Großhandelspreise sind leicht gesunken, bleiben aber deutlich über denen des Vorjahres. Haupttreiber ist noch immer der Preisanstieg bei Mineralölerzeugnissen.",
+   "time": "2026-12-15T08:06:08+00:00",
+   "title_zh": "聯邦統計局：批發價格上漲速度放緩",
+   "summary_zh": "批發價格略有下降，但仍明顯高於去年。主要推動因素仍是石油產品價格上漲。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "kultur",
+   "title": "Dokuserie »Timberlake« auf Apple+: Warum Justin Timberlake im Netz gedisst wird",
+   "link": "https://www.spiegel.de/kultur/tv/dokuserie-timberlake-auf-apple-warum-justin-timberlake-im-netz-gedisst-wird-a-10b1cab0-30cc-46b2-b552-1e7752c1bd2a#ref=rss",
+   "key": "https://www.spiegel.de/kultur/tv/dokuserie-timberlake-auf-apple-warum-justin-timberlake-im-netz-gedisst-wird-a-10b1cab0-30cc-46b2-b552-1e7752c1bd2a",
+   "summary": "Gedacht war »Timberlake« womöglich als Image-Politur. Nun sind die ersten Folgen der Doku über den Musiker ausgestrahlt, und die Reaktionen sind ziemlich verheerend. Chronik eines PR-Flops.",
+   "time": "2026-12-15T15:43:00+00:00",
+   "title_zh": "Apple+ 上的紀錄片系列“Timberlake”：為什麼賈斯汀·汀布萊克 (Justin Timberlake) 在網上遭到嘲笑",
+   "summary_zh": "「汀布萊克」可能是為了形象修飾。關於這位音樂家的紀錄片的第一集現已播出，反應非常糟糕。公關失敗的編年史。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "kultur",
+   "title": "Donald Trump: Andrea Bocelli verteidigt Auftritt beim Gala-Dinner in Mar-a-Lago",
+   "link": "https://www.spiegel.de/kultur/musik/donald-trump-andrea-bocelli-verteidigt-auftritt-beim-gala-dinner-in-mar-a-lago-a-e31638b6-dafe-49d6-944e-0ec4e4eda068#ref=rss",
+   "key": "https://www.spiegel.de/kultur/musik/donald-trump-andrea-bocelli-verteidigt-auftritt-beim-gala-dinner-in-mar-a-lago-a-e31638b6-dafe-49d6-944e-0ec4e4eda068",
+   "summary": "Andrea Bocelli singt beim Gala-Dinner auf Trumps Anwesen Mar-a-Lago und bekommt Standing Ovations. Kritikern gilt der Auftritt als Zeichen politischer Nähe. Der Startenor hält dagegen.",
+   "time": "2026-12-15T15:20:00+00:00",
+   "title_zh": "唐納德·川普：安德烈亞·波切利為出席海湖莊園晚宴辯護",
+   "summary_zh": "安德烈亞·波切利 (Andrea Bocelli) 在川普海湖莊園的晚宴上獻唱並獲得全場起立鼓掌。批評人士認為，這次露面是政治關係密切的標誌。明星男高音櫃檯。"
+  },
+  {
+   "paper": "focus",
+   "topic": "kultur",
+   "title": "Luca Verhoeven erfüllt seinem verstorbenen Vater einen Wunsch",
+   "link": "https://www.focus.de/kultur/stars/luca-verhoeven-erfuellt-seinem-verstorbenen-vater-einen-wunsch_182a0d16-e54d-4177-9fa7-85d4c6d8ebd9.html",
+   "key": "https://www.focus.de/kultur/stars/luca-verhoeven-erfuellt-seinem-verstorbenen-vater-einen-wunsch_182a0d16-e54d-4177-9fa7-85d4c6d8ebd9.html",
+   "summary": "Luca Verhoeven hat seinen neuen Film „Kochschule Schwarz“ seinem verstorbenen Vater gewidmet. Die Entstehung des Projekts beschäftigte seine Familie seit einigen Jahren.",
+   "time": "2026-12-15T15:07:00+00:00",
+   "title_zh": "盧卡·範霍文實現了已故父親的遺願",
+   "summary_zh": "盧卡·範霍文將他的新片《黑色烹飪學校》獻給他已故的父親。多年來，該項目的創建一直是他的家人關心的問題。"
+  },
+  {
+   "paper": "sz",
+   "topic": "kultur",
+   "title": "Architektur: Bauen und ballern",
+   "link": "https://www.sueddeutsche.de/kultur/gta-6-architektur-bauprojekte-gaming-technologie-staedtebau-li.3594651",
+   "key": "https://www.sueddeutsche.de/kultur/gta-6-architektur-bauprojekte-gaming-technologie-staedtebau-li.3594651",
+   "summary": "Was die virtuellen Räume im Computerspiel „GTA 6“ mit echten Baustellen zu tun haben – und warum die Technologie der Gamer für Planer nützlich ist.",
+   "time": "2026-12-15T15:04:24+00:00",
+   "title_zh": "建築：建造和拍攝",
+   "summary_zh": "電腦遊戲「GTA 6」的虛擬房間與真實的建築工地有何關係，以及為什麼遊戲玩家的技術對規劃者有用。"
+  },
+  {
+   "paper": "sz",
+   "topic": "kultur",
+   "title": "Pop: Dieser Schnipsel ist Millionen wert",
+   "link": "https://www.sueddeutsche.de/projekte/artikel/kultur/doechii-gotye-sample-klage-e425363/",
+   "key": "https://www.sueddeutsche.de/projekte/artikel/kultur/doechii-gotye-sample-klage-e425363",
+   "summary": "Der Sänger Gotye verklagt die Rapperin Doechii wegen Sampling seines Songs. Er will zehn Millionen Dollar. Zu Recht? Über eine Kunstform, die oft bis weit über den Wahnwitz hinaus komplex ist.",
+   "time": "2026-12-15T14:40:00+00:00",
+   "title_zh": "Pop：這段片段價值數百萬美元",
+   "summary_zh": "歌手 Gotye 正在起訴說唱歌手 Doechii，因為他對他的歌曲進行了採樣。他想要一千萬美元。正確嗎？關於一種通常複雜到瘋狂的藝術形式。"
+  },
+  {
+   "paper": "focus",
+   "topic": "kultur",
+   "title": "Ehemaliger City-Frontmann Toni Krahl macht Krebserkrankung öffentlich",
+   "link": "https://www.focus.de/kultur/stars/ehemaliger-city-frontmann-toni-krahl-macht-krebserkrankung-oeffentlich_aab4db24-b3a0-45fc-a2a9-d6995743ddaf.html",
+   "key": "https://www.focus.de/kultur/stars/ehemaliger-city-frontmann-toni-krahl-macht-krebserkrankung-oeffentlich_aab4db24-b3a0-45fc-a2a9-d6995743ddaf.html",
+   "summary": "Toni Krahl hat seine Krebserkrankung öffentlich gemacht. Der ehemalige Frontmann der Rockband City muss sich in den kommenden Monaten einer Chemotherapie unterziehen und sagt sämtliche Auftritte ab.",
+   "time": "2026-12-15T14:39:00+00:00",
+   "title_zh": "前曼城主唱托尼克拉爾 (Toni Krahl) 公開承認癌症",
+   "summary_zh": "托尼·克拉尔 (Toni Krahl) 公开了自己的癌症情况。這位搖滾樂團 City 的前主唱將在未來幾個月內接受化療，並取消所有演出。"
+  },
+  {
+   "paper": "sz",
+   "topic": "kultur",
+   "title": "Pop: Thank you for the music, Benny",
+   "link": "https://www.sueddeutsche.de/kultur/benny-andersson-abba-schweden-pop-80-geburtstag-li.3596473",
+   "key": "https://www.sueddeutsche.de/kultur/benny-andersson-abba-schweden-pop-80-geburtstag-li.3596473",
+   "summary": "Mit „Abba“ schuf er jede Menge Songs für die Ewigkeit, im Herzen blieb er der schwedische Junge mit dem Schifferklavier. Ein Gruß zum 80. Geburtstag von Benny Andersson.",
+   "time": "2026-12-15T14:37:45+00:00",
+   "title_zh": "Pop：謝謝你的音樂，班尼",
+   "summary_zh": "他用《Abba》創作了許多永恆的歌曲，在他心裡，他仍然是船上鋼琴旁的瑞典男孩。謹向班尼安德森 80 歲生日致以問候。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "kultur",
+   "title": "Öffentlich-Rechtliche in Sachsen-Anhalt: »Wir werden uns nicht zurückziehen«",
+   "link": "https://www.spiegel.de/kultur/oeffentlich-rechtliche-in-sachsen-anhalt-wir-werden-uns-nicht-zurueckziehen-a-14205607-7415-489c-991e-d8106d588f0b#ref=rss",
+   "key": "https://www.spiegel.de/kultur/oeffentlich-rechtliche-in-sachsen-anhalt-wir-werden-uns-nicht-zurueckziehen-a-14205607-7415-489c-991e-d8106d588f0b",
+   "summary": "Die AfD plant die Kündigung der Medienstaatsverträge in Sachsen-Anhalt – die öffentlich-rechtlichen Sender wehren sich. In einer gemeinsamen Erklärung warnen sie vor der Verletzung eines Grundrechts.",
+   "time": "2026-12-15T14:18:00+00:00",
+   "title_zh": "薩克森-安哈特州公共廣播公司：“我們不會退出”",
+   "summary_zh": "德国选择党计划终止萨克森-安哈特州的官方媒体合同，但公共广播公司对此表示抵制。他們在一份聯合聲明中警告不要侵犯基本權利。"
+  },
+  {
+   "paper": "focus",
+   "topic": "kultur",
+   "title": "Anna-Maria Ferchichi legt im Streit mit Sarah Connor nach: „Ich bin raus“",
+   "link": "https://www.focus.de/kultur/stars/anna-maria-ferchichi-legt-im-streit-mit-sarah-connor-nach-ich-bin-raus_0c9f554a-d34c-4bac-b5c0-bd4f99ea472a.html",
+   "key": "https://www.focus.de/kultur/stars/anna-maria-ferchichi-legt-im-streit-mit-sarah-connor-nach-ich-bin-raus_0c9f554a-d34c-4bac-b5c0-bd4f99ea472a.html",
+   "summary": "Der Streit zwischen Anna-Maria Ferchichi und Sarah Connor geht in die nächste Runde. Bushidos Ehefrau kündigt an, sich in ihrem Podcast erneut zu dem Familienkonflikt zu äußern. Auch zwei weitere Schwestern geben Einblicke in das Familienleben.",
+   "time": "2026-12-15T14:17:00+00:00",
+   "title_zh": "安娜-瑪麗亞·費奇奇 (Anna-Maria Ferchichi) 在與莎拉·康納 (Sarah Connor) 的爭吵中跟進：“我出局了”",
+   "summary_zh": "安娜-瑪麗亞·費奇奇和莎拉·康納之間的爭端正在進入下一輪。武士道的妻子宣布她將在播客中再次評論家庭衝突。另外兩個姊妹也提供了家庭生活的見解。"
+  },
+  {
+   "paper": "focus",
+   "topic": "kultur",
+   "title": "„Enttäuscht, wie es gelaufen ist“: Hofdame Tanja wirft Bauer Matthias unfaire Bedingungen vor",
+   "link": "https://www.focus.de/kultur/kino-tv/enttaeuscht-wie-es-gelaufen-ist-hofdame-tanja-wirft-bauer-matthias-unfaire-bedingungen-vor_9cc27a66-0729-49a7-a259-74b8f42ce657.html",
+   "key": "https://www.focus.de/kultur/kino-tv/enttaeuscht-wie-es-gelaufen-ist-hofdame-tanja-wirft-bauer-matthias-unfaire-bedingungen-vor_9cc27a66-0729-49a7-a259-74b8f42ce657.html",
+   "summary": "Tanja will nicht länger warten und drängt Bauer Matthias zur Entscheidung. Der erwählt jedoch ihre Nebenbuhlerin Sandra. Die 47-Jährige ist nach der Abfuhr sauer und zählt den Bauern an.",
+   "time": "2026-12-15T14:11:00+00:00",
+   "title_zh": "「對事情的進展感到失望」：侍女塔妮亞指責農民馬蒂亞斯條件不公平",
+   "summary_zh": "塔尼娅不想再等了，她敦促农民马蒂亚斯做出决定。然而，他選擇了她的對手桑德拉。 47歲的他被拒絕後很生氣，並數落了農民。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "kultur",
+   "title": "Mimik am Arbeitsplatz: Frauen können ja vieles besser als Männer. Vor allem: einem zuzwinkern",
+   "link": "https://www.zeit.de/2026/54/zwinkern-frau-maenner-arbeitsplatz-gestik",
+   "key": "https://www.zeit.de/2026/54/zwinkern-frau-maenner-arbeitsplatz-gestik",
+   "summary": "Neulich hat mich eine Kollegin angezwinkert, und es hat mir gut gefallen. Solche Frauen machen den Arbeitsplatz wieder zu einem besseren Ort, für alle.",
+   "time": "2026-12-15T14:03:47+00:00",
+   "title_zh": "職場中的表情：女性在很多事情上可以比男性做得更好。最重要的是：對某人眨眼",
+   "summary_zh": "有一天，一位同事對我眨眨眼，我很喜歡。对于每个人来说，这样的女性让工作场所再次变得更加美好。"
+  },
+  {
+   "paper": "focus",
+   "topic": "kultur",
+   "title": "„Liebe auf den ersten Blick!“: Patrice Aminati genießt winterliche Auszeit mit Thomas Anders' Frau",
+   "link": "https://www.focus.de/kultur/stars/liebe-auf-den-ersten-blick-patrice-aminati-geniesst-winterliche-auszeit-mit-thomas-anders-frau_5e60e21f-8323-4b7b-ab0c-d97664ec0ca4.html",
+   "key": "https://www.focus.de/kultur/stars/liebe-auf-den-ersten-blick-patrice-aminati-geniesst-winterliche-auszeit-mit-thomas-anders-frau_5e60e21f-8323-4b7b-ab0c-d97664ec0ca4.html",
+   "summary": "Patrice Aminati tankt mitten in einer schweren Erkrankungsphase neue Kraft. Eine gemeinsame Bergauszeit bringt der krebskranken Moderatorin Entspannung.",
+   "time": "2026-12-15T13:34:00+00:00",
+   "title_zh": "「一見鍾情！」：帕特里斯·阿米納蒂 (Patrice Aminati) 與托馬斯·安德斯 (Thomas Anders) 的妻子一起享受寒假",
+   "summary_zh": "帕特里斯·阿米纳蒂 (Patrice Aminati) 在重病期间养精蓄锐。一起去山裡休息給患有癌症的主持人帶來了放鬆。"
+  },
+  {
+   "paper": "focus",
+   "topic": "kultur",
+   "title": "Neue „Daniela Katzenberger“-Folge: Camping-Urlaub endet für Iris Katzenberger in Zoff und Trennung",
+   "link": "https://www.focus.de/kultur/kino-tv/neue-daniela-katzenberger-folge-camping-urlaub-endet-fuer-iris-katzenberger-in-zoff-und-trennung_78f5b729-5d53-439c-a638-a2c268ecd527.html",
+   "key": "https://www.focus.de/kultur/kino-tv/neue-daniela-katzenberger-folge-camping-urlaub-endet-fuer-iris-katzenberger-in-zoff-und-trennung_78f5b729-5d53-439c-a638-a2c268ecd527.html",
+   "summary": "Eigentlich wollte Daniela Katzenberger mit ihrer Familie eine unvergessliche Zeit am Gardasee verbringen. Doch statt schöner Urlaubsmomente gibt es bittere Tränen, heftige Vorwürfe und schließlich sogar eine Trennung! Besonders für Mama Iris wird die Reise zum emotionalen …",
+   "time": "2026-12-15T13:33:00+00:00",
+   "title_zh": "新的“丹妮拉·卡森伯格”劇集：艾里斯·卡森伯格的露營假期以麻煩和分離結束",
+   "summary_zh": "丹妮拉·卡森伯格其實想和家人在加爾達湖度過一段難忘的時光。但沒有美好的假期時刻，而是痛苦的淚水、暴力的指責，最後甚至是分離！這趟旅程變得充滿情感，尤其是對艾里斯媽媽來說…"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "kultur",
+   "title": "Lucky Luke: Deutsche Post ehrt Comic-Cowboy mit Sonderbriefmarken",
+   "link": "https://www.spiegel.de/kultur/lucky-luke-deutsche-post-ehrt-comic-cowboy-mit-sonderbriefmarken-a-53233f07-b238-4d9c-8bd4-fc7d8d8276de#ref=rss",
+   "key": "https://www.spiegel.de/kultur/lucky-luke-deutsche-post-ehrt-comic-cowboy-mit-sonderbriefmarken-a-53233f07-b238-4d9c-8bd4-fc7d8d8276de",
+   "summary": "Der »Mann, der schneller zieht als sein Schatten«, kommt auf Briefmarken. Die Deutsche Post feiert damit Lucky Lukes 80. Geburtstag. Auch sein Pferd Jolly Jumper und die Daltons sind dabei.",
+   "time": "2026-12-15T13:09:00+00:00",
+   "title_zh": "幸運的盧克：德國郵政以特殊郵票紀念漫畫牛仔",
+   "summary_zh": "「比影子移動得更快的人」出現在郵票上。德國郵政正在慶祝 Lucky Luke 的 80 歲生日。他的馬 Jolly Jumper 和 Daltons 也在那裡。"
+  },
+  {
+   "paper": "sz",
+   "topic": "kultur",
+   "title": "Golden-Globes-Verleihung 2027: „Die Odyssee“ und Hüller - alle Nominierungen der Awards im Überblick",
+   "link": "https://www.sueddeutsche.de/kultur/golden-globes-2027-nominierungen-verleihung-ueberblick-die-odyssee-deutschland-hueller-li.3557183",
+   "key": "https://www.sueddeutsche.de/kultur/golden-globes-2027-nominierungen-verleihung-ueberblick-die-odyssee-deutschland-hueller-li.3557183",
+   "summary": "Wie viele Golden Globes gewinnt „Die Odyssee“ von Christopher Nolan? Neunmal ist der Film nominiert. Auch Deutsche dürfen hoffen. Alle weiteren Nominierungen im Überblick.",
+   "time": "2026-12-15T12:21:19+00:00",
+   "title_zh": "2027 年金球獎：《奧德賽》和 Hülser——所有獎項提名概覽",
+   "summary_zh": "克里斯多福諾蘭的《奧德賽》將贏得多少金球獎？這部電影已獲得九次提名。德國人也可以抱持希望。所有其他提名一目了然。"
+  },
+  {
+   "paper": "sz",
+   "topic": "kultur",
+   "title": "Film: Paartherapie mit Sandwurm",
+   "link": "https://www.sueddeutsche.de/kultur/dune-3-film-kritik-li.3594653",
+   "key": "https://www.sueddeutsche.de/kultur/dune-3-film-kritik-li.3594653",
+   "summary": "Denis Villeneuve beendet mit „Dune 3“ seine Sci-Fi-Trilogie. Leider vernachlässigt er im Rausch der herrlichen Wüstenbilder seine Helden. Aber der künftige 007 Robert Pattinson zeigt sehr schön, wie seltsam er sein kann.",
+   "time": "2026-12-15T11:51:24+00:00",
+   "title_zh": "電影：沙蟲夫妻療法",
+   "summary_zh": "丹尼斯·維倫紐瓦以《沙丘 3》結束了他的科幻三部曲。不幸的是，在沉醉於美妙的沙漠意像中，他忽略了他的英雄。但未來的 007 羅伯派汀森完美地展示了他有多奇怪。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "kultur",
+   "title": "Denis Villeneuve: »Wenn ich nur an James Bond denke, könnte ich vor Freude wie ein Hase hüpfen!«",
+   "link": "https://www.spiegel.de/kultur/kino/denis-villeneuve-wenn-ich-nur-an-james-bond-denke-koennte-ich-vor-freude-wie-ein-hase-huepfen-a-6ef17727-5763-437c-9960-5344f330015f#ref=rss",
+   "key": "https://www.spiegel.de/kultur/kino/denis-villeneuve-wenn-ich-nur-an-james-bond-denke-koennte-ich-vor-freude-wie-ein-hase-huepfen-a-6ef17727-5763-437c-9960-5344f330015f",
+   "summary": "Denis Villeneuve ist der Kunstfilmer unter den Blockbusterregisseuren. Hier erklärt er, warum der letzte Teil seiner »Dune«-Trilogie eigentlich ein Scheidungsdrama ist und wie er den neuen James-Bond-Darsteller ausgewählt hat.",
+   "time": "2026-12-15T10:55:00+00:00",
+   "title_zh": "丹尼斯·維倫紐瓦：“如果我一想到詹姆斯·邦德，我就會像兔子一樣高興得跳起來！”",
+   "summary_zh": "丹尼斯·維倫紐瓦是大片導演中的藝術電影製作人。在這裡，他解釋了為什麼他的“沙丘”三部曲的最後一部分實際上是一部離婚劇，以及他如何選擇新的詹姆斯龐德演員。"
+  },
+  {
+   "paper": "sz",
+   "topic": "kultur",
+   "title": "Russland: Singen für den Krieg",
+   "link": "https://www.sueddeutsche.de/kultur/ukraine-krieg-kuenstler-scally-milano-praesidialverwaltung-li.3585870",
+   "key": "https://www.sueddeutsche.de/kultur/ukraine-krieg-kuenstler-scally-milano-praesidialverwaltung-li.3585870",
+   "summary": "Ukrainische und russische Popkultur waren lange Zeit eng verwoben. Im Krieg ist sie zu einem weiteren Schlachtfeld geworden. Der Kreml zwingt Künstler zu patriotischen Bekenntnissen – seine Gegner canceln jeden, der sich darauf einlässt.",
+   "time": "2026-12-15T10:35:22+00:00",
+   "title_zh": "俄羅斯：為戰爭而歌",
+   "summary_zh": "烏克蘭和俄羅斯的流行文化長期以來緊密相連。戰爭時期這裡就成了另一個戰場。克里姆林宮強迫藝術家發表愛國宣言——其反對者會取消任何同意的人。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "kultur",
+   "title": "Marvel erinnert zur Premiere von »Avengers: Doomsday« an Patrick Stewart",
+   "link": "https://www.spiegel.de/kultur/kino/marvel-erinnert-zur-premiere-von-avengers-doomsday-an-patrick-stewart-a-5bd573d9-c162-4c98-ae06-2b6d30b1b693#ref=rss",
+   "key": "https://www.spiegel.de/kultur/kino/marvel-erinnert-zur-premiere-von-avengers-doomsday-an-patrick-stewart-a-5bd573d9-c162-4c98-ae06-2b6d30b1b693",
+   "summary": "»Avengers: Doomsday« ist der letzte Film des im Oktober gestorbenen Schauspielers Patrick Stewart. Anlässlich der Weltpremiere hat Marvel »Professor X« mit einem Video geehrt.",
+   "time": "2026-12-15T10:27:00+00:00",
+   "title_zh": "漫威記得派崔克史都華在《復仇者聯盟：世界末日》首映。",
+   "summary_zh": "《復仇者聯盟：世界末日》是演員派崔克史都華的最後一部電影，他於十月去世。在全球首映之際，漫威用一段影片向「X教授」致敬。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wissen",
+   "title": "Handel im Nahen Osten betrifft auch europäische Arten",
+   "link": "https://www.spiegel.de/wissenschaft/mensch/gefaehrdete-voegel-handel-im-nahen-osten-betrifft-auch-europaeische-arten-a-a0da862d-6b55-4798-8c62-490a07e3102b#ref=rss",
+   "key": "https://www.spiegel.de/wissenschaft/mensch/gefaehrdete-voegel-handel-im-nahen-osten-betrifft-auch-europaeische-arten-a-a0da862d-6b55-4798-8c62-490a07e3102b",
+   "summary": "Auf vielen Märkten im Nahen Osten werden Vögel angeboten. Darunter sind offenbar auch gefährdete Spezies wie Steppenadler und Schieferfalke und viele Zugvögel aus Europa, wie eine Studie zeigt.",
+   "time": "2026-12-15T14:15:00+00:00",
+   "title_zh": "中東貿易也影響歐洲物種",
+   "summary_zh": "中東的許多市場都出售鳥類。研究表明，這顯然還包括瀕臨滅絕的物種，如草原鷹和板岩隼以及許多來自歐洲的候鳥。"
+  },
+  {
+   "paper": "sz",
+   "topic": "wissen",
+   "title": "Albatros „Wisdom“: Mit 75 Jahren: Wird sie noch mal Mutter?",
+   "link": "https://www.sueddeutsche.de/wissen/albatros-wisdom-midway-atoll-laysanalbatros-brutplatz-li.3596575",
+   "key": "https://www.sueddeutsche.de/wissen/albatros-wisdom-midway-atoll-laysanalbatros-brutplatz-li.3596575",
+   "summary": "Das älteste bekannte Albatros-Weibchen Wisdom ist wieder am Brutplatz auf dem Midway-Atoll aufgetaucht – mit einem neuen Partner an ihrer Seite.",
+   "time": "2026-12-15T13:59:12+00:00",
+   "title_zh": "信天翁「智慧」：75歲：她還會再當母親嗎？",
+   "summary_zh": "已知最古老的雌性信天翁「威斯登」（Wisdom）再次出現在中途島環礁的繁殖地，身邊還有一個新夥伴。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "wissen",
+   "title": "Tarifverhandlungen bei VW: IG Metall droht mit Warnstreiks ab Januar",
+   "link": "https://www.zeit.de/arbeit/2026-12/vw-tarifverhandlungen-ig-metall-haustarifvertrag-warnstreiks-gxe",
+   "key": "https://www.zeit.de/arbeit/2026-12/vw-tarifverhandlungen-ig-metall-haustarifvertrag-warnstreiks-gxe",
+   "summary": "In der zweiten Runde der Tarifverhandlungen bei VW fordert die Gewerkschaft »substanzielle Bewegung«. Andernfalls werde sie Warnstreiks ab Januar vorbereiten.",
+   "time": "2026-12-15T12:28:52+00:00",
+   "title_zh": "大眾集體談判：IG Metall 威脅從 1 月開始進行警告罷工",
+   "summary_zh": "在大眾汽車的第二輪集體談判中，工會呼籲進行「實質行動」。否則，她將從一月開始準備警告罷工。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wissen",
+   "title": "Zahl der Tierversuche in Deutschland gesunken",
+   "link": "https://www.spiegel.de/wissenschaft/medizin/zahl-der-tierversuche-in-deutschland-gesunken-a-79536231-dd2c-4519-ad3f-61b02ccab0b3#ref=rss",
+   "key": "https://www.spiegel.de/wissenschaft/medizin/zahl-der-tierversuche-in-deutschland-gesunken-a-79536231-dd2c-4519-ad3f-61b02ccab0b3",
+   "summary": "Besonders in der Grundlagenforschung wurden 2025 weniger Tiere eingesetzt. Mäuse bleiben die häufigsten Versuchstiere. In Bremen sollen Versuche an Primaten auslaufen. Darüber gibt es schon lange Streit.",
+   "time": "2026-12-15T12:25:00+00:00",
+   "title_zh": "德国动物实验数量下降",
+   "summary_zh": "2025 年，使用的動物將會減少，特別是在基礎研究中。小鼠仍然是最常見的實驗動物。不來梅將逐步停止靈長類實驗。長期以來，人們對此一直存在爭議。"
+  },
+  {
+   "paper": "focus",
+   "topic": "wissen",
+   "title": "„Teilweise noch genießbar“: Forscher entdecken im Amazonasgebiet 750 Jahre altes Brot",
+   "link": "https://www.focus.de/wissen/teilweise-noch-geniessbar-forscher-entdecken-im-amazonasgebiet-750-jahre-altes-brot_1ca87fd0-fceb-4225-9400-d7049f6080f4.html",
+   "key": "https://www.focus.de/wissen/teilweise-noch-geniessbar-forscher-entdecken-im-amazonasgebiet-750-jahre-altes-brot_1ca87fd0-fceb-4225-9400-d7049f6080f4.html",
+   "summary": "Im Amazonas haben Forscher jahrhundertealte Brotlaibe entdeckt, die zunächst für Pilze gehalten wurden. Sie geben Einblick in die Ernährung indigener Gemeinschaften.",
+   "time": "2026-12-15T11:39:00+00:00",
+   "title_zh": "「部分仍可食用」：研究人員在亞馬遜地區發現了 750 年歷史的麵包",
+   "summary_zh": "在亞馬遜地區，研究人員發現了有數百年歷史的麵包，最初被認為是蘑菇。它們提供了對原住民社區飲食的深入了解。"
+  },
+  {
+   "paper": "sz",
+   "topic": "wissen",
+   "title": "Brasilien: Wer sind die Kayapó?",
+   "link": "https://www.sueddeutsche.de/wissen/kayapo-raoni-li.3596524",
+   "key": "https://www.sueddeutsche.de/wissen/kayapo-raoni-li.3596524",
+   "summary": "Der Widerstand gegen Infrastrukturprojekte und die markanten Lippenteller haben das Volk aus dem Amazonasgebiet weltbekannt gemacht. Jetzt ist dessen Häuptling gestorben.",
+   "time": "2026-12-15T11:28:42+00:00",
+   "title_zh": "巴西：谁是卡亚波人？",
+   "summary_zh": "對基礎設施項目的抵制和獨特的唇板使亞馬遜地區的人們聞名於世。現在它的首領已經過世了。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wissen",
+   "title": "Buckelwal »Timmy«: Todesursache auch nach Obduktion unklar",
+   "link": "https://www.spiegel.de/wissenschaft/natur/buckelwal-timmy-todesursache-auch-nach-obduktion-unklar-a-45aef63c-b613-4a12-a615-917e155e1d02#ref=rss",
+   "key": "https://www.spiegel.de/wissenschaft/natur/buckelwal-timmy-todesursache-auch-nach-obduktion-unklar-a-45aef63c-b613-4a12-a615-917e155e1d02",
+   "summary": "Woran der in die Nordsee bugsierte Buckelwal genau starb, kann auch eine Analyse nicht klären. Vermutlich hatte das Tier schlicht nicht mehr genug Kraft, um an der Oberfläche Luft zu holen.",
+   "time": "2026-12-15T11:00:00+00:00",
+   "title_zh": "座頭鯨「蒂米」：屍檢後死因仍不清楚",
+   "summary_zh": "即使是分析也無法確切說明座頭鯨被推入北海的死亡原因。該動物可能只是不再有足夠的力量在水面上呼吸。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wissen",
+   "title": "Super-El-Niño erklärt: Wie sich das Klimaphänomen weltweit bemerkbar macht",
+   "link": "https://www.spiegel.de/wissenschaft/natur/klimakrise-wie-ein-super-el-nino-die-wetterkueche-der-erde-durcheinanderbringt-a-006988bd-4f97-47fa-8b76-55d35b2bb377#ref=rss",
+   "key": "https://www.spiegel.de/wissenschaft/natur/klimakrise-wie-ein-super-el-nino-die-wetterkueche-der-erde-durcheinanderbringt-a-006988bd-4f97-47fa-8b76-55d35b2bb377",
+   "summary": "Eine SPIEGEL-Grafik zeigt, was ein Super-El-Niño 2026 überall auf dem Globus anrichtet: Im Frühjahr braute sich im Pazifik Unheil zusammen, nun nähert sich der Höhepunkt.",
+   "time": "2026-12-15T10:57:00+00:00",
+   "title_zh": "超級厄爾尼諾現象解釋：氣候現像如何影響世界",
+   "summary_zh": "《明鏡周刊》的一張圖表顯示了 2026 年超級厄爾尼諾現象將在全球範圍內發生的情況：春天，太平洋上正在醞釀災難，而現在災難的頂峰即將到來。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wissen",
+   "title": "Brasilien: El Niño beschleunigt den Niedergang des Amazonas-Regenwalds",
+   "link": "https://www.spiegel.de/wissenschaft/natur/braende-in-brasilien-el-nino-beschleunigt-den-niedergang-des-amazonas-regenwalds-a-965d15a6-12c9-46f0-b642-2d1ff1e48a90#ref=rss",
+   "key": "https://www.spiegel.de/wissenschaft/natur/braende-in-brasilien-el-nino-beschleunigt-den-niedergang-des-amazonas-regenwalds-a-965d15a6-12c9-46f0-b642-2d1ff1e48a90",
+   "summary": "Es brennt im Amazonasregenwald. Infolge des aktuellen Super-El-Niños bleibt der Regen aus. Ein deutscher Erdsystemforscher hat simuliert: Wie weit ist es noch, bis das ganze Ökosystem kippt?",
+   "time": "2026-12-15T10:57:00+00:00",
+   "title_zh": "巴西：厄爾尼諾現象正在加速亞馬遜雨林的衰退",
+   "summary_zh": "亞馬遜雨林發生火災。由於目前超級厄爾尼諾現象的影響，沒有下雨。德國地球系統研究人員模擬：距離整個生態系翻覆還有多遠？"
+  },
+  {
+   "paper": "focus",
+   "topic": "wissen",
+   "title": "„Mehr Informationen gewinnen“: 2027 sollen Überreste von Wilhelm dem Eroberer exhumiert werden",
+   "link": "https://www.focus.de/wissen/mensch/mehr-informationen-gewinnen-2027-sollen-ueberreste-von-wilhelm-dem-eroberer-exhumiert-werden_11640bf7-285a-44e5-b29a-57aaffbc1d1c.html",
+   "key": "https://www.focus.de/wissen/mensch/mehr-informationen-gewinnen-2027-sollen-ueberreste-von-wilhelm-dem-eroberer-exhumiert-werden_11640bf7-285a-44e5-b29a-57aaffbc1d1c.html",
+   "summary": "In Frankreich sollen kommendes Jahr die sterblichen Überreste von Wilhelm dem Eroberer exhumiert werden. Mit Wilhelm soll auch seine Frau Königin Mathilde von Flandern exhumiert werden.",
+   "time": "2026-12-15T10:37:00+00:00",
+   "title_zh": "「獲取更多資訊」：征服者威廉的遺骸將於 2027 年挖掘",
+   "summary_zh": "征服者威廉的遺骸將於明年在法國被挖掘出來。他的妻子佛蘭德斯王后瑪蒂爾德也將與威廉一起被挖掘出來。"
+  },
+  {
+   "paper": "focus",
+   "topic": "wissen",
+   "title": "Nasa-Daten enthüllen: Die Heliosphäre, Schutzschild unseres Sonnensystems, ist komplexer als gedacht",
+   "link": "https://www.focus.de/wissen/nasa-daten-enthuellen-die-heliosphaere-schutzschild-unseres-sonnensystems-ist-komplexer-als-gedacht_c7808969-e8ad-4e18-a5a5-9465592527ea.html",
+   "key": "https://www.focus.de/wissen/nasa-daten-enthuellen-die-heliosphaere-schutzschild-unseres-sonnensystems-ist-komplexer-als-gedacht_c7808969-e8ad-4e18-a5a5-9465592527ea.html",
+   "summary": "Die Nase hat am Rand unseres Sonnensystems bislang unbekannte Strukturen entdeckt. Neue Messungen der Sonde Imap zeigen, dass die riesige Schutzblase um die Erde deutlich komplexer aufgebaut ist als gedacht.",
+   "time": "2026-12-15T10:34:00+00:00",
+   "title_zh": "美國太空總署數據顯示：日光層，我們太陽系的保護罩，比預期的更複雜",
+   "summary_zh": "鼻子在太陽系邊緣發現了以前未知的結構。 Imap 探測器的新測量結果表明，地球周圍巨大的保護性氣泡比預期的要複雜得多。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "wissen",
+   "title": "Letzte Folge des Arbeitspodcasts: »Frisch an die Arbeit« verabschiedet sich",
+   "link": "https://www.zeit.de/arbeit/2026-12/letzte-folge-berufswahl-arbeit-podcast",
+   "key": "https://www.zeit.de/arbeit/2026-12/letzte-folge-berufswahl-arbeit-podcast",
+   "summary": "Nach fast 250 Folgen verabschiedet sich der ZEIT-Podcast »Frisch an die Arbeit«. Zum Schluss kommen die vier Hosts zusammen und sprechen über ihren eigenen Job.",
+   "time": "2026-12-15T09:43:54+00:00",
+   "title_zh": "工作播客的最後一集：“新鮮工作”說再見",
+   "summary_zh": "播出近 250 集後，ZEIT 播客「Fresh to work」即將告別。最後，四位主持人齊聚一堂，暢談自己的工作。"
+  },
+  {
+   "paper": "focus",
+   "topic": "wissen",
+   "title": "Fund nahe Terrakotta-Armee: Chinas ältester vollständiger Eisenpanzer entdeckt",
+   "link": "https://www.focus.de/wissen/mensch/fund-nahe-terrakotta-armee-chinas-aeltester-vollstaendiger-eisenpanzer-entdeckt_1b4c7a5e-84c0-4db2-8643-e6b8c772857c.html",
+   "key": "https://www.focus.de/wissen/mensch/fund-nahe-terrakotta-armee-chinas-aeltester-vollstaendiger-eisenpanzer-entdeckt_1b4c7a5e-84c0-4db2-8643-e6b8c772857c.html",
+   "summary": "Nahe der Terrakotta-Armee ist ein außergewöhnlicher Fund geglückt. Ein Eisenpanzer aus einem reich ausgestatteten Grab gibt neue Einblicke in die Qin-Zeit.",
+   "time": "2026-12-15T07:57:00+00:00",
+   "title_zh": "兵馬俑附近發現：發現中國最古老的完整鐵甲",
+   "summary_zh": "在兵馬俑附近發現了一個非凡的發現。來自一座陳設豐富的墓葬的鐵甲為我們提供了對秦時期的新認識。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "wissen",
+   "title": "Alkohol: Eine kleine Geste kann verändern, was Kinder über Alkohol denken",
+   "link": "https://www.zeit.de/gesundheit/2026-12/alkohol-kinder-konsum-eltern-studie",
+   "key": "https://www.zeit.de/gesundheit/2026-12/alkohol-kinder-konsum-eltern-studie",
+   "summary": "Viele Eltern glauben: Wenn sie das erste Glas Alkohol ihrer Kinder begleiten, beugen sie späteren Exzessen vor. Neue Studien legen nahe: Das Gegenteil ist der Fall.",
+   "time": "2026-12-15T06:34:15+00:00",
+   "title_zh": "酒精：一個小舉動可以改變孩子對酒精的看法",
+   "summary_zh": "許多父母相信，如果陪伴孩子喝第一杯酒，就可以防止以後的過度行為。新的研究顯示情況恰恰相反。"
+  },
+  {
+   "paper": "focus",
+   "topic": "wissen",
+   "title": "Mädchen „Panchita“ lebte vor 6800 Jahren: Ältester Mumien-Fund Limas wirft neue Fragen auf",
+   "link": "https://www.focus.de/wissen/mensch/maedchen-panchita-lebte-vor-6800-jahren-aeltester-mumien-fund-limas-wirft-neue-fragen-auf_dbf77ef4-731a-438d-927f-4c5f7c82d3a1.html",
+   "key": "https://www.focus.de/wissen/mensch/maedchen-panchita-lebte-vor-6800-jahren-aeltester-mumien-fund-limas-wirft-neue-fragen-auf_dbf77ef4-731a-438d-927f-4c5f7c82d3a1.html",
+   "summary": "Die Mumie „Panchita“ lebte vor 6800 Jahren im heutigen Lima – und ist damit der älteste datierte Fund der Stadt. Ihr Schädel war schon in der Kindheit gezielt verformt worden.",
+   "time": "2026-12-15T05:25:00+00:00",
+   "title_zh": "女孩「Panchita」生活在 6,800 年前：利馬最古老木乃伊的發現引發了新問題",
+   "summary_zh": "木乃伊“Panchita”生活在 6,800 年前的今天的利馬 - 使其成為該市最古老的發現。她的頭骨在童年時就被故意變形。"
+  },
+  {
+   "paper": "sz",
+   "topic": "wissen",
+   "title": "Studie zum Klimawandel: Europas Wälder brauchen Milliarden neuer Setzlinge",
+   "link": "https://www.sueddeutsche.de/wissen/waelder-klimawandel-setzlinge-baeume-li.3596436",
+   "key": "https://www.sueddeutsche.de/wissen/waelder-klimawandel-setzlinge-baeume-li.3596436",
+   "summary": "Die Temperaturen steigen – und viele Baumarten vertragen diesen Wandel nicht. Um Wälder in Europa zu erhalten, ist ein Umbau nötig. Eine Studie entwirft ein Szenario.",
+   "time": "2026-12-15T04:24:33+00:00",
+   "title_zh": "氣候變遷研究：歐洲森林需要數十億新樹苗",
+   "summary_zh": "氣溫正在上升——許多樹種無法忍受這種變化。為了保護歐洲的森林，轉變是必要的。一項研究創造了一個場景。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "wissen",
+   "title": "Denguefieber: Peru ruft wegen Dengueausbruch Gesundheitsnotstand aus",
+   "link": "https://www.zeit.de/gesundheit/2026-12/dengue-peru-ausbruch-gesundheitsnotstand-el-nino",
+   "key": "https://www.zeit.de/gesundheit/2026-12/dengue-peru-ausbruch-gesundheitsnotstand-el-nino",
+   "summary": "In diesem Jahr hat Peru bereits rund 160.000 bestätigte und vermutete Dengueinfektionen registriert. Ungewöhnlich hohe Temperaturen begünstigen die Ausbreitung des Virus.",
+   "time": "2026-12-14T21:52:20+00:00",
+   "title_zh": "登革熱：秘魯因登革熱疫情宣布進入公共衛生緊急狀態",
+   "summary_zh": "今年，秘魯已登記約 16 萬例確診及疑似登革熱感染病例。異常高溫會促進病毒傳播。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wissen",
+   "title": "Shamonda-Virus: Studie liefert Hinweise auf Infektionen bei Menschen. Was bedeutet das?",
+   "link": "https://www.spiegel.de/wissenschaft/shamonda-virus-studie-liefert-hinweise-auf-infektionen-bei-menschen-was-bedeutet-das-a-57bbfec0-d08a-4743-9afb-30adaccc173f#ref=rss",
+   "key": "https://www.spiegel.de/wissenschaft/shamonda-virus-studie-liefert-hinweise-auf-infektionen-bei-menschen-was-bedeutet-das-a-57bbfec0-d08a-4743-9afb-30adaccc173f",
+   "summary": "Eigentlich kursiert das Shamonda-Virus nur unter Tieren. Doch nun zeigt eine Studie, dass sich womöglich mehr Menschen infiziert haben, als bisher bekannt war. Experten halten die Gefahr für die Allgemeinheit für gering.",
+   "time": "2026-12-14T16:31:00+00:00",
+   "title_zh": "沙蒙達病毒：研究提供了人類感染的證據。這意味著什麼？",
+   "summary_zh": "沙蒙達病毒其實只在動物之間傳播。但現在一項研究表明，被感染的人數可能比之前已知的還要多。專家認為，民眾面臨的風險很低。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "wissen",
+   "title": "Umweltfolgen von Medikamenten: Nur ein Bruchteil dringt in die Haut ein",
+   "link": "https://www.zeit.de/gesundheit/2026-12/umweltfolgen-medikamenten-wirkstoff-diclofenac-gewaesser",
+   "key": "https://www.zeit.de/gesundheit/2026-12/umweltfolgen-medikamenten-wirkstoff-diclofenac-gewaesser",
+   "summary": "Viele Medikamente gelangen in die Umwelt und schaden ihr. Diclofenac, Wirkstoff im Voltaren-Gel, ist besonders schlimm. Wie sich die Umweltschäden verhindern lassen.",
+   "time": "2026-12-14T15:36:33+00:00",
+   "title_zh": "藥物對環境的影響：只有一小部分能滲透皮膚",
+   "summary_zh": "許多藥物最終會進入環境並對其造成損害。扶他林凝膠中的活性成分雙氯芬酸尤其糟糕。如何防止環境破壞。"
+  },
+  {
+   "paper": "sz",
+   "topic": "wissen",
+   "title": "Klimawandel: Simulation: Was passiert mit Europa, wenn die AMOC kollabiert?",
+   "link": "https://www.sueddeutsche.de/wissen/amoc-golfstrom-europa-kipppunkt-wargame-li.3590346",
+   "key": "https://www.sueddeutsche.de/wissen/amoc-golfstrom-europa-kipppunkt-wargame-li.3590346",
+   "summary": "Neue Eisbrecher und Wärmezelte: Wenn die Atlantikströmung AMOC zusammenbricht, könnte es sehr kalt werden. Wie Regierungen und Hilfsorganisationen in einem „Wargame“ für den Ernstfall übten.",
+   "time": "2026-12-14T15:23:55+00:00",
+   "title_zh": "氣候變遷：模擬：如果 AMOC 崩潰，歐洲會發生什麼事？",
+   "summary_zh": "新破冰船和保暖帳篷：如果大西洋洋流 AMOC 崩潰，天氣可能會變得非常寒冷。政府和援助組織如何針對緊急情況進行「戰爭遊戲」。"
+  },
+  {
+   "paper": "sz",
+   "topic": "wissen",
+   "title": "Psychologie: Wie viel bewirken Chefs wirklich?",
+   "link": "https://www.sueddeutsche.de/wissen/psychologie-chefs-fuehrungskraefte-arbeitswelt-nvidia-li.3585594",
+   "key": "https://www.sueddeutsche.de/wissen/psychologie-chefs-fuehrungskraefte-arbeitswelt-nvidia-li.3585594",
+   "summary": "Konzernchefs wird gern jeder Erfolg und Misserfolg zugeschrieben. Aber die Forschung zeigt: Entscheidend ist eine ganz andere Gruppe der Führungskräfte.",
+   "time": "2026-12-14T13:49:26+00:00",
+   "title_zh": "心理学：老板到底能带来多少改变？",
+   "summary_zh": "每一次成功和失敗往往都歸因於執行長。但研究表明，一組完全不同的管理者至關重要。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "wissen",
+   "title": "Gesetzliche Krankenkassen: Mehrere Krankenkassen wollen Beitragssätze nächstes Jahr senken",
+   "link": "https://www.zeit.de/gesundheit/2026-12/gesetzliche-krankenkassen-beitragssenkung-beitraege-2027-dfsi",
+   "key": "https://www.zeit.de/gesundheit/2026-12/gesetzliche-krankenkassen-beitragssenkung-beitraege-2027-dfsi",
+   "summary": "Elf Krankenkassen wie die Knappschaft und die BKK24 reduzieren 2027 ihre Beitragssätze um bis zu 0,8 Prozentpunkte. Über vier Millionen Versicherte können profitieren.",
+   "time": "2026-12-14T11:03:05+00:00",
+   "title_zh": "法定健康保險公司：多家健康保險公司希望明年降低繳費率",
+   "summary_zh": "Knappschaft、BKK24等11家健康保險公司將在2027年降低繳費率最多0.8個百分點，超過400萬參保人受益。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "gesellschaft",
+   "title": "Howe in den USA: Polizist tasert 70-Jährige mehrfach – Kollegen treten geschlossen zurück",
+   "link": "https://www.spiegel.de/panorama/justiz/howe-in-den-usa-polizist-tasert-70-jaehrige-mehrfach-kollegen-treten-geschlossen-zurueck-a-9dabc22c-ffcc-42ad-9412-fa847f7be299#ref=rss",
+   "key": "https://www.spiegel.de/panorama/justiz/howe-in-den-usa-polizist-tasert-70-jaehrige-mehrfach-kollegen-treten-geschlossen-zurueck-a-9dabc22c-ffcc-42ad-9412-fa847f7be299",
+   "summary": "Body-Cam-Aufnahmen eines Polizeieinsatzes in den USA sorgen für einen Aufschrei: Ein Polizist hat eine 70 Jahre alte Frau an den Rand der Bewusstlosigkeit getasert. Der Polizeichef zieht Konsequenzen.",
+   "time": "2026-12-15T15:41:00+00:00",
+   "title_zh": "美國豪：警官多次用泰瑟槍電擊70歲老人，同事辭職",
+   "summary_zh": "美國警察行動的隨身攝影機鏡頭引起強烈抗議：一名警察用電擊槍將一名 70 歲的婦女打至失去知覺的邊緣。警察局長得出結論。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "gesellschaft",
+   "title": "Strafverfahren: Bitte recht langsam",
+   "link": "https://www.zeit.de/2026/54/strafverfahren-dauer-ueberlastung-justiz-staatsanwaltschaft-risikostrafrecht",
+   "key": "https://www.zeit.de/2026/54/strafverfahren-dauer-ueberlastung-justiz-staatsanwaltschaft-risikostrafrecht",
+   "summary": "Keine Überhast gegen die Überlast: warum Strafprozesse so lange dauern, wie sie dauern.",
+   "time": "2026-12-15T15:25:03+00:00",
+   "title_zh": "刑事訴訟：請慢慢來",
+   "summary_zh": "不急於應對超載：為什麼刑事審判需要這麼長時間。"
+  },
+  {
+   "paper": "focus",
+   "topic": "gesellschaft",
+   "title": "Berlin-Friedrichshain: Nach Angriffen durchsucht Polizei „Rigaer 94“",
+   "link": "https://www.focus.de/panorama/berlin-friedrichshain-nach-angriffen-durchsucht-polizei-rigaer-94_101fc12b-73cc-45d4-ad9f-76fc10753b03.html",
+   "key": "https://www.focus.de/panorama/berlin-friedrichshain-nach-angriffen-durchsucht-polizei-rigaer-94_101fc12b-73cc-45d4-ad9f-76fc10753b03.html",
+   "summary": "Feuerwerkskörper fliegen, die Bewohner sprühen mit Feuerlöschern und werfen Beutel mit Fäkalien: Polizisten sind in der Rigaer Straße Angriffen ausgesetzt. Das hat schnell Folgen.",
+   "time": "2026-12-15T15:14:00+00:00",
+   "title_zh": "柏林-腓特烈斯海因：襲擊後警方搜查“Rigaer 94”",
+   "summary_zh": "鞭炮飛揚，居民噴灑滅火器，丟糞袋：警察在裡加爾街遭受攻擊。這很快就會產生後果。"
+  },
+  {
+   "paper": "focus",
+   "topic": "gesellschaft",
+   "title": "„Bin über Komfortzone hinausgegangen“: Martine (58) unterstützt seit einem Jahr ein Mädchen in Indien und besucht es",
+   "link": "https://www.focus.de/panorama/welt/bin-ueber-komfortzone-hinausgegangen-martine-58-unterstuetzt-seit-einem-jahr-ein-maedchen-in-indien-und-besucht-es_e590612a-1f7b-4d2a-835e-1b69b90e164d.html",
+   "key": "https://www.focus.de/panorama/welt/bin-ueber-komfortzone-hinausgegangen-martine-58-unterstuetzt-seit-einem-jahr-ein-maedchen-in-indien-und-besucht-es_e590612a-1f7b-4d2a-835e-1b69b90e164d.html",
+   "summary": "Eine Frau aus Belgien hat nach einjähriger Patenschaft ein Kinderheim in Indien besucht. Die persönlichen Begegnungen vor Ort hinterließen bei ihr einen bleibenden Eindruck.",
+   "time": "2026-12-15T15:08:00+00:00",
+   "title_zh": "「我超越了自己的舒適圈」：馬丁（58 歲）一年來一直在支持和探訪印度的一名女孩",
+   "summary_zh": "一名來自比利時的婦女在贊助一年後訪問了印度的兒童之家。現場的個人經歷給她留下了深刻的印象。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "gesellschaft",
+   "title": "Kinder im Internet: »Viele Eltern wissen gar nicht, was ihre Kinder im Netz machen«",
+   "link": "https://www.zeit.de/familie/2026-12/kinder-internet-social-media-chat-jerome-trebing",
+   "key": "https://www.zeit.de/familie/2026-12/kinder-internet-social-media-chat-jerome-trebing",
+   "summary": "Jerome Trebing ist Online-Streetworker. Er trifft Jugendliche dort, wo sie sich trauen, Ängste zu äußern: in Chats, sozialen Medien, Streams. Oft ein Problem: Schulden.",
+   "time": "2026-12-15T15:02:46+00:00",
+   "title_zh": "上網的孩子：“很多家長根本不知道自己的孩子在上網做什麼”",
+   "summary_zh": "傑羅姆·特雷賓 (Jerome Trebing) 是一名線上街頭工作者。他在年輕人敢於表達恐懼的地方遇到了他們：在聊天、社群媒體、直播中。經常出現一個問題：債務。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "gesellschaft",
+   "title": "Schweinfurt: Teenager sollen vier Mädchen missbraucht haben",
+   "link": "https://www.spiegel.de/panorama/justiz/schweinfurt-teenager-sollen-vier-maedchen-missbraucht-haben-a-73640772-765e-414d-a2da-6d2b7e978264#ref=rss",
+   "key": "https://www.spiegel.de/panorama/justiz/schweinfurt-teenager-sollen-vier-maedchen-missbraucht-haben-a-73640772-765e-414d-a2da-6d2b7e978264",
+   "summary": "Die Verdächtigen sind heute zwischen 16 und 18 Jahre alt: Sie sollen vier Mädchen sexuelle Gewalt angetan haben – teils gemeinschaftlich. Nach der Analyse von Handydaten wurden jetzt sechs junge Männer festgenommen.",
+   "time": "2026-12-15T14:45:00+00:00",
+   "title_zh": "施韋因富特：據說青少年虐待了四名女孩",
+   "summary_zh": "嫌疑人現年齡在 16 歲至 18 歲之間：據說他們對四名女孩實施了性暴力，有時甚至是一起。經過分析手機數據，有六名年輕人現已被逮捕。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "gesellschaft",
+   "title": "Bruch einer Freundschaft: Der Hammer im Hinterzimmer",
+   "link": "https://www.zeit.de/gesellschaft/2026-12/bruch-freundschaft-unternehmen-berlin-verbrechen-podcast",
+   "key": "https://www.zeit.de/gesellschaft/2026-12/bruch-freundschaft-unternehmen-berlin-verbrechen-podcast",
+   "summary": "Zwei Freunde, ein Hähnchenimperium, ein Büro in Neukölln. Als die Freundschaft zerbricht, wird aus Streit ein Folterfall.",
+   "time": "2026-12-15T14:30:07+00:00",
+   "title_zh": "破壞友誼：密室裡的錘子",
+   "summary_zh": "兩個朋友，一個雞肉帝國，在新克爾恩的一間辦公室。當友誼破裂時，爭吵就會變成酷刑。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "gesellschaft",
+   "title": "Frankfurt geht hart gegen Mietwucher und Wohnungsnot vor",
+   "link": "https://www.spiegel.de/panorama/wer-sich-nicht-wehrt-wird-ausgenommen-a-bdb2946e-764a-4f66-bd3d-2e52338f8755#ref=rss",
+   "key": "https://www.spiegel.de/panorama/wer-sich-nicht-wehrt-wird-ausgenommen-a-bdb2946e-764a-4f66-bd3d-2e52338f8755",
+   "summary": "Hohe Mieten, Wohnungsmangel – die Krise auf dem Immobilienmarkt sorgt vielerorts für Wut, mitunter kommt es zu Gewalt. Eine der teuersten Städte, Frankfurt, geht hartnäckig gegen den Wucher vor. Reicht das gegen die soziale Sprengkraft?",
+   "time": "2026-12-15T13:59:00+00:00",
+   "title_zh": "法蘭克福正在採取嚴厲行動打擊租金高利貸和住房短缺",
+   "summary_zh": "高租金、房屋短缺——房地產市場危機在許多地方引發憤怒，有時甚至引發暴力。法蘭克福是生活成本最高的城市之一，正在對高利貸採取嚴厲行動。這足以對抗社會爆炸性嗎？"
+  },
+  {
+   "paper": "focus",
+   "topic": "gesellschaft",
+   "title": "„Sehe keine Zukunft“: Größte deutsche Hopfenfirma gibt auf",
+   "link": "https://www.focus.de/panorama/welt/sehe-keine-zukunft-groesste-deutsche-hopfenfirma-gibt-auf_7b6ec36c-9466-40af-bdeb-83837fca07de.html",
+   "key": "https://www.focus.de/panorama/welt/sehe-keine-zukunft-groesste-deutsche-hopfenfirma-gibt-auf_7b6ec36c-9466-40af-bdeb-83837fca07de.html",
+   "summary": "Nach einer der schlechtesten Ernten seit Jahren gibt der größte Hopfenbetrieb Deutschlands auf. Der extreme Hitzesommer, steigende Kosten und eine sinkende Nachfrage haben den Hopfenpflanzer Stefan Schlagenhaufer zu diesem Schritt gezwungen.",
+   "time": "2026-12-15T13:44:00+00:00",
+   "title_zh": "「我看不到未來」：德國最大的啤酒花公司正在放棄",
+   "summary_zh": "在經歷了多年來最糟糕的收成之一之後，德國最大的啤酒花公司正在放棄。極其炎熱的夏季、成本上升和需求下降迫使啤酒花種植者 Stefan Schlagenhaufer 採取這項措施。"
+  },
+  {
+   "paper": "focus",
+   "topic": "gesellschaft",
+   "title": "Bamf geht gegen Sozialhilfe-Empfänger aus Syrien vor",
+   "link": "https://www.focus.de/panorama/bamf-geht-gegen-sozialhilfe-empfaenger-aus-syrien-vor_71267df2-b817-4208-b02a-4a7b5c03488a.html",
+   "key": "https://www.focus.de/panorama/bamf-geht-gegen-sozialhilfe-empfaenger-aus-syrien-vor_71267df2-b817-4208-b02a-4a7b5c03488a.html",
+   "summary": "Das Bundesamt für Migration und Flüchtlinge will damit beginnen, den Schutzstatus syrischer Sozialhilfe-Empfänger zu prüfen und bei Bedarf abzuerkennen.",
+   "time": "2026-12-15T13:38:00+00:00",
+   "title_zh": "Bamf 正在對敘利亞的社會福利受益者採取行動",
+   "summary_zh": "聯邦移民和難民辦公室希望開始檢查敘利亞社會援助接受者的保護狀況，並在必要時撤銷其保護狀態。"
+  },
+  {
+   "paper": "focus",
+   "topic": "gesellschaft",
+   "title": "Mehrere Jugendliche sollen vier Mädchen missbraucht haben",
+   "link": "https://www.focus.de/panorama/welt/mehrere-jugendliche-sollen-vier-maedchen-missbraucht-haben_b5cd2a27-8b55-414a-af1f-b6ecd7673e43.html",
+   "key": "https://www.focus.de/panorama/welt/mehrere-jugendliche-sollen-vier-maedchen-missbraucht-haben_b5cd2a27-8b55-414a-af1f-b6ecd7673e43.html",
+   "summary": "Sechs Jugendliche sollen im vergangenen Jahr im fränkischen Schweinfurt vier Schülerinnen teils wiederholt sexuell missbraucht haben.",
+   "time": "2026-12-15T13:25:00+00:00",
+   "title_zh": "據說幾名年輕人虐待了四名女孩",
+   "summary_zh": "去年，據說有六名年輕人在弗蘭肯地區的施韋因富特性侵了四名女學生，其中一些還多次性侵。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "gesellschaft",
+   "title": "Berlin: Räumung der »Rigaer 94« – Polizei berichtet von Angriffen mit Pyrotechnik und Kotbeuteln",
+   "link": "https://www.spiegel.de/panorama/justiz/raeumung-der-rigaer-94-polizei-berichtet-von-angriffen-mit-pyrotechnik-und-kotbeuteln-a-9be53b6c-7efc-4322-88f7-cd68a5870eae#ref=rss",
+   "key": "https://www.spiegel.de/panorama/justiz/raeumung-der-rigaer-94-polizei-berichtet-von-angriffen-mit-pyrotechnik-und-kotbeuteln-a-9be53b6c-7efc-4322-88f7-cd68a5870eae",
+   "summary": "Sie geht mit Polizeibegleitung von Wohnung zu Wohnung: Eine Gerichtsvollzieherin hat am Vormittag das teilbesetzte Gebäude in der Rigaer Straße 94 betreten. Der Widerstand ist massiv.",
+   "time": "2026-12-15T13:19:00+00:00",
+   "title_zh": "柏林：「Rigaer 94」疏散－警方報告使用煙火和糞便袋進行攻擊",
+   "summary_zh": "她在警察的護送下從一個公寓走到另一個公寓：早上，一名法警進入了位於裡蓋爾大街 94 號的部分有人居住的建築。阻力是巨大的。"
+  },
+  {
+   "paper": "sz",
+   "topic": "gesellschaft",
+   "title": "Lawinenrettung: So rettete Kira einem Snowboarder das Leben",
+   "link": "https://www.sueddeutsche.de/panorama/snowboarder-stuttgart-ischgl-lawine-lawinenhund-bergrettung-li.3595735",
+   "key": "https://www.sueddeutsche.de/panorama/snowboarder-stuttgart-ischgl-lawine-lawinenhund-bergrettung-li.3595735",
+   "summary": "Ein Wintersportler aus Stuttgart gerät in Ischgl in eine Lawine, nach 30 Minuten findet ihn Border Collie Kira. Wie trainiert man Hunde dafür, einen Menschen durch bis zu sechs Meter tiefen Schnee zu riechen?",
+   "time": "2026-12-15T12:42:54+00:00",
+   "title_zh": "雪崩救援：基拉就是這樣拯救滑雪者的生命的",
+   "summary_zh": "一名來自斯圖加特的冬季運動愛好者在伊施格爾遭遇雪崩，邊境牧羊犬基拉在 30 分鐘後找到了他。如何訓練狗狗在二十英尺深的雪中聞到人類的氣味？"
+  },
+  {
+   "paper": "sz",
+   "topic": "gesellschaft",
+   "title": "Leute: Ihr sechster Zeh heißt Harald",
+   "link": "https://www.sueddeutsche.de/panorama/lola-weippert-fuesse-fuss-fetisch-hallux-valgus-harald-promis-li.3596516",
+   "key": "https://www.sueddeutsche.de/panorama/lola-weippert-fuesse-fuss-fetisch-hallux-valgus-harald-promis-li.3596516",
+   "summary": "Lola Weipperts Füße verursachen Aufregung, der Regierungschef von Gibraltar verabschiedet sich mit einer Tanzszene aus „Tatsächlich ... Liebe“, und Benny Andersson legt sich mit dem schwedischen Königshaus an.",
+   "time": "2026-12-15T12:41:03+00:00",
+   "title_zh": "人們：你的第六個腳趾叫哈拉爾德",
+   "summary_zh": "洛拉·韋佩爾特的腳引起了轟動，直布羅陀政府首腦以《真愛至上》中的舞蹈場景告別，本尼·安德森與瑞典王室展開較量。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "gesellschaft",
+   "title": "Martin Sellner: Rechtsextremist bekommt auch in Magdeburg kein Geschäftskonto",
+   "link": "https://www.spiegel.de/panorama/justiz/martin-sellner-rechtsextremist-bekommt-auch-in-magdeburg-kein-geschaeftskonto-a-15bb5dfb-cde7-491e-880f-242263052ee6#ref=rss",
+   "key": "https://www.spiegel.de/panorama/justiz/martin-sellner-rechtsextremist-bekommt-auch-in-magdeburg-kein-geschaeftskonto-a-15bb5dfb-cde7-491e-880f-242263052ee6",
+   "summary": "Die Sparkasse in Magdeburg darf kein Geschäftskonto für Martin Sellners »Institut für Remigration« eröffnen. Der Grund laut Gericht: Das Unternehmen könne die Menschenwürde deutscher Staatsangehöriger verletzen.",
+   "time": "2026-12-15T12:38:00+00:00",
+   "title_zh": "馬丁·塞爾納：右翼極端分子在馬格德堡也沒有商業帳戶",
+   "summary_zh": "馬格德堡儲蓄銀行不得為馬丁·塞爾納的「移民研究所」開設商業帳戶。法院稱，原因是：該公司可能侵犯德國公民的人格尊嚴。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "gesellschaft",
+   "title": "Brandanschlag auf Bundeswehr: Bundeswehr-Lkw auf Kasernengelände in Munster angezündet",
+   "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/bundeswehr-munster-lkw-brand-unteroffizier-friederike-krueger-kaserne-gxe",
+   "key": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/bundeswehr-munster-lkw-brand-unteroffizier-friederike-krueger-kaserne-gxe",
+   "summary": "Die Polizei sucht Zeugen, nachdem Anfang November Unbekannte auf einem Kasernengelände vier Lkw der Bundeswehr angezündet haben. Es wird ein politisches Motiv vermutet.",
+   "time": "2026-12-15T10:53:39+00:00",
+   "title_zh": "對聯邦國防軍的縱火攻擊：聯邦國防軍卡車在明斯特的軍營中著火",
+   "summary_zh": "11月初，不明身份的人在軍營區縱火燒了四輛德國聯邦國防軍卡車，警方正在尋找目擊者。懷疑有政治動機。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "gesellschaft",
+   "title": "International Rescue Committee: Krieg im Sudan bleibt laut IRC größte humanitäre Krise weltweit",
+   "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/sudan-humanitaere-krise-irc-emergency-watchlist-krieg-rsf-gxe",
+   "key": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/sudan-humanitaere-krise-irc-emergency-watchlist-krieg-rsf-gxe",
+   "summary": "Zum vierten Mal in Folge nennt das IRC den Krieg im Sudan als größte humanitäre Krise der Welt. 34,3 Millionen Menschen seien auf humanitäre Hilfe angewiesen.",
+   "time": "2026-12-15T09:56:02+00:00",
+   "title_zh": "國際救援委員會：據IRC稱，蘇丹戰爭仍是世界上最大的人道危機",
+   "summary_zh": "IRC 連續第四年將蘇丹戰爭稱為世界上最大的人道危機。 3,430 萬人依賴人道援助。"
+  },
+  {
+   "paper": "sz",
+   "topic": "gesellschaft",
+   "title": "Prozess in Düsseldorf: Zehn Schüsse durch die Windschutzscheibe",
+   "link": "https://www.sueddeutsche.de/panorama/prozess-duesseldorf-gen-z-mafia-mordanschlag-drogenbanden-li.3584437",
+   "key": "https://www.sueddeutsche.de/panorama/prozess-duesseldorf-gen-z-mafia-mordanschlag-drogenbanden-li.3584437",
+   "summary": "Vor einem Jahr eskalierte eine Fehde unter Drogenbanden, mitten am Tag, mitten in Düsseldorf. Der Prozess zeigt: Die Beweisführung gegen die „Gen-Z-Mafia“ ist schwierig – selbst wenn sie hanebüchene Fehler macht.",
+   "time": "2026-12-14T13:51:23+00:00",
+   "title_zh": "杜塞爾多夫的審判：十次射擊穿過擋風玻璃",
+   "summary_zh": "一年前，在杜塞爾多夫市中心，販毒集團之間的爭鬥在中午升級。審判表明，提供針對「Z世代黑手黨」的證據是很困難的——即使他們犯了令人髮指的錯誤。"
+  },
+  {
+   "paper": "sz",
+   "topic": "gesellschaft",
+   "title": "Kolumne „Bester Dinge“: Poller die Waldfee",
+   "link": "https://www.sueddeutsche.de/panorama/schweiz-st-gallen-weihnachtsmarkt-poller-kostueme-li.3596069",
+   "key": "https://www.sueddeutsche.de/panorama/schweiz-st-gallen-weihnachtsmarkt-poller-kostueme-li.3596069",
+   "summary": "Über Nacht hat jemand die Anti-Terror-Poller am St. Galler Adventsmarkt in freundliche Weihnachtsfiguren verwandelt. Ob die Polizei das auch so herzerwärmend findet?",
+   "time": "2026-12-14T12:47:34+00:00",
+   "title_zh": "「最美好的事物」專欄：森林精靈波勒",
+   "summary_zh": "一夜之間，有人將聖加侖基督降臨節市場的反恐護柱變成了友好的聖誕人物。警察也覺得這麼暖心嗎？"
+  },
+  {
+   "paper": "sz",
+   "topic": "gesellschaft",
+   "title": "Falsche Vorhersagen: Das Känguru wartet noch auf die Einladung ins Weiße Haus",
+   "link": "https://www.sueddeutsche.de/panorama/prognosen-hellseher-astrologie-studie-falsche-vorhersagen-li.3594083",
+   "key": "https://www.sueddeutsche.de/panorama/prognosen-hellseher-astrologie-studie-falsche-vorhersagen-li.3594083",
+   "summary": "Hellseherinnen und Astrologen hatten für 2026 etliche spektakuläre Ereignisse vorausgesagt. Die meisten waren falsch, manche aber auch nicht. Ein Zeichen für übersinnliche Kräfte?",
+   "time": "2026-12-14T11:44:22+00:00",
+   "title_zh": "錯誤的預測：袋鼠仍在等待被邀請進入白宮",
+   "summary_zh": "通靈者和占星家曾預測 2026 年會發生許多壯觀的事件。大多數都錯了，但也有一些沒有。超自然力量的象徵？"
+  },
+  {
+   "paper": "sz",
+   "topic": "gesellschaft",
+   "title": "Leute: „Ich brauche ja auch Geld“",
+   "link": "https://www.sueddeutsche.de/panorama/promis-rainald-grebe-gesundheit-krankheit-auftritt-li.3595777",
+   "key": "https://www.sueddeutsche.de/panorama/promis-rainald-grebe-gesundheit-krankheit-auftritt-li.3595777",
+   "summary": "Rainald Grebe möchte trotz gesundheitlicher Probleme wieder auftreten. Carolin Kebekus will die Liebe zu Deutschland nicht Rechtsextremen überlassen. Und ein Mitglied der Kelly-Familie behauptet: Ich kann nicht singen.",
+   "time": "2026-12-14T11:24:16+00:00",
+   "title_zh": "人們：“我也需要錢”",
+   "summary_zh": "儘管健康問題，雷納德·格里布仍希望再次演出。卡洛琳·凱貝庫斯不想把她對德國的熱愛留給右翼極端分子。凱利家族的一名成員聲稱：我不會唱歌。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "ausland",
+   "title": "Russisches Gericht verurteilt US-Bürger zu siebeneinhalb Jahren Haft",
+   "link": "https://www.spiegel.de/ausland/russisches-gericht-verurteilt-us-buerger-zu-siebeneinhalb-jahren-haft-a-16cc12b5-ea9e-444f-bc97-6210cc0d4d8a#ref=rss",
+   "key": "https://www.spiegel.de/ausland/russisches-gericht-verurteilt-us-buerger-zu-siebeneinhalb-jahren-haft-a-16cc12b5-ea9e-444f-bc97-6210cc0d4d8a",
+   "summary": "Im Frühjahr wurde ein US-Bürger bei einer Grenzkontrolle verhaftet. Der Vorwurf: Er soll Methamphetamin geschmuggelt haben. Nun entschied ein Gericht, der Mann müsse ins Gefängnis.",
+   "time": "2026-12-15T16:03:00+00:00",
+   "title_zh": "俄羅斯法院判處美國公民七年半監禁",
+   "summary_zh": "今年春天，一名美國公民在邊境檢查中被捕。指控：據說他走私了冰毒。現在法院決定該男子必須入獄。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "ausland",
+   "title": "Krieg gegen die Ukraine: Größter Gefangenenaustausch seit Kriegsbeginn beginnt",
+   "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+   "key": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+   "summary": "Die Ukraine und Russland wollen insgesamt 3.404 Kriegsgefangene freilassen. Russland reduziert nach Exporten von Benzin und Diesel auch Ausfuhren von LNG. Das Liveblog",
+   "time": "2026-12-15T15:47:46+00:00",
+   "title_zh": "對烏克蘭的戰爭：自戰爭開始以來最大規模的囚犯交換",
+   "summary_zh": "烏克蘭和俄羅斯總共希望釋放3404名戰俘。繼汽油和柴油出口之後，俄羅斯也減少了液化天然氣的出口。直播部落格"
+  },
+  {
+   "paper": "zeit",
+   "topic": "ausland",
+   "title": "Ungarn: EU-Parlament stimmt für Ende von Sanktionsverfahren gegen Ungarn",
+   "link": "https://www.zeit.de/politik/ausland/2026-12/eu-rechtsstaatsverfahren-ungarn-parlament-reformen",
+   "key": "https://www.zeit.de/politik/ausland/2026-12/eu-rechtsstaatsverfahren-ungarn-parlament-reformen",
+   "summary": "Durch Ungarns Reformen nach der Abwahl Viktor Orbáns sieht das EU-Parlament keine schwere Verletzung der Grundwerte mehr. Doch die Reformen müssten fortgesetzt werden.",
+   "time": "2026-12-15T15:02:18+00:00",
+   "title_zh": "匈牙利：歐盟國會投票結束對匈牙利的製裁程序",
+   "summary_zh": "歐盟議會不再認為歐爾班維克托當選後匈牙利的改革嚴重違反了基本價值。但改革必須持續下去。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "ausland",
+   "title": "Fabian Picardo: Regierungschef von Gibraltar scheidet aus dem Amt – und wackelt mit dem Allerwertesten",
+   "link": "https://www.spiegel.de/ausland/fabian-picardo-regierungschef-von-gibraltar-scheidet-aus-dem-amt-und-wackelt-mit-dem-allerwertesten-a-6338ed45-3846-427b-b0e2-4bab381a8df4#ref=rss",
+   "key": "https://www.spiegel.de/ausland/fabian-picardo-regierungschef-von-gibraltar-scheidet-aus-dem-amt-und-wackelt-mit-dem-allerwertesten-a-6338ed45-3846-427b-b0e2-4bab381a8df4",
+   "summary": "Seit 15 Jahren führt Fabian Picardo die Regierung von Gibraltar an, nun tritt er ab und veröffentlicht dazu ein launiges Video. Die wohl aufsehenerregendste Handlung seiner Amtszeit gelingt ihm dabei praktisch ohne Worte.",
+   "time": "2026-12-15T15:01:00+00:00",
+   "title_zh": "費邊·皮卡多：直布羅陀政府首腦即將離任，但他卻在搖頭",
+   "summary_zh": "法比安·皮卡多 (Fabian Picardo) 領導直布羅陀政府已有 15 年，現在他即將卸任，並發布了一段有關直布羅陀政府的幽默影片。他幾乎沒有言語，就完成了可能是他任期內最轟動的舉動。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "ausland",
+   "title": "UN-Bericht: UN werfen Russland Indoktrinierung von Kindern in der Ukraine vor",
+   "link": "https://www.zeit.de/politik/ausland/2026-12/un-bericht-russland-ukrainische-kinder-bildungssystem-kriegsverbrechen",
+   "key": "https://www.zeit.de/politik/ausland/2026-12/un-bericht-russland-ukrainische-kinder-bildungssystem-kriegsverbrechen",
+   "summary": "Russland nutzt laut einem UN-Bericht sein Schulsystem, um annektierte ukrainische Gebiete zu russifizieren. Das komme einem Verbrechen gegen die Menschlichkeit gleich.",
+   "time": "2026-12-15T14:57:35+00:00",
+   "title_zh": "聯合國報告：聯合國指控俄羅斯對烏克蘭兒童進行洗腦",
+   "summary_zh": "根據聯合國的報告，俄羅斯正在利用其學校系統將所吞併的烏克蘭領土俄羅斯化。這構成反人類罪。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "ausland",
+   "title": "G20: Kreml widerspricht Friedrich Merz – Wladimir Putin soll Vorredner gehört haben",
+   "link": "https://www.spiegel.de/ausland/g20-kreml-widerspricht-friedrich-merz-wladimir-putin-soll-vorredner-gehoert-haben-a-27cd92b6-1bf0-4827-afa7-59f243cd69f4#ref=rss",
+   "key": "https://www.spiegel.de/ausland/g20-kreml-widerspricht-friedrich-merz-wladimir-putin-soll-vorredner-gehoert-haben-a-27cd92b6-1bf0-4827-afa7-59f243cd69f4",
+   "summary": "Kanzler Merz hatte Putin nach dessen Rede bei G20 kritisiert: Russlands Machthaber würde reden, aber nicht zuhören. Nun verteidigt sich der Kreml: Putin sei bei anderen Redebeiträgen zugeschaltet gewesen. Nicht aber bei dem von Merz.",
+   "time": "2026-12-15T14:29:00+00:00",
+   "title_zh": "G20：克里姆林宮與弗里德里希·梅爾茨相矛盾——據說弗拉基米爾·普丁已經聽到了前一位發言人的講話",
+   "summary_zh": "德國總理默茨在G20演講後批評普丁：俄羅斯統治者只說不聽。現在克里姆林宮正在為自己辯護：普丁出席了其他演講。但梅爾茨卻不然。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "ausland",
+   "title": "Schwere Explosion in Sprengstofffabrik : Von der Leyen kündigt Besuch in Serbien an",
+   "link": "https://www.zeit.de/politik/ausland/2026-12/explosion-serbien-sprengstofffabrik-baric-belgrad-eu-katastrophenschutz",
+   "key": "https://www.zeit.de/politik/ausland/2026-12/explosion-serbien-sprengstofffabrik-baric-belgrad-eu-katastrophenschutz",
+   "summary": "Nach der schweren Explosion am Samstag hatte Serbien den Katastrophenschutzmechanismus aktiviert. Nun kündigt die EU-Kommissionspräsidentin einen Solidaritätsbesuch an.",
+   "time": "2026-12-15T13:21:01+00:00",
+   "title_zh": "炸藥工廠發生嚴重爆炸：馮德萊恩宣布訪問塞爾維亞",
+   "summary_zh": "週六發生嚴重爆炸後，塞爾維亞啟動了民事保護機制。現在歐盟委員會主席宣布進行聲援訪問。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "ausland",
+   "title": "Internationaler Strafgerichtshof erhält Sacharow-Preis vom Europaparlament",
+   "link": "https://www.spiegel.de/ausland/strassburg-internationaler-strafgerichtshof-erhaelt-sacharow-preis-vom-europaparlament-a-86bf3e46-01c1-4d3e-88ee-0dff967b034c#ref=rss",
+   "key": "https://www.spiegel.de/ausland/strassburg-internationaler-strafgerichtshof-erhaelt-sacharow-preis-vom-europaparlament-a-86bf3e46-01c1-4d3e-88ee-0dff967b034c",
+   "summary": "Während Donald Trump mit Sanktionen gegen Richter in Den Haag vorgeht, kontert das Europaparlament mit der Auszeichnung des Sacharow-Preises. Die Vizepräsidentin des Strafgerichtshofs fordert weitere Rückendeckung aus Brüssel.",
+   "time": "2026-12-15T13:02:00+00:00",
+   "title_zh": "國際刑事法院榮獲歐洲議會薩哈羅夫獎",
+   "summary_zh": "當唐納德·川普對海牙的法官採取制裁行動時，歐洲議會則透過授予薩哈羅夫獎來反擊。刑事法院副院長呼籲布魯塞爾提供進一步支持。"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "ausland",
+   "title": "Russland: Japanischer Journalist Yuki Imai wehrt sich gegen Haftverlängerung",
+   "link": "https://www.spiegel.de/ausland/russland-japanischer-journalist-yuki-imai-wehrt-sich-gegen-haftverlaengerung-a-96860911-7730-4e14-84cb-fdc02837c446#ref=rss",
+   "key": "https://www.spiegel.de/ausland/russland-japanischer-journalist-yuki-imai-wehrt-sich-gegen-haftverlaengerung-a-96860911-7730-4e14-84cb-fdc02837c446",
+   "summary": "Wegen Spionagevorwürfen sitzt der japanische Reporter Yuki Imai in Russland in Untersuchungshaft. Ihm drohen bis zu 20 Jahre Gefängnis. Er beteuert seine Unschuld; seine Mutter befürchtet, ihn nie wiederzusehen.",
+   "time": "2026-12-15T12:35:00+00:00",
+   "title_zh": "俄羅斯：日本記者今井由紀反對延長刑期",
+   "summary_zh": "日本記者今井由紀因間諜罪在俄羅斯被拘留。他面臨最高20年的監禁。他堅稱自己無罪；他的母親擔心她再也見不到他了。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "ausland",
+   "title": "Kaja Kallas: EU-Außenbeauftragte ruft zu Verbesserungen für Palästinenser auf",
+   "link": "https://www.zeit.de/politik/ausland/2026-12/kaja-kallas-eu-israel-aussenpolitik-westjordanland-gazastreifen-gxe",
+   "key": "https://www.zeit.de/politik/ausland/2026-12/kaja-kallas-eu-israel-aussenpolitik-westjordanland-gazastreifen-gxe",
+   "summary": "In Gaza und dem Westjordanland müssten »Recht und Ordnung« wiederhergestellt werden, fordert Kaja Kallas. Israels Außenminister Jair Lapid gibt sich einsichtig.",
+   "time": "2026-12-15T11:40:34+00:00",
+   "title_zh": "卡賈卡拉斯：歐盟外交政策負責人呼籲改善巴勒斯坦人的狀況",
+   "summary_zh": "卡賈·卡拉斯要求加薩和西岸必須恢復「法律和秩序」。以色列外交部長雅伊爾·拉皮德很有洞察力。"
+  },
+  {
+   "paper": "zeit",
+   "topic": "ausland",
+   "title": "Naher Osten: Israelische Organisationen fordern konsequentes Vorgehen der EU",
+   "link": "https://www.zeit.de/politik/ausland/2026-12/israelische-ngos-eu-kaja-kallas-menschenrechtsverletzungen-apartheid-gxe",
+   "key": "https://www.zeit.de/politik/ausland/2026-12/israelische-ngos-eu-kaja-kallas-menschenrechtsverletzungen-apartheid-gxe",
+   "summary": "Mehrere NGOs aus Israel nutzen den Besuch der EU-Außenbeauftragten Kaja Kallas für einen Appell: Menschenrechtsverletzungen an Palästinensern müssten Konsequenzen haben.",
+   "time": "2026-12-15T10:19:58+00:00",
+   "title_zh": "中東：以色列組織要求歐盟採取一致行動",
+   "summary_zh": "以色列多個非政府組織利用歐盟外交代表卡賈·卡拉斯來訪發出呼籲：侵犯巴勒斯坦人的人權必須承擔後果。"
+  }
+ ],
+ "status": [
+  {
+   "paper": "faz",
+   "topic": "top",
+   "url": "https://www.faz.net/rss/aktuell/",
+   "ok": false,
+   "info": "HTTPError: HTTP Error 302: Moved Temporarily"
+  },
+  {
+   "paper": "faz",
+   "topic": "politik",
+   "url": "https://www.faz.net/rss/aktuell/politik/inland/",
+   "ok": false,
+   "info": "HTTPError: HTTP Error 302: Moved Temporarily"
+  },
+  {
+   "paper": "faz",
+   "topic": "ausland",
+   "url": "https://www.faz.net/rss/aktuell/politik/ausland/",
+   "ok": false,
+   "info": "HTTPError: HTTP Error 302: Moved Temporarily"
+  },
+  {
+   "paper": "faz",
+   "topic": "wirtschaft",
+   "url": "https://www.faz.net/rss/aktuell/wirtschaft/",
+   "ok": false,
+   "info": "HTTPError: HTTP Error 302: Moved Temporarily"
+  },
+  {
+   "paper": "faz",
+   "topic": "kultur",
+   "url": "https://www.faz.net/rss/aktuell/feuilleton/",
+   "ok": false,
+   "info": "HTTPError: HTTP Error 302: Moved Temporarily"
+  },
+  {
+   "paper": "faz",
+   "topic": "wissen",
+   "url": "https://www.faz.net/rss/aktuell/wissen/",
+   "ok": false,
+   "info": "HTTPError: HTTP Error 302: Moved Temporarily"
+  },
+  {
+   "paper": "faz",
+   "topic": "gesellschaft",
+   "url": "https://www.faz.net/rss/aktuell/gesellschaft/",
+   "ok": false,
+   "info": "HTTPError: HTTP Error 302: Moved Temporarily"
+  },
+  {
+   "paper": "sz",
+   "topic": "top",
+   "url": "https://rss.sueddeutsche.de/rss/Topthemen",
+   "ok": true,
+   "info": "5 Artikel"
+  },
+  {
+   "paper": "sz",
+   "topic": "politik",
+   "url": "https://rss.sueddeutsche.de/rss/Politik",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "sz",
+   "topic": "wirtschaft",
+   "url": "https://rss.sueddeutsche.de/rss/Wirtschaft",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "sz",
+   "topic": "kultur",
+   "url": "https://rss.sueddeutsche.de/rss/Kultur",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "sz",
+   "topic": "wissen",
+   "url": "https://rss.sueddeutsche.de/rss/Wissen",
+   "ok": true,
+   "info": "5 Artikel"
+  },
+  {
+   "paper": "sz",
+   "topic": "wissen",
+   "url": "https://rss.sueddeutsche.de/rss/Bildung",
+   "ok": true,
+   "info": "0 Artikel"
+  },
+  {
+   "paper": "sz",
+   "topic": "gesellschaft",
+   "url": "https://rss.sueddeutsche.de/rss/Panorama",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "zeit",
+   "topic": "top",
+   "url": "https://newsfeed.zeit.de/index",
+   "ok": true,
+   "info": "5 Artikel"
+  },
+  {
+   "paper": "zeit",
+   "topic": "politik",
+   "url": "https://newsfeed.zeit.de/politik/deutschland/index",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "zeit",
+   "topic": "ausland",
+   "url": "https://newsfeed.zeit.de/politik/ausland/index",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "zeit",
+   "topic": "wirtschaft",
+   "url": "https://newsfeed.zeit.de/wirtschaft/index",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "zeit",
+   "topic": "kultur",
+   "url": "https://newsfeed.zeit.de/entdecken/index",
+   "ok": true,
+   "info": "2 Artikel"
+  },
+  {
+   "paper": "zeit",
+   "topic": "wissen",
+   "url": "https://newsfeed.zeit.de/gesundheit/index",
+   "ok": true,
+   "info": "4 Artikel"
+  },
+  {
+   "paper": "zeit",
+   "topic": "wissen",
+   "url": "https://newsfeed.zeit.de/arbeit/index",
+   "ok": true,
+   "info": "2 Artikel"
+  },
+  {
+   "paper": "zeit",
+   "topic": "gesellschaft",
+   "url": "https://newsfeed.zeit.de/gesellschaft/index",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "top",
+   "url": "https://www.spiegel.de/schlagzeilen/tops/index.rss",
+   "ok": true,
+   "info": "5 Artikel"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "politik",
+   "url": "https://www.spiegel.de/politik/deutschland/index.rss",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "ausland",
+   "url": "https://www.spiegel.de/ausland/index.rss",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wirtschaft",
+   "url": "https://www.spiegel.de/wirtschaft/index.rss",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "kultur",
+   "url": "https://www.spiegel.de/kultur/index.rss",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wissen",
+   "url": "https://www.spiegel.de/wissenschaft/index.rss",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "gesellschaft",
+   "url": "https://www.spiegel.de/panorama/index.rss",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "focus",
+   "topic": "top",
+   "url": "https://rss.focus.de/",
+   "ok": true,
+   "info": "5 Artikel"
+  },
+  {
+   "paper": "focus",
+   "topic": "politik",
+   "url": "https://rss.focus.de/politik/",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "focus",
+   "topic": "wirtschaft",
+   "url": "https://rss.focus.de/finanzen/",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "focus",
+   "topic": "kultur",
+   "url": "https://rss.focus.de/kultur/",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "focus",
+   "topic": "wissen",
+   "url": "https://rss.focus.de/wissen/",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "focus",
+   "topic": "gesellschaft",
+   "url": "https://rss.focus.de/panorama/",
+   "ok": true,
+   "info": "6 Artikel"
+  }
+ ]
+}

@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presseschau · 2026/12/19（週六）</title>
+<style>
+:root { --bg:#f7f6f2; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --line:#e4e2dc; --accent:#8a2b1f; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#17171a; --card:#222226; --ink:#ececee; --muted:#a0a0a8; --line:#34343a; --accent:#e08a6f; }
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:110px; }
+body { margin:0; background:var(--bg); color:var(--ink);
+  font:16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+a { color:inherit; }
+header { padding:28px 20px 14px; max-width:1180px; margin:0 auto; }
+header h1 { margin:0; font:700 30px/1.15 Georgia, "Times New Roman", serif; letter-spacing:-.01em; }
+header h1 small { font:500 16px/1 inherit; color:var(--muted); margin-left:8px; font-family:inherit; }
+.date { margin-top:6px; color:var(--muted); }
+.date b { color:var(--ink); font-weight:600; }
+.bar { position:sticky; top:0; z-index:5; background:color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+.bar-in { max-width:1180px; margin:0 auto; padding:8px 20px; display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; }
+.chips, .toggles { display:flex; flex-wrap:wrap; gap:6px; }
+.chip, .tog { border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px;
+  padding:4px 11px; font:600 13px/1.4 inherit; cursor:pointer; }
+.chip[aria-pressed="true"] { background:var(--c); border-color:var(--c); color:#fff; }
+.chip[aria-pressed="false"] { opacity:.55; text-decoration:line-through; }
+.tog[aria-pressed="true"] { background:var(--ink); color:var(--bg); border-color:var(--ink); }
+nav { display:flex; gap:4px 14px; flex-wrap:wrap; font-size:14px; width:100%; }
+nav a { text-decoration:none; color:var(--muted); }
+nav a:hover { color:var(--accent); }
+main { max-width:1180px; margin:0 auto; padding:6px 20px 40px; }
+section { margin-top:30px; }
+h2 { font:700 22px/1.3 inherit; margin:0 0 12px; padding-bottom:6px; border-bottom:2px solid var(--ink); }
+h2 span { font:italic 400 17px/1 Georgia, serif; color:var(--muted); margin-left:6px; }
+.hint { color:var(--muted); font-size:14px; margin:-4px 0 12px; }
+.cols { display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:16px; }
+.colhead { margin:0 0 8px; font:700 15px/1.3 inherit; color:var(--c); border-bottom:1px solid var(--line); padding-bottom:4px; }
+.col .item { margin-bottom:10px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(320px, 1fr)); gap:12px; }
+.item { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:11px 13px; }
+.meta { display:flex; gap:8px; align-items:center; font-size:12px; color:var(--muted); margin-bottom:3px; }
+.badge { background:var(--c); color:#fff; border-radius:4px; padding:1px 6px; font-weight:700; letter-spacing:.02em; font-size:11px; }
+.item h3 { margin:0; font:600 16.5px/1.38 Georgia, "Times New Roman", serif; }
+.item h3 a { text-decoration:none; }
+.item h3 a:hover { text-decoration:underline; color:var(--accent); }
+.zh-title { margin:3px 0 0; font-size:15px; color:var(--ink); opacity:.82; }
+.teaser { margin:6px 0 0; font-size:14px; color:var(--muted); }
+.teaser.zh { margin-top:3px; }
+.clusters { display:grid; grid-template-columns:repeat(auto-fill, minmax(340px, 1fr)); gap:14px; }
+.cluster { border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; padding:10px 12px; background:var(--card); }
+.clhead { display:flex; justify-content:space-between; gap:8px; margin-bottom:6px; }
+.clhead strong { font:600 15px/1.3 Georgia, serif; }
+.count { font-size:12px; color:var(--muted); white-space:nowrap; }
+.item.compact { border:0; border-top:1px dashed var(--line); border-radius:0; padding:7px 0 4px; background:none; }
+.item.compact h3 { font-size:15px; }
+.item.compact .zh-title { font-size:14px; }
+body.no-zh .zh { display:none; }
+body.no-teaser .teaser { display:none; }
+[hidden] { display:none !important; }
+footer { max-width:1180px; margin:0 auto; padding:16px 20px 40px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); }
+footer table { border-collapse:collapse; margin-top:8px; }
+footer th { text-align:left; padding:3px 12px 3px 0; vertical-align:top; color:var(--ink); }
+footer td { padding:3px 0; }
+footer td span { display:inline-block; margin:0 10px 2px 0; }
+.ok { color:#2c7a57; } .bad { color:#c0392b; font-weight:600; }
+.empty { color:var(--muted); }
+@media (max-width:600px) {
+  header h1 { font-size:25px; }
+  .grid, .cols, .clusters { grid-template-columns:1fr; }
+  html { scroll-padding-top:130px; }
+  nav { flex-wrap:nowrap; overflow-x:auto; white-space:nowrap; padding-bottom:2px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Presseschau<small>德國報紙每日導覽</small></h1>
+  <div class="date"><b>2026/12/19（週六）</b> · <span lang="de">Samstag, 19. Dezember 2026</span> · 更新於 09:23（台灣時間） · <a href="../archiv/">存檔 Archiv</a></div>
+</header>
+<div class="bar"><div class="bar-in">
+  <div class="chips" aria-label="報紙篩選"><button class="chip" data-chip="faz" style="--c:#33598f" aria-pressed="true">FAZ</button><button class="chip" data-chip="sz" style="--c:#2c7a57" aria-pressed="true">SZ</button><button class="chip" data-chip="zeit" style="--c:#6a4c9c" aria-pressed="true">ZEIT</button><button class="chip" data-chip="spiegel" style="--c:#b8432f" aria-pressed="true">SPIEGEL</button><button class="chip" data-chip="focus" style="--c:#c06f00" aria-pressed="true">FOCUS</button></div>
+  <div class="toggles">
+    <button class="tog" id="t-zh" aria-pressed="true">中文</button>
+    <button class="tog" id="t-teaser" aria-pressed="true">導言 Teaser</button>
+  </div>
+  <nav><a href="#top">頭條 Top</a><a href="#gemeinsam">多報共同 Gemeinsam</a><a href="#politik">德國政治</a><a href="#ausland">國際</a><a href="#wirtschaft">經濟</a><a href="#kultur">文化・藝文</a><a href="#wissen">科學・教育</a><a href="#gesellschaft">社會</a></nav>
+</div></div>
+<main>
+<section id="top"><h2>今日頭條 <span>Die Top-Meldungen</span></h2><div class="cols"><div class="col" data-p="sz"><h3 class="colhead" style="--c:#2c7a57">Süddeutsche Zeitung</h3><article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>06:06</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/sport/bayern-werder-einzelkritik-diaz-upamecano-li.3598726" target="_blank" rel="noopener">FC Bayern in der Einzelkritik: Luis Díaz spielt wieder wie Luis Díaz</a></h3>
+<p class="zh zh-title" lang="zh-Hant">拜仁受到個人批評：路易斯·迪亞茲再次像路易斯·迪亞茲一樣踢球</p>
+<p class="teaser" lang="de">Der Kolumbianer wirkt wie ein Winterzugang, Dayot Upamecano erfüllt seine Kapitänsrolle und Michael Olise sehnt die Weihnachtspause herbei. Die Bayern in der Einzelkritik.</p>
+<p class="teaser zh" lang="zh-Hant">哥倫比亞人看起來像是冬季簽約，達約特·烏帕梅卡諾正在履行他的隊長職責，而邁克爾·奧利斯則渴望聖誕假期。拜仁在個人批評。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>05:45</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/sport/bayern-bremen-bundesliga-aktuell-li.3598724" target="_blank" rel="noopener">2:0 gegen Bremen: Selten war ein schnöder Sieg wertvoller für den FC Bayern</a></h3>
+<p class="zh zh-title" lang="zh-Hant">2-0 不來梅：對拜仁來說，很少有一場恥辱性的勝利比這更有價值</p>
+<p class="teaser" lang="de">Nach turbulenten Wochen gelingt den Münchnern gegen Werder Bremen ein versöhnlicher Abschluss. Luis Díaz und Dayot Upamecano entlassen den deutschen Meister halbwegs friedlich in die Weihnachtsferien.</p>
+<p class="teaser zh" lang="zh-Hant">經過幾週的動盪之後，慕尼黑隊最終在對陣雲達不來梅的比賽中達成了和解。路易斯·迪亞斯和達約特·烏帕梅卡諾送德國冠軍隊平靜地過聖誕假期。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>05:41</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/panorama/mangione-gericht-urteil-new-york-li.3598715" target="_blank" rel="noopener">Prozess: Luigi Mangione zu mehr als 35 Jahren Haft verurteilt</a></h3>
+<p class="zh zh-title" lang="zh-Hant">審判：Luigi Mangione 被判處 35 年以上監禁</p>
+<p class="teaser" lang="de">Wegen tödlicher Schüsse auf einen US-Versicherungschef verhängt ein New Yorker Gericht eine Gefängnisstrafe von 425 Monaten. Der 28-jährige Mangione bekannte sich zuvor schuldig.</p>
+<p class="teaser zh" lang="zh-Hant">紐約一家法院因槍殺一名美國保險老闆而被判處 425 個月監禁。 28 歲的 Mangione 此前已認罪。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>03:13</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/bundesrat-afd-verbotsverfahren-pruefung-bayern-li.3598276" target="_blank" rel="noopener">Erste Sitzung mit Ulrich Siegmund: „Das ist nicht Normalität!“ – Bundesrat verschärft Kurs gegen AfD</a></h3>
+<p class="zh zh-title" lang="zh-Hant">第一次見到烏爾里希‧西格蒙德：「這不正常！」– 聯邦委員會收緊針對德國選擇黨的政策</p>
+<p class="teaser" lang="de">Zwölf der sechzehn Bundesländer fordern die Einsetzung einer Arbeitsgruppe zur Prüfung eines AfD-Verbots. Sachsen-Anhalt stimmt dagegen – genauso wie Bayern.</p>
+<p class="teaser zh" lang="zh-Hant">十六個聯邦州中有十二個呼籲成立一個工作小組來審查對德國選擇黨的禁令。薩克森-安哈特州和巴伐利亞州都投了反對票。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>00:56</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-vance-rubio-nachfolge-kandidatur-praesidentschaft-li.3593852" target="_blank" rel="noopener">USA: Trump wirbt für Vance und Rubio als Nachfolger</a></h3>
+<p class="zh zh-title" lang="zh-Hant">美國：川普正在推舉萬斯和盧比歐作為他的繼任者</p>
+<p class="teaser" lang="de">Vance und Rubio gelten als Rivalen um die Spitzenkandidatur ihrer Partei, Trump möchte sie gemeinsam antreten lassen. Wer von beiden als Präsident antritt und wer den Vizeposten übernimmt, ließ er offen.</p>
+<p class="teaser zh" lang="zh-Hant">萬斯和盧比歐被認為是本黨最高候選人的競爭對手，川普希望他們一起競選。他對兩人中誰將接任總統、誰將接任副總統持開放態度。</p>
+</article></div><div class="col" data-p="zeit"><h3 class="colhead" style="--c:#6a4c9c">DIE ZEIT / ZEIT ONLINE</h3><article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>08:41</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/news/2026-12/19/zwei-tote-bei-ice-unfall-in-brandenburg" target="_blank" rel="noopener">Unfall an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg</a></h3>
+<p class="zh zh-title" lang="zh-Hant">鐵路道口事故：勃蘭登堡州 ICE 事故造成兩人死亡</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>07:44</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/news/2026-12/19/wir-sind-nicht-dumm-trump-droht-suedkorea-mit-truppenabzug" target="_blank" rel="noopener">US-Militär: «Wir sind nicht dumm»: Trump droht Südkorea mit Truppenabzug</a></h3>
+<p class="zh zh-title" lang="zh-Hant">美軍：「我們並不傻」：川普威脅從韓國撤軍</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>07:33</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-12/frankreich-haushalt-2027-sebastien-lecornu-marine-le-pen-misstrauensvotum-staatsverschuldung" target="_blank" rel="noopener">Frankreich: Frankreichs Regierung setzt umstrittenen Haushalt durch</a></h3>
+<p class="zh zh-title" lang="zh-Hant">法國：法國政府推動通過有爭議的預算</p>
+<p class="teaser" lang="de">Der französische Premier Lecornu bringt den Haushalt für 2027 durchs Parlament. Dabei stützt er sich auf die Hilfe des rechtspopulistischen Rassemblement National.</p>
+<p class="teaser zh" lang="zh-Hant">法國總理勒科爾努推動議會通過2027年預算。為此，他依靠右翼民粹主義國家聯盟的幫助。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>07:17</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-12/hakeem-jeffries-demokraten-kongress-usa-speaker" target="_blank" rel="noopener">Hakeem Jeffries: US-Demokraten stellen ihre Agenda für die ersten 100 Stunden vor</a></h3>
+<p class="zh zh-title" lang="zh-Hant">哈基姆·傑弗里斯：美國民主黨在前 100 小時內提出了他們的議程</p>
+<p class="teaser" lang="de">Hakeem Jeffries will mit den Demokraten keine Zeit verlieren. Der Krieg im Iran, Änderungen bei Medicaid und Trumps Zollpolitik stehen auf der Agenda für die ersten Tage.</p>
+<p class="teaser zh" lang="zh-Hant">哈基姆·傑弗里斯不想在民主黨身上浪費任何時間。伊朗戰爭、醫療補助改革和川普關稅政策將在前幾天提上議程。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>07:05</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/news/2026-12/19/bischof-wuenscht-sich-brandmauer-der-kirche-auch-nach-links" target="_blank" rel="noopener">Kirche und Politik: Bischof wünscht sich Brandmauer der Kirche auch nach links</a></h3>
+<p class="zh zh-title" lang="zh-Hant">教會與政治：主教希望教會的防火牆也向左走</p>
+</article></div><div class="col" data-p="spiegel"><h3 class="colhead" style="--c:#b8432f">DER SPIEGEL</h3><article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>04:30</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/robert-habeck-trump-und-putin-holy-shit-das-war-doch-gar-nicht-vorgesehen-a-22dfe88a-195b-458c-a8da-ebe9c373bcf7#ref=rss" target="_blank" rel="noopener">Robert Habeck: »Trump und Putin - Holy Shit, das war doch gar nicht vorgesehen«</a></h3>
+<p class="zh zh-title" lang="zh-Hant">羅伯特·哈貝克：“川普和普丁——天哪，這根本就不是計劃中的”</p>
+<p class="teaser" lang="de">Die Autokraten dieser Welt brechen mit den Spielregeln. Unsere Hosts sprechen mit dem früheren Vizekanzler Robert Habeck über das Versagen Deutschlands in der neuen Weltordnung.</p>
+<p class="teaser zh" lang="zh-Hant">這個世界的獨裁者正在打破遊戲規則。我們的東道主與前副總理羅伯特·哈貝克談論了德國在新世界秩序中的失敗。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>03:13</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/spd-spitze-fuenf-norddeutsche-sollen-die-partei-aus-der-krise-fuehren-a-5b288396-7d82-4bd6-a666-83bf4802e141#ref=rss" target="_blank" rel="noopener">SPD-Spitze: Fünf Norddeutsche sollen die Partei aus der Krise führen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">社民黨領導階層：五名北德人應帶領該黨走出危機</p>
+<p class="teaser" lang="de">Am Ende einer turbulenten Woche präsentiert sich die künftige SPD-Spitze der Öffentlichkeit. Fünf Norddeutsche sollen die Partei aus der Krise führen. Den Ton gibt eine an.</p>
+<p class="teaser zh" lang="zh-Hant">在動盪的一周結束時，未來的社民黨領導層向公眾展示了自己。五名北德人應該帶領該黨走出危機。一定基調。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>03:14</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/afd-wie-bekaempft-man-rechtspopulisten-polen-hat-es-vorgemacht-a-6703906d-7eb8-40d3-8411-8998156c83dd#ref=rss" target="_blank" rel="noopener">AfD: Wie bekämpft man Rechtspopulisten? Polen hat es vorgemacht</a></h3>
+<p class="zh zh-title" lang="zh-Hant">AfD：你如何對抗右翼民粹主義者？波蘭已經指明了道路</p>
+<p class="teaser" lang="de">Die Aktivistin Dominika Lasota hat in Polen gegen die rechte PiS-Regierung demonstriert, bis die abgewählt wurde. Hier erklärt sie, was sich bewährt hat – und welche Protestform sie nicht für sinnvoll hält.</p>
+<p class="teaser zh" lang="zh-Hant">活動人士多明尼卡·拉索塔 (Dominika Lasota) 在波蘭示威反對右翼法律與正義黨政府，直至該政府被投票下台。在這裡，她解釋了什麼已經被證明是成功的——以及她認為哪種形式的抗議沒有意義。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>01:30</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/afd-erwaegt-klage-gegen-den-bundeshaushalt-operation-kassenkampf-a-add01c99-6ff5-45e2-871d-14a3c5b8fd26#ref=rss" target="_blank" rel="noopener">AfD erwägt Klage gegen den Bundeshaushalt: Operation Kassenkampf</a></h3>
+<p class="zh zh-title" lang="zh-Hant">德國選擇黨正在考慮針對聯邦預算採取法律行動：Operation Kassenkampf</p>
+<p class="teaser" lang="de">Mit der Unterstützung von Ministerpräsident Ulrich Siegmund plant die AfD eine Klage gegen den Bundeshaushalt. Tatsächlich bietet die Merz-Regierung gleich mehrere Angriffspunkte.</p>
+<p class="teaser zh" lang="zh-Hant">在總理烏爾里希·西格蒙德的支持下，選擇黨計劃對聯邦預算提起訴訟。事实上，梅尔茨政府提出了几个攻击点。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>05:36</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/justiz/new-york-luigi-mangione-muss-mehr-als-35-jahre-ins-gefaengnis-a-e70877cb-1afc-430f-a762-3286aa6dce05#ref=rss" target="_blank" rel="noopener">New York: Luigi Mangione muss mehr als 35 Jahre ins Gefängnis</a></h3>
+<p class="zh zh-title" lang="zh-Hant">紐約：Luigi Mangione 被判入獄超過 35 年</p>
+<p class="teaser" lang="de">Luigi Mangione erschoss 2024 UnitedHealthcare-Chef Brian Thompson. Nun hat ein Gericht in New York den 28-Jährigen zu einer Gesamtgefängnisstrafe von 425 Monaten verurteilt. Ein Urteil in einem zweiten Prozess steht noch aus.</p>
+<p class="teaser zh" lang="zh-Hant">2024 年，Luigi Mangione 槍殺了 UnitedHealthcare 執行長 Brian Thompson。現在，紐約一家法院判處這位 28 歲的男子總共 425 個月的監禁。二審仍在審理中。</p>
+</article></div><div class="col" data-p="focus"><h3 class="colhead" style="--c:#c06f00">FOCUS online</h3><article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>05:48</time></div>
+<h3 lang="de"><a href="https://www.focus.de/kultur/kino-tv/milano-und-marta-arndt-sorgen-fuer-gaensehaut-sogar-die-let-s-dance-jury-steht-auf_a435282d-44cb-433b-8003-214ce56a23c8.html" target="_blank" rel="noopener">Milano und Marta Arndt sorgen für Gänsehaut - sogar die „Let’s Dance“-Jury steht auf</a></h3>
+<p class="zh zh-title" lang="zh-Hant">米蘭諾和瑪塔·阿恩特讓你起雞皮疙瘩——連「跳舞吧」評審團都站起來了</p>
+<p class="teaser" lang="de">Milano und Marta Arndt haben bei der „Let’s Dance“-Weihnachtsshow für einen emotionalen Moment gesorgt. Mit ihrer Performance begeisterten der Sänger und die RTL-Profitänzerin nicht nur die Jury, sondern auch die Fans.</p>
+<p class="teaser zh" lang="zh-Hant">米蘭諾和瑪塔·阿恩特在“Let’s Dance”聖誕節表演中創造了一個激動人心的時刻。這位歌手和RTL專業舞者的表演不僅給評審留下了深刻的印象，也給歌迷留下了深刻的印象。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>05:40</time></div>
+<h3 lang="de"><a href="https://www.focus.de/kultur/stars/genevieve-bujold-ist-tot-trauer-um-golden-globe-gewinnerin_022208d5-b39c-4066-a142-df1c8a68d08e.html" target="_blank" rel="noopener">Geneviève Bujold ist tot: Trauer um Golden-Globe-Gewinnerin</a></h3>
+<p class="zh zh-title" lang="zh-Hant">吉納維芙·布約德去世：哀悼金球獎得主</p>
+<p class="teaser" lang="de">Geneviève Bujold ist tot. Für ihre Rolle als Anne Boleyn in „Königin für tausend Tage“ erhielt sie einen Golden Globe und eine Oscar-Nominierung. Im Laufe ihrer Karriere stand sie mit zahlreichen Hollywood-Größen vor der Kamera.</p>
+<p class="teaser zh" lang="zh-Hant">吉納維芙·布約德去世了。她因在《千日女王》中飾演安妮·博林而獲得金球獎和奧斯卡提名。在她的職業生涯中，她與許多好萊塢明星一起出現在鏡頭前。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>05:40</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/us-versicherungschef-erschossen-35-jahre-haft-fuer-mangione_88935da8-85b2-447a-a488-ddca6f8048b9.html" target="_blank" rel="noopener">US-Versicherungschef erschossen: 35 Jahre Haft für Mangione</a></h3>
+<p class="zh zh-title" lang="zh-Hant">美國保險業老闆被槍殺：曼吉歐尼被判入獄35年</p>
+<p class="teaser" lang="de">Wegen tödlicher Schüsse auf einen US-Versicherungschef ist Luigi Mangione zu mehr als 35 Jahren Haft verurteilt worden. Die Gefängnisstrafe von 425 Monaten verhängte ein Gericht in New York.</p>
+<p class="teaser zh" lang="zh-Hant">Luigi Mangione 因槍殺美國保險業老闆而被判處 35 年以上監禁。紐約法院判處 425 個月監禁。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>05:25</time></div>
+<h3 lang="de"><a href="https://www.focus.de/sport/handball/handball-em-im-liveticker-halbfinal-kracher-zwischen-deutschland-und-ungarn_aa7f1c7d-21b6-4adf-a02b-118ef9879e50.html" target="_blank" rel="noopener">Handball-Frauen ziehen dank Defensiv-Gala ins EM-Finale ein</a></h3>
+<p class="zh zh-title" lang="zh-Hant">憑藉防守盛宴，女子手球進入歐洲錦標賽決賽</p>
+<p class="teaser" lang="de">Deutschlands Handball-Märchen geht weiter: Die DHB-Frauen stehen sensationell erstmals seit 32 Jahren im EM-Finale und greifen nach dem historischen Gold. Am Sonntag geht&#x27;s gegen Frankreich.</p>
+<p class="teaser zh" lang="zh-Hant">德國的手球童話仍在繼續：DHB 女子手球隊 32 年來首次闖入歐洲錦標賽決賽，即將奪得歷史性的金牌。週日對法國隊。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>05:23</time></div>
+<h3 lang="de"><a href="https://www.focus.de/sport/fussball/fc-bayern-werder-bremen-im-liveticker-bundesliga-am-freitag_74f42d99-4fdf-4d41-931a-aa9b2c545c30.html" target="_blank" rel="noopener">Upamecano macht Sieg klar: FC Bayern schlägt Werder Bremen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">烏帕梅卡諾勝出：拜仁慕尼黑擊敗雲達不來梅</p>
+<p class="teaser" lang="de">Der FC Bayern setzt sich gegen Werder Bremen durch und bleibt an Borussia Dortmund dran. Luis Diaz und Dayot Upamecano treffen zum Sieg in München.</p>
+<p class="teaser zh" lang="zh-Hant">拜仁慕尼黑擊敗雲達不來梅隊，並與多特蒙德隊保持接近。路易斯·迪亞茲 (Luis Diaz) 和達約特·烏帕梅卡諾 (Dayot Upamecano) 在慕尼黑取得勝利。</p>
+</article></div></div></section>
+<section id="gemeinsam"><h2>多家報紙共同報導 <span>Worüber mehrere Zeitungen berichten</span></h2><p class="hint">同一件事，看各報怎麼下標題。（依關鍵字自動比對，偶有誤差）</p><div class="clusters"><div class="cluster"><div class="clhead"><strong lang="de">Trump · Putin · Ukraine</strong><span class="count">4 家報紙</span></div><article class="item compact" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>04:00</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/ausland/trump-haelt-fest-zu-putin-und-selenskyj-hat-die-nase-voll_ee18fae8-8242-4445-802b-8c0aacc8698e.html" target="_blank" rel="noopener">Trump hält fest zu Putin – und Selenskyj hat die Nase voll</a></h3>
+<p class="zh zh-title" lang="zh-Hant">川普堅持支持普丁——而澤倫斯基已經受夠了</p>
+</article>
+<article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>04:30</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/robert-habeck-trump-und-putin-holy-shit-das-war-doch-gar-nicht-vorgesehen-a-22dfe88a-195b-458c-a8da-ebe9c373bcf7#ref=rss" target="_blank" rel="noopener">Robert Habeck: »Trump und Putin - Holy Shit, das war doch gar nicht vorgesehen«</a></h3>
+<p class="zh zh-title" lang="zh-Hant">羅伯特·哈貝克：“川普和普丁——天哪，這根本就不是計劃中的”</p>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>00:18</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/donald-trump-us-politik-alles-politik-videopodcast-midterms-li.3582639" target="_blank" rel="noopener">Videopodcast „Alles Politik“: Ist Trump am Ende?</a></h3>
+<p class="zh zh-title" lang="zh-Hant">視訊播客「這都是政治」：川普完了嗎？</p>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>00:56</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-vance-rubio-nachfolge-kandidatur-praesidentschaft-li.3593852" target="_blank" rel="noopener">USA: Trump wirbt für Vance und Rubio als Nachfolger</a></h3>
+<p class="zh zh-title" lang="zh-Hant">美國：川普正在推舉萬斯和盧比歐作為他的繼任者</p>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>03:26</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-12/ukraine-lage-russland-front-verlauf-vormarsch-gebiet-woche" target="_blank" rel="noopener">Lage in der Ukraine: Der Herr der Karten</a></h3>
+<p class="zh zh-title" lang="zh-Hant">烏克蘭局勢：紙牌之王</p>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>18.12. 23:05</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog" target="_blank" rel="noopener">Krieg gegen die Ukraine: Selenskyj will Friedensgespräche nach den Feiertagen fortsetzen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">對烏克蘭的戰爭：澤倫斯基希望假期後繼續和談</p>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Manuela · Schwesig · Heil</strong><span class="count">4 家報紙</span></div><article class="item compact" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>18.12. 23:25</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/deutschland/frueher-entschieden-die-spd-mitglieder-heute-entscheidet-schwesig_5223b36f-3e2e-4090-a2ad-1da8be7965db.html" target="_blank" rel="noopener">Früher entschieden die SPD-Mitglieder – heute entscheidet Schwesig</a></h3>
+<p class="zh zh-title" lang="zh-Hant">過去由社民黨成員決定 - 今天由施韋西格決定</p>
+</article>
+<article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>18.12. 22:48</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/spd-kuenftige-parteispitzen-schwesig-und-heil-bekennen-sich-zur-koalition-mit-der-cdu-a-b1bfc4bc-4b46-45ac-a6c0-daa36cb83a9c#ref=rss" target="_blank" rel="noopener">Manuela Schwesig: Warum die designierte SPD-Chefin an der Koalition mit CDU festhält</a></h3>
+<p class="zh zh-title" lang="zh-Hant">曼努埃拉‧施韋西格（Manuela Schwesig）：為何指定的社民黨領袖堅持與基民盟結盟</p>
+</article>
+<article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>03:13</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/spd-spitze-fuenf-norddeutsche-sollen-die-partei-aus-der-krise-fuehren-a-5b288396-7d82-4bd6-a666-83bf4802e141#ref=rss" target="_blank" rel="noopener">SPD-Spitze: Fünf Norddeutsche sollen die Partei aus der Krise führen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">社民黨領導階層：五名北德人應帶領該黨走出危機</p>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>00:14</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/glosse-das-streiflicht-li.3598107" target="_blank" rel="noopener">Glosse: Das Streiflicht</a></h3>
+<p class="zh zh-title" lang="zh-Hant">光澤：掠過的光</p>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>00:46</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/spd-schwesig-heil-li.3598243" target="_blank" rel="noopener">Sozialdemokraten: Die SPD sendet Friedensbotschaften in alle Richtungen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">社會民主黨：社民黨向各個方向發出和平訊息</p>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>01:43</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/neue-spd-doppelspitze-hubertus-heil-manuela-schwesig" target="_blank" rel="noopener">Neue SPD-Doppelspitze: »Wir fünf Norddeutschen schaffen das«</a></h3>
+<p class="zh zh-title" lang="zh-Hant">新社民黨雙重領導：“我們五個北德人可以做到”</p>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Bundesrat · Arbeitsgruppe · Siegmund</strong><span class="count">4 家報紙</span></div><article class="item compact" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>02:43</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/deutschland/der-bundesrat-schiebt-das-afd-verbot-auf-die-lange-bank_b12a34b9-d6a8-44e8-bdc7-e2065089413e.html" target="_blank" rel="noopener">Der Bundesrat schiebt das AfD-Verbot auf die lange Bank</a></h3>
+<p class="zh zh-title" lang="zh-Hant">聯邦委員會暫停 AfD 禁令</p>
+</article>
+<article class="item compact" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:15</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/deutschland/rede-angemeldet-siegmund-am-freitag-erstmals-im-bundesrat_ad854610-01ff-45d9-9eed-01a9f7863bd6.html" target="_blank" rel="noopener">Bundesrat: Prüfung von AfD-Verbot, Siegmund-Debüt, 35 Gesetze</a></h3>
+<p class="zh zh-title" lang="zh-Hant">聯邦委員會：審查 AfD 禁令、齊格蒙德首次亮相、35 項法律</p>
+</article>
+<article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>00:29</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund-a-48dd76b9-2527-4ebd-8128-a8b20a89acee#ref=rss" target="_blank" rel="noopener">Bundesrat stimmt für neue AfD-Arbeitsgruppe - Ministerpräsidenten kritisieren Siegmund</a></h3>
+<p class="zh zh-title" lang="zh-Hant">聯邦委員會投票成立新的選擇黨工作小組 - 總理批評西格蒙德</p>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>03:13</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/bundesrat-afd-verbotsverfahren-pruefung-bayern-li.3598276" target="_blank" rel="noopener">Erste Sitzung mit Ulrich Siegmund: „Das ist nicht Normalität!“ – Bundesrat verschärft Kurs gegen AfD</a></h3>
+<p class="zh zh-title" lang="zh-Hant">第一次見到烏爾里希‧西格蒙德：「這不正常！」– 聯邦委員會收緊針對德國選擇黨的政策</p>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>04:01</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-bundesrat-bund-laender-arbeitsgruppe-alexander-dobrindt" target="_blank" rel="noopener">AfD-Verbotsverfahren: Bundesregierung sucht einheitliche Linie im Umgang mit der AfD</a></h3>
+<p class="zh zh-title" lang="zh-Hant">AfD 禁制令程序：聯邦政府正在尋找處理 AfD 的統一路線</p>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>00:02</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/afd-pruefverfahren-verbot-bundesrat-arbeitsgruppe" target="_blank" rel="noopener">AfD-Prüfverfahren: »Versuchen Sie es doch mal mit guter Politik«, kontert Siegmund</a></h3>
+<p class="zh zh-title" lang="zh-Hant">德國選擇黨的測試程序：“嘗試良好的政治”，西格蒙德反駁道</p>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Luigi · Mangione · Gericht</strong><span class="count">4 家報紙</span></div><article class="item compact" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>05:40</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/us-versicherungschef-erschossen-35-jahre-haft-fuer-mangione_88935da8-85b2-447a-a488-ddca6f8048b9.html" target="_blank" rel="noopener">US-Versicherungschef erschossen: 35 Jahre Haft für Mangione</a></h3>
+<p class="zh zh-title" lang="zh-Hant">美國保險業老闆被槍殺：曼吉歐尼被判入獄35年</p>
+</article>
+<article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>05:36</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/justiz/new-york-luigi-mangione-muss-mehr-als-35-jahre-ins-gefaengnis-a-e70877cb-1afc-430f-a762-3286aa6dce05#ref=rss" target="_blank" rel="noopener">New York: Luigi Mangione muss mehr als 35 Jahre ins Gefängnis</a></h3>
+<p class="zh zh-title" lang="zh-Hant">紐約：Luigi Mangione 被判入獄超過 35 年</p>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>05:41</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/panorama/mangione-gericht-urteil-new-york-li.3598715" target="_blank" rel="noopener">Prozess: Luigi Mangione zu mehr als 35 Jahren Haft verurteilt</a></h3>
+<p class="zh zh-title" lang="zh-Hant">審判：Luigi Mangione 被判處 35 年以上監禁</p>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>06:46</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/gesellschaft/2026-12/luigi-mangione-brian-thompson-unitedhealthcare-new-york" target="_blank" rel="noopener">Mord an Brian Thompson: Luigi Mangione zu 35 Jahren Haft verurteilt</a></h3>
+<p class="zh zh-title" lang="zh-Hant">布萊恩湯普森謀殺案：路易吉曼喬內被判處 35 年監禁</p>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Regierung · Frankreich · Lecornu</strong><span class="count">3 家報紙</span></div><article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>06:17</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569#ref=rss" target="_blank" rel="noopener">Frankreich: Regierung von Sébastien Lecornu setzt Etat 2027 im Dezember durch</a></h3>
+<p class="zh zh-title" lang="zh-Hant">法國：Sébastien Lecornu 政府於 12 月推動通過 2027 年預算</p>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 22:14</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/tankrabatt-spritpreisdeckel-benzinpreise-diesel-essay-li.3594319" target="_blank" rel="noopener">Bezahlbarkeit: Auch wenn es schwerfällt: Ignoriert die Tankrechnung</a></h3>
+<p class="zh zh-title" lang="zh-Hant">負擔能力：即使很困難：忽略燃油費用</p>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>07:33</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-12/frankreich-haushalt-2027-sebastien-lecornu-marine-le-pen-misstrauensvotum-staatsverschuldung" target="_blank" rel="noopener">Frankreich: Frankreichs Regierung setzt umstrittenen Haushalt durch</a></h3>
+<p class="zh zh-title" lang="zh-Hant">法國：法國政府推動通過有爭議的預算</p>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Dayot · Upamecano · Bayern</strong><span class="count">2 家報紙</span></div><article class="item compact" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>05:23</time></div>
+<h3 lang="de"><a href="https://www.focus.de/sport/fussball/fc-bayern-werder-bremen-im-liveticker-bundesliga-am-freitag_74f42d99-4fdf-4d41-931a-aa9b2c545c30.html" target="_blank" rel="noopener">Upamecano macht Sieg klar: FC Bayern schlägt Werder Bremen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">烏帕梅卡諾勝出：拜仁慕尼黑擊敗雲達不來梅</p>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>06:06</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/sport/bayern-werder-einzelkritik-diaz-upamecano-li.3598726" target="_blank" rel="noopener">FC Bayern in der Einzelkritik: Luis Díaz spielt wieder wie Luis Díaz</a></h3>
+<p class="zh zh-title" lang="zh-Hant">拜仁受到個人批評：路易斯·迪亞茲再次像路易斯·迪亞茲一樣踢球</p>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>05:45</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/sport/bayern-bremen-bundesliga-aktuell-li.3598724" target="_blank" rel="noopener">2:0 gegen Bremen: Selten war ein schnöder Sieg wertvoller für den FC Bayern</a></h3>
+<p class="zh zh-title" lang="zh-Hant">2-0 不來梅：對拜仁來說，很少有一場恥辱性的勝利比這更有價值</p>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Ilse · Aigner · Bundespräsidentin</strong><span class="count">2 家報紙</span></div><article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>00:44</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/ilse-aigner-ist-nun-auch-offiziell-kandidatin-fuer-das-amt-der-bundespraesidentin-a-fd5da770-2e64-4374-a5ab-888ae098318d#ref=rss" target="_blank" rel="noopener">Ilse Aigner ist nun auch offiziell Kandidatin für das Amt der Bundespräsidentin</a></h3>
+<p class="zh zh-title" lang="zh-Hant">伊爾莎·艾格納現已正式成為聯邦總統職位候選人</p>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>01:22</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/ilse-aigner-bundespraesidentin-nachfolge-frank-walter-steinmeier" target="_blank" rel="noopener">Wahl im Januar: Ilse Aigner offiziell für das Amt der Bundespräsidentin vorgeschlagen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">一月選舉：伊爾莎·艾格納 (Ilse Aigner) 正式提名擔任聯邦總統</p>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Entscheidungen · Bundesrat</strong><span class="count">2 家報紙</span></div><article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>18.12. 21:31</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wirtschaft/bundesrat-laender-beschliessen-stromsteuersenkung-und-aenderung-der-bonpflicht-a-76d1c2cc-39e2-4910-8d7c-2a76dad9e763#ref=rss" target="_blank" rel="noopener">Bundesrat: Länder beschließen Stromsteuersenkung und Änderung der Bonpflicht</a></h3>
+<p class="zh zh-title" lang="zh-Hant">聯邦委員會：各州決定降低電稅並改變收據要求</p>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>18.12. 23:32</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/spritpreisdeckel-benzinpreis-diesel-bundeskartellamt-bundesrat-gxe" target="_blank" rel="noopener">Entscheidungen im Bundesrat: Bundesrat stimmt Spritpreisdeckel, Zuckersteuer und Pflegereform zu</a></h3>
+<p class="zh zh-title" lang="zh-Hant">聯邦委員會決定：聯邦委員會批准燃油價格上限、糖稅和醫療改革</p>
+</article></div></div></section>
+<section id="politik"><h2>德國政治 <span>Politik Deutschland</span></h2><div class="grid"><article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>04:01</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-bundesrat-bund-laender-arbeitsgruppe-alexander-dobrindt" target="_blank" rel="noopener">AfD-Verbotsverfahren: Bundesregierung sucht einheitliche Linie im Umgang mit der AfD</a></h3>
+<p class="zh zh-title" lang="zh-Hant">AfD 禁制令程序：聯邦政府正在尋找處理 AfD 的統一路線</p>
+<p class="teaser" lang="de">Alexander Dobrindt hält eine von den Bundesländern geplante Arbeitsgruppe zur AfD für »den falschen Weg«. Die Bundesregierung sucht nun nach einer Lösung mit den Ländern.</p>
+<p class="teaser zh" lang="zh-Hant">亞歷山大·多布林特 (Alexander Dobrindt) 認為，聯邦各州計劃成立的德國選擇黨工作小組是「錯誤的道路」。聯邦政府目前正在與各州尋求解決方案。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>04:00</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/ausland/trump-haelt-fest-zu-putin-und-selenskyj-hat-die-nase-voll_ee18fae8-8242-4445-802b-8c0aacc8698e.html" target="_blank" rel="noopener">Trump hält fest zu Putin – und Selenskyj hat die Nase voll</a></h3>
+<p class="zh zh-title" lang="zh-Hant">川普堅持支持普丁——而澤倫斯基已經受夠了</p>
+<p class="teaser" lang="de">„Das ist Unsinn“: Will die Ukraine den Krieg mit Russland gar nicht beenden? Das behauptet zumindest US-Präsident Donald Trump. Der ukrainische Präsident Wolodymyr Selenskyj findet für solche Theorien immer unfreundlichere Worte.</p>
+<p class="teaser zh" lang="zh-Hant">「這是無稽之談」：烏克蘭不想結束與俄羅斯的戰爭嗎？至少美國總統川普是這麼說的。烏克蘭總統澤倫斯基發現這些理論的言論越來越不友善。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>02:43</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/deutschland/der-bundesrat-schiebt-das-afd-verbot-auf-die-lange-bank_b12a34b9-d6a8-44e8-bdc7-e2065089413e.html" target="_blank" rel="noopener">Der Bundesrat schiebt das AfD-Verbot auf die lange Bank</a></h3>
+<p class="zh zh-title" lang="zh-Hant">聯邦委員會暫停 AfD 禁令</p>
+<p class="teaser" lang="de">Parteiübergreifend setzt die Länder-Mehrheit eine Arbeitsgruppe ein – Ende offen. Die CDU ist gespalten. Schwesig attackiert. Söder stimmt mit Siegmund.</p>
+<p class="teaser zh" lang="zh-Hant">大多數國家成立了一個跨各方的工作小組——結局是開放的。基民盟分裂了。施韋西格發動攻擊。索德同意齊格蒙德的觀點。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>01:43</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/neue-spd-doppelspitze-hubertus-heil-manuela-schwesig" target="_blank" rel="noopener">Neue SPD-Doppelspitze: »Wir fünf Norddeutschen schaffen das«</a></h3>
+<p class="zh zh-title" lang="zh-Hant">新社民黨雙重領導：“我們五個北德人可以做到”</p>
+<p class="teaser" lang="de">Noch ist Manuela Schwesig nicht SPD-Chefin, tritt aber bereits so auf. Sie freue sich auf ihr Team aus »starken Männern«. Und macht klar, was der Kanzler zu erwarten hat.</p>
+<p class="teaser zh" lang="zh-Hant">曼努埃拉‧施韋西格 (Manuela Schwesig) 還不是社民黨領袖，但她的表現已經像社民黨領袖了。她對自己的「強人」團隊充滿期待。並明確了財政大臣的期望。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:42</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/deutschland/die-haertesten-oeko-lobbyisten-findet-man-heute-in-der-cdu_20b7969c-dea2-4768-9859-7344ad54fe7b.html" target="_blank" rel="noopener">Die härtesten Öko-Lobbyisten findet man heute in der CDU</a></h3>
+<p class="zh zh-title" lang="zh-Hant">當今最強硬的生態遊說者可以在基民盟中找到</p>
+<p class="teaser" lang="de">Wirtschaftsministerin Katherina Reiche wollte die Energiewende günstiger machen, scheiterte aber am Widerstand der eigenen Parteifreunde.</p>
+<p class="teaser zh" lang="zh-Hant">經濟部長凱瑟琳娜·賴什(Katherina Reiche)希望降低能源轉型的成本，但由於黨內同僚的抵製而失敗。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>01:22</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/ilse-aigner-bundespraesidentin-nachfolge-frank-walter-steinmeier" target="_blank" rel="noopener">Wahl im Januar: Ilse Aigner offiziell für das Amt der Bundespräsidentin vorgeschlagen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">一月選舉：伊爾莎·艾格納 (Ilse Aigner) 正式提名擔任聯邦總統</p>
+<p class="teaser" lang="de">Die bayerische Landtagspräsidentin Ilse Aigner ist jetzt offiziell Kandidatin für das Amt der Bundespräsidentin. Union, SPD und Grüne schlugen sie gemeinsam vor.</p>
+<p class="teaser zh" lang="zh-Hant">巴伐利亞州議會主席伊爾莎·艾格納 (Ilse Aigner) 現在正式成為聯邦總統職位的候選人。聯盟、社民黨和綠黨共同提出。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>01:15</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/news-des-tages-afd-verbots-pruefung-im-bundesrat-designierte-spd-doppelspitze-keine-wende-bei-wohnraumkrise-a-be2a952d-4d16-46e1-81b0-d05d05a863b1#ref=rss" target="_blank" rel="noopener">News des Tages: AfD-Verbots-Prüfung im Bundesrat, Designierte SPD-Doppelspitze, Keine Wende bei Wohnraumkrise</a></h3>
+<p class="zh zh-title" lang="zh-Hant">每日新聞：德國選擇黨禁止聯邦委員會審查、指定社民黨雙重領導、住房危機沒有扭轉</p>
+<p class="teaser" lang="de">Die Länder wollen ein AfD-Verbotsverfahren prüfen. Die künftige SPD-Doppelspitze sendet versöhnliche Signale. Und: Der Zinsschock lässt Eigenheimträume platzen. Das ist die Lage am Freitagabend.</p>
+<p class="teaser zh" lang="zh-Hant">各州希望审查德国选择党的禁令程序。未来的社民党双重领导层正在发出和解信号。而且：利率冲击正在导致拥有房屋的梦想破灭。这是周五晚上的情况。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:15</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/deutschland/rede-angemeldet-siegmund-am-freitag-erstmals-im-bundesrat_ad854610-01ff-45d9-9eed-01a9f7863bd6.html" target="_blank" rel="noopener">Bundesrat: Prüfung von AfD-Verbot, Siegmund-Debüt, 35 Gesetze</a></h3>
+<p class="zh zh-title" lang="zh-Hant">聯邦委員會：審查 AfD 禁令、齊格蒙德首次亮相、35 項法律</p>
+<p class="teaser" lang="de">Bundesinnenminister Alexander Dobrindt will auf die Einberufung der vom Bundesrat beschlossenen Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens verzichten. Der Tag im Newsticker.</p>
+<p class="teaser zh" lang="zh-Hant">聯邦內政部長亞歷山大·多布林特 (Alexander Dobrindt) 希望避免召集聯邦委員會決定的工作小組來審查 AfD 禁令程序。新聞報導中的這一天。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>01:09</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/haushaltssperre-sachsen-anhalt-afd-regierung-frauenhaeuser" target="_blank" rel="noopener">Haushaltssperre in Sachsen-Anhalt: Wie die AfD Sachsen-Anhalt umbauen könnte – ganz legal</a></h3>
+<p class="zh zh-title" lang="zh-Hant">薩克森-安哈特州預算凍結：德國選擇黨如何徹底合法地改造薩克森-安哈特州</p>
+<p class="teaser" lang="de">Die neue AfD-Regierung hat eine Haushaltssperre verhängt. Kein ungewöhnlicher Schritt angesichts leerer Kassen. Und dennoch ein mächtiges Instrument.</p>
+<p class="teaser zh" lang="zh-Hant">新选择党政府冻结了预算。考虑到金库空空，这并不是一个不寻常的举动。而且还是一个强大的工具。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>00:46</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/spd-schwesig-heil-li.3598243" target="_blank" rel="noopener">Sozialdemokraten: Die SPD sendet Friedensbotschaften in alle Richtungen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">社會民主黨：社民黨向各個方向發出和平訊息</p>
+<p class="teaser" lang="de">Kann Manuela Schwesig mit Friedrich Merz? Und kann Lars Klingbeil mit Hubertus Heil? Nach einer turbulenten Woche stellt sich die künftige Führungsriege der Partei vor. Der Auftritt hat vor allem einen Zweck: Beruhigung.</p>
+<p class="teaser zh" lang="zh-Hant">Manuela Schwesig 可以和 Friedrich Merz 一起吗？拉尔斯·克林贝尔 (Lars Klingbeil) 能用胡伯特斯 (Hubertus) 治愈伤病吗？經過動盪的一周後，該黨未來的領導層自我介紹。这场表演有一个主要目的：安抚人心。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>00:44</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/ilse-aigner-ist-nun-auch-offiziell-kandidatin-fuer-das-amt-der-bundespraesidentin-a-fd5da770-2e64-4374-a5ab-888ae098318d#ref=rss" target="_blank" rel="noopener">Ilse Aigner ist nun auch offiziell Kandidatin für das Amt der Bundespräsidentin</a></h3>
+<p class="zh zh-title" lang="zh-Hant">伊爾莎·艾格納現已正式成為聯邦總統職位候選人</p>
+<p class="teaser" lang="de">Im Januar soll die CSU-Politikerin Aigner von der Bundesversammlung in das höchste Amt im Staat gewählt werden. In einem Brief loben die Spitzen der Koalitionsparteien und der Grünen ihren »klaren Kompass«.</p>
+<p class="teaser zh" lang="zh-Hant">一月份，联邦议会将选举基社盟政治家艾格纳担任该州最高职位。联合党和绿党领导人在一封信中称赞他们的“清晰指南针”。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>00:31</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/news-bundesrat-afd-bundeswehr-wehrdienst-ukraine-krim-bruecke-li.3339844" target="_blank" rel="noopener">SZ am Abend: Nachrichten vom 18. Dezember 2026</a></h3>
+<p class="zh zh-title" lang="zh-Hant">深圳晚間：2026年12月18日新聞</p>
+<p class="teaser" lang="de">Was heute wichtig war.</p>
+<p class="teaser zh" lang="zh-Hant">今天重要的是什麼。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>00:29</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund-a-48dd76b9-2527-4ebd-8128-a8b20a89acee#ref=rss" target="_blank" rel="noopener">Bundesrat stimmt für neue AfD-Arbeitsgruppe - Ministerpräsidenten kritisieren Siegmund</a></h3>
+<p class="zh zh-title" lang="zh-Hant">聯邦委員會投票成立新的選擇黨工作小組 - 總理批評西格蒙德</p>
+<p class="teaser" lang="de">Eine große Mehrheit der Länder im Bundesrat stimmt für eine neue Arbeitsgruppe, die ein AfD-Verbot prüfen soll. Im Zentrum der Debatte: Sachsen-Anhalts Ministerpräsident Ulrich Siegmund.</p>
+<p class="teaser zh" lang="zh-Hant">联邦参议院的绝大多数州正在投票选出一个新的工作组来审查对德国选择党的禁令。爭論的中心人物：薩克森-安哈特州總理烏爾里希·西格蒙德。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>00:18</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/donald-trump-us-politik-alles-politik-videopodcast-midterms-li.3582639" target="_blank" rel="noopener">Videopodcast „Alles Politik“: Ist Trump am Ende?</a></h3>
+<p class="zh zh-title" lang="zh-Hant">視訊播客「這都是政治」：川普完了嗎？</p>
+<p class="teaser" lang="de">In Washington und auf der Weltbühne erlebt der US-Präsident eine Zurückweisung nach der anderen. Ist die Ära Trump damit Geschichte, oder sorgt sie 2027 für neue Überraschungen?</p>
+<p class="teaser zh" lang="zh-Hant">在華盛頓和世界舞台上，美國總統正經歷一次又一次的拒絕。特朗普时代是已经成为过去，还是会在2027年带来新的惊喜？</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>00:14</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/glosse-das-streiflicht-li.3598107" target="_blank" rel="noopener">Glosse: Das Streiflicht</a></h3>
+<p class="zh zh-title" lang="zh-Hant">光澤：掠過的光</p>
+<p class="teaser" lang="de">Wenn Manuela Schwesig die letzte Patrone der SPD sein sollte, was ist dann Hubertus Heil? Und warum ist die Doppelspitze als solche so populär?</p>
+<p class="teaser zh" lang="zh-Hant">如果曼努埃拉·施韋西格（Manuela Schwesig）應該是社會民主黨的最後一位贊助人，那麼胡伯特斯·海爾（Hubertus Heil）又是什麼？為什麼雙重領導如此受歡迎？</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>00:02</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/afd-pruefverfahren-verbot-bundesrat-arbeitsgruppe" target="_blank" rel="noopener">AfD-Prüfverfahren: »Versuchen Sie es doch mal mit guter Politik«, kontert Siegmund</a></h3>
+<p class="zh zh-title" lang="zh-Hant">德國選擇黨的測試程序：“嘗試良好的政治”，西格蒙德反駁道</p>
+<p class="teaser" lang="de">Erstmals tritt AfD-Ministerpräsident Ulrich Siegmund im Bundesrat auf. Die übrigen Länderchefs empfangen ihn mit dem Beschluss, ein Verbot seiner Partei zu prüfen.</p>
+<p class="teaser zh" lang="zh-Hant">德國選擇黨總理烏爾里希·西格蒙德首次出現在聯邦委員會。其他國家領導人接待了他，並決定考慮取締他的政黨。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>18.12. 23:54</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/deutschland/afd-fraktionschef-vergleicht-gruenen-politiker-mit-goebbels_92b6a1c2-bbf2-49a3-9d9f-2337ed755ce7.html" target="_blank" rel="noopener">AfD-Fraktionschef vergleicht Grünen-Politiker mit Goebbels</a></h3>
+<p class="zh zh-title" lang="zh-Hant">德國選擇黨議會黨團領導人將綠黨政客與戈培爾進行比較</p>
+<p class="teaser" lang="de">AfD-Fraktionschef Jörg Urban hat im Landtag in Dresden einen Grünen-Politiker mit NS-Propagandaminister Joseph Goebbels verglichen und damit für Proteste gesorgt.</p>
+<p class="teaser zh" lang="zh-Hant">德國選擇黨議會團體領導人約爾格·厄本在德累斯頓州議會中將一名綠黨政客與納粹宣傳部長約瑟夫·戈培爾進行了比較，引發了抗議。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>18.12. 23:32</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/spritpreisdeckel-benzinpreis-diesel-bundeskartellamt-bundesrat-gxe" target="_blank" rel="noopener">Entscheidungen im Bundesrat: Bundesrat stimmt Spritpreisdeckel, Zuckersteuer und Pflegereform zu</a></h3>
+<p class="zh zh-title" lang="zh-Hant">聯邦委員會決定：聯邦委員會批准燃油價格上限、糖稅和醫療改革</p>
+<p class="teaser" lang="de">Der Bundesrat hat den Bundeshaushalt und mehrere Gesetzesreformen abgesegnet. Spritpreisdeckel und Pflegereform greifen ab Januar, die Zuckersteuer kommt im Jahr 2028.</p>
+<p class="teaser zh" lang="zh-Hant">聯邦委員會批准了聯邦預算和多項法律改革。燃油價格上限和醫療改革將於 1 月生效，糖稅將於 2028 年實施。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>18.12. 23:25</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/deutschland/frueher-entschieden-die-spd-mitglieder-heute-entscheidet-schwesig_5223b36f-3e2e-4090-a2ad-1da8be7965db.html" target="_blank" rel="noopener">Früher entschieden die SPD-Mitglieder – heute entscheidet Schwesig</a></h3>
+<p class="zh zh-title" lang="zh-Hant">過去由社民黨成員決定 - 今天由施韋西格決定</p>
+<p class="teaser" lang="de">Die Sozialdemokraten haben jahrelang die Mitbestimmung ihrer Mitglieder gefeiert. Jetzt greift Manuela Schwesig selbst nach der Krone und bestimmt gleich mit, wer die Partei an ihrer Seite führt. Die neue SPD-Spitze sieht eher nach Hofstaat als nach Basisdemokratie aus.</p>
+<p class="teaser zh" lang="zh-Hant">社會民主黨多年來一直慶祝其成員的參與。現在，曼努埃拉·施韋西格 (Manuela Schwesig) 親自奪得桂冠，並決定由誰來領導她身邊的政黨。新的社民黨領導層看起來更像是法院，而不是草根民主。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>18.12. 22:48</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/spd-kuenftige-parteispitzen-schwesig-und-heil-bekennen-sich-zur-koalition-mit-der-cdu-a-b1bfc4bc-4b46-45ac-a6c0-daa36cb83a9c#ref=rss" target="_blank" rel="noopener">Manuela Schwesig: Warum die designierte SPD-Chefin an der Koalition mit CDU festhält</a></h3>
+<p class="zh zh-title" lang="zh-Hant">曼努埃拉‧施韋西格（Manuela Schwesig）：為何指定的社民黨領袖堅持與基民盟結盟</p>
+<p class="teaser" lang="de">Mit Manuela Schwesig rückt eine Frau an die Spitze der Sozialdemokraten, die in der Vergangenheit hart gegen den Kanzler ausgeteilt hat. Nun gibt sie sich gemeinsam mit ihrem künftigen Co-Vorsitzenden Hubertus Heil friedfertiger.</p>
+<p class="teaser zh" lang="zh-Hant">曼努埃拉·施韋西格（Manuela Schwesig）是一位過去嚴厲反對財政大臣的女性，如今她已躋身社會民主黨高層。現在，她和她未來的聯合主席胡伯特斯·赫爾 (Hubertus Heil) 更加平靜了。</p>
+</article></div></section>
+<section id="ausland"><h2>國際 <span>Ausland</span></h2><div class="grid"><article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>07:31</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen-a-db10bf87-7dd8-49c9-b761-db10cec9a993#ref=rss" target="_blank" rel="noopener">Drei Handelsschiffe vor Rumäniens Küste von Drohnen getroffen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">羅馬尼亞海岸三艘商船被無人機擊中</p>
+<p class="teaser" lang="de">Rumänien meldet neue Angriffe auf Handelsschiffe im Schwarzen Meer. Der Kapitän eines Tankers werde vermisst. Noch ist unklar, wer hinter den Drohnenattacken steckt.</p>
+<p class="teaser zh" lang="zh-Hant">羅馬尼亞報告黑海商船遭遇新襲擊。一艘油輪的船長失蹤。目前尚不清楚无人机袭击的幕后黑手是谁。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>06:17</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569#ref=rss" target="_blank" rel="noopener">Frankreich: Regierung von Sébastien Lecornu setzt Etat 2027 im Dezember durch</a></h3>
+<p class="zh zh-title" lang="zh-Hant">法國：Sébastien Lecornu 政府於 12 月推動通過 2027 年預算</p>
+<p class="teaser" lang="de">Die Regierung von Sébastien Lecornu hat die letzten Misstrauensvoten überstanden. Damit ist der Sparhaushalt für das hoch verschuldete Frankreich noch vor dem Jahreswechsel verabschiedet – auch dank Zugeständnissen an die Rechtspopulisten.</p>
+<p class="teaser zh" lang="zh-Hant">塞巴斯蒂安·勒科尔努政府在最后一次不信任投票中幸存下来。這意味著負債累累的法國的緊縮預算將在年底前獲得通過——這也得益於對右翼民粹主義者的讓步。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>05:07</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/spanien-genervter-anwohner-schreibt-wegen-schlechter-strassen-an-giorgia-meloni-a-3c56daa7-5c2c-4c15-9ca7-44c44549f8d8#ref=rss" target="_blank" rel="noopener">Spanien: Genervter Anwohner schreibt wegen schlechter Straßen an Giorgia Meloni</a></h3>
+<p class="zh zh-title" lang="zh-Hant">西班牙：惱怒的居民寫信給喬治亞·梅洛尼 (Giorgia Meloni) 抱怨道路狀況不佳</p>
+<p class="teaser" lang="de">Wer haftet, wenn nicht der Verursacher? Für einen Anwohner aus der spanischen Provinz Extremadura ist die Sache sonnenklar. Die kaputte historische Straße im Ort sollen die Nachfahren des Römischen Reichs reparieren.</p>
+<p class="teaser zh" lang="zh-Hant">如果不是肇事者，誰負責？對於西班牙埃斯特雷馬杜拉省的一名居民來說，事情再清楚不過了。羅馬帝國的後裔應該修復鎮上破損的歷史道路。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>04:00</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/kuba-us-militaers-beraten-offenbar-ueber-moegliche-intervention-auf-der-insel-a-047c850c-ed0c-4ce1-9026-e0e890dc1022#ref=rss" target="_blank" rel="noopener">Kuba: US-Militärs beraten offenbar über mögliche Intervention auf der Insel</a></h3>
+<p class="zh zh-title" lang="zh-Hant">古巴：美國軍方官員顯然正在討論對該島進行幹預的可能性</p>
+<p class="teaser" lang="de">Der Stabschef von US-Verteidigungsminister Pete Hegseth soll einem Bericht zufolge führende Generäle zu einem Planungstreffen für eine mögliche Intervention auf Kuba versammelt haben. Havanna verstärkt unterdessen die Verteidigungsmaßnahmen.</p>
+<p class="teaser zh" lang="zh-Hant">據報道，美國國防部長皮特·赫格斯的幕僚長已召集高級將領召開會議，商討可能對古巴進行幹預的事宜。與此同時，哈瓦那正在加強防禦措施。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>03:26</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-12/ukraine-lage-russland-front-verlauf-vormarsch-gebiet-woche" target="_blank" rel="noopener">Lage in der Ukraine: Der Herr der Karten</a></h3>
+<p class="zh zh-title" lang="zh-Hant">烏克蘭局勢：紙牌之王</p>
+<p class="teaser" lang="de">Putin lässt sich falsche Frontlinien zeigen, seine Armee vertraut auf sie. Das ist nicht nur Propaganda. Verhandlungen werden so ins Absurde gezogen. Der Wochenrückblick</p>
+<p class="teaser zh" lang="zh-Hant">普丁的前線是虛假的；他的軍隊信任他們。這不僅僅是宣傳。談判被拖入荒謬的境地。每週回顧</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>02:33</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/serbien-zahl-der-toten-nach-explosion-in-serbischer-ruestungsfabrik-steigt-auf-16-a-63511af0-b732-401c-964d-2da2fbaa5053#ref=rss" target="_blank" rel="noopener">Serbien: Zahl der Toten nach Explosion in serbischer Rüstungsfabrik steigt auf 16</a></h3>
+<p class="zh zh-title" lang="zh-Hant">塞爾維亞：塞爾維亞軍工廠爆炸造成死亡人數上升至16人</p>
+<p class="teaser" lang="de">Noch bis Donnerstag brannten Feuer nach der Explosion einer Sprengstofffabrik in Barič. Ermittler können erst jetzt das Gelände betreten.</p>
+<p class="teaser zh" lang="zh-Hant">巴里奇一家炸藥工廠發生爆炸後，大火一直持續到週四。調查人員現在只能進入該地區。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>01:37</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-12/e4-r4-format-iran-krieg-schifffahrt-strasse-von-hormus" target="_blank" rel="noopener">E4-R4-Format: Wadephul signalisiert Bereitschaft zu Beteiligung an Iran-Gesprächen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">E4-R4格式：瓦德菲爾表示願意參與伊朗談判</p>
+<p class="teaser" lang="de">In Berlin hat sich Johann Wadephul mit sieben weiteren Außenministern getroffen. Im Zentrum standen die Sicherheit der Schifffahrt sowie eine Beilegung des Irankriegs.</p>
+<p class="teaser zh" lang="zh-Hant">約翰·瓦德菲爾在柏林會見了其他七位外交部長。重點是航運安全和伊朗戰爭的解決。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>00:38</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-12/agrargesetz-usa-senat-donald-trump-landwirtschaft-ernaehrungshilfeprogramm-gxe" target="_blank" rel="noopener">Farm Bill: US-Senat verabschiedet Agrargesetz</a></h3>
+<p class="zh zh-title" lang="zh-Hant">農業法案：美國參議院通過農業法案</p>
+<p class="teaser" lang="de">Der US-Senat hat einen Gesetzentwurf zur Erhöhung der staatlichen Unterstützung für Landwirte beschlossen. Die Abstimmung beendet einen jahrelangen Streit um das Gesetz.</p>
+<p class="teaser zh" lang="zh-Hant">美國參議院通過了一項增加政府對農民支持的法案。這次投票結束了長達數年的法律爭議。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>18.12. 23:05</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog" target="_blank" rel="noopener">Krieg gegen die Ukraine: Selenskyj will Friedensgespräche nach den Feiertagen fortsetzen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">對烏克蘭的戰爭：澤倫斯基希望假期後繼續和談</p>
+<p class="teaser" lang="de">Die Friedensgespräche in Abu Dhabi sollen laut Wolodymyr Selenskyj bald weitergehen. Russland meldet weiteren ukrainischen Angriff auf die Krimbrücke. Das Liveblog</p>
+<p class="teaser zh" lang="zh-Hant">澤倫斯基表示，阿布達比和談很快就會繼續進行。俄羅斯通報烏克蘭再次襲擊克里米亞大橋。直播部落格</p>
+</article></div></section>
+<section id="wirtschaft"><h2>經濟 <span>Wirtschaft</span></h2><div class="grid"><article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>05:15</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wirtschaft/unternehmen/nvidia-ki-chips-usa-setzen-47-firmen-auf-sanktionsliste-a-f017d8e7-e7fc-46c5-9277-085c2373f796#ref=rss" target="_blank" rel="noopener">Nvidia – KI-Chips: USA setzen 47 Firmen auf Sanktionsliste</a></h3>
+<p class="zh zh-title" lang="zh-Hant">Nvidia – AI晶片：美國將47家公司列入製裁名單</p>
+<p class="teaser" lang="de">Jensen Huangs Affären warfen nicht nur Fragen beim Chipriesen Nvidia auf. Es geht auch um Sicherheitsinteressen der Vereinigten Staaten. Der unter Druck stehende Handelsminister Lutnick erweitert nun eine schwarze Liste.</p>
+<p class="teaser zh" lang="zh-Hant">黃仁勳的事件不僅引發了晶片巨頭英偉達的質疑。這也事關美國的安全利益。面臨壓力的貿易部長盧特尼克現在正在擴大黑名單。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>03:00</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/experte-entdeckt-zufaellig-schmutzige-blumenvase-in-privathaushalt-sie-wird-versteigert-und-bringt-302-000-euro_0af30f27-ba66-4a36-879a-abf7b4368354.html" target="_blank" rel="noopener">Experte entdeckt zufällig schmutzige Blumenvase in Privathaushalt – sie wird versteigert und bringt 302.000 Euro</a></h3>
+<p class="zh zh-title" lang="zh-Hant">專家無意中在私人住宅中發現髒花瓶 - 被拍賣並帶來302,000歐元</p>
+<p class="teaser" lang="de">Jahrzehntelang stand sie als Blumentopf im Haus – dann wurde ihre wahre Bedeutung erkannt. Bei einer Auktion in den USA wechselte die koreanische Vase für rund 302.000 Euro den Besitzer.</p>
+<p class="teaser zh" lang="zh-Hant">幾十年來，它一直作為房子裡的一個花盆 - 然後它的真正意義才被認識到。在美國的拍賣會上，這個韓國花瓶以約 302,000 歐元的價格易手。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>02:14</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/wir-haben-keinen-grund-zu-sparen-victor-80-und-rita-74-gehen-viermal-pro-woche-essen_a60d31c2-e06c-4bc6-a0e3-ff242bb3b9b2.html" target="_blank" rel="noopener">„Wir haben keinen Grund zu sparen“: Victor (80) und Rita (74) gehen viermal pro Woche essen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">「我們沒有理由存錢」：維克多（80 歲）和麗塔（74 歲）每週外出用餐四次</p>
+<p class="teaser" lang="de">Vier Restaurantbesuche pro Woche, Reisen und Genuss: Victor und Rita wollen ihr Geld lieber zu Lebzeiten ausgeben. Für mögliche Erben zu sparen, sehen die beiden keinen Grund.</p>
+<p class="teaser zh" lang="zh-Hant">每週去四次餐廳、旅行和享受：維克多和麗塔寧願在還活著的時候花錢。他們認為沒有理由為可能的繼承人儲蓄。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>02:14</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/milliardaer-sucht-nach-einer-frau-aus-harvard-die-ihm-vor-50-jahren-geholfen-hat_3589492c-fb37-435c-bd9f-5484d2b1a675.html" target="_blank" rel="noopener">Milliardär sucht nach einer Frau aus Harvard, die ihm vor 50 Jahren geholfen hat</a></h3>
+<p class="zh zh-title" lang="zh-Hant">億萬富翁正在尋找 50 年前幫助過他的哈佛女士</p>
+<p class="teaser" lang="de">Eine Harvard-Mitarbeiterin nahm vor fast 50 Jahren Adebayo Ogunlesis verspätete Bewerbung an – und veränderte damit seinen Lebensweg. Heute ist er Milliardär und sucht die Frau.</p>
+<p class="teaser zh" lang="zh-Hant">大約 50 年前，一名哈佛員工接受了阿德巴約·奧貢萊西 (Adebayo Ogunlesi) 遲來的申請，並因此改變了他的人生軌跡。如今他是億萬富翁，正在尋找妻子。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>02:13</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/mit-autogramm-von-michael-schumacher-alain-verkauft-lebensgrossen-ferrari-nachbau_3c9efe90-c142-4cde-b6e9-cae0ce65d5fd.html" target="_blank" rel="noopener">Mit Autogramm von Michael Schumacher: Alain verkauft lebensgroßen Ferrari-Nachbau</a></h3>
+<p class="zh zh-title" lang="zh-Hant">麥可舒馬克親筆簽名：阿蘭出售真人大小的法拉利複製品</p>
+<p class="teaser" lang="de">In Alain Christiaens’ Garage steht ein handgefertigtes, lebensgroßes Holzmodell eines Ferrari-Rennwagens. Dieses möchte er nun verkaufen.</p>
+<p class="teaser zh" lang="zh-Hant">阿蘭克里斯蒂安斯 (Alain Christiaens) 的車庫裡擺放著一輛手工製作的、真人大小的法拉利賽車木製模型。他現在想賣掉這個。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>02:13</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/karriere/16-jaehriger-bekommt-stipendium-fuer-seine-traumschule-es-klingt-so-einfach-glaub-an-dich-selbst_6720bcd2-e159-477d-8475-428c63b2a2d2.html" target="_blank" rel="noopener">16-Jähriger bekommt Stipendium für seine Traumschule: „Es klingt so einfach, glaub an dich selbst“</a></h3>
+<p class="zh zh-title" lang="zh-Hant">16歲男孩獲得夢想學校獎學金：“聽起來很簡單，相信自己”</p>
+<p class="teaser" lang="de">Als Prince Adjovi die Zusage seiner Traum-Uni liest, hält es seine Mitschüler nicht mehr auf den Stühlen: Der Klassenraum bebt vor Jubel. Es war kein einfacher Weg für den 16-Jährigen.</p>
+<p class="teaser zh" lang="zh-Hant">當阿喬維王子讀到他夢想大學的錄取通知時，他的同學們再也站不住了：教室裡響起了歡呼聲。對這位16歲的年輕人來說，這並不是一條容易的路。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:59</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/die-chinesen-bauen-bei-uns-ihre-autos-doch-nun-wird-europa-zu-ihrer-werkbank_18701765-2f43-4699-9d13-759eebc0b70c.html" target="_blank" rel="noopener">Die Chinesen bauen bei uns ihre Autos, doch nun wird Europa zu ihrer Werkbank</a></h3>
+<p class="zh zh-title" lang="zh-Hant">中國人在這裡製造汽車，但現在歐洲正在成為他們的工作平台</p>
+<p class="teaser" lang="de">Chinesische Autobauer erobern Europas Automarkt. Zölle, Importgrenzen und neue EU-Regeln bremsen sie kaum. Warum Europa China braucht.</p>
+<p class="teaser zh" lang="zh-Hant">中國汽車製造商正在征服歐洲汽車市場。關稅、進口限制和新的歐盟規則幾乎沒有減緩他們的腳步。為什麼歐洲需要中國。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>01:50</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wirtschaft/service/heizkosten-warum-heizen-mit-holz-teuer-werden-kann-a-80a60c83-3d9f-4272-a50b-a69544165d04#ref=rss" target="_blank" rel="noopener">Heizkosten: Warum Heizen mit Holz teuer werden kann</a></h3>
+<p class="zh zh-title" lang="zh-Hant">暖氣成本：為什麼用木材取暖會很昂貴</p>
+<p class="teaser" lang="de">Weil Öl und Gas teuer sind, heizen mehr Menschen mit Holz, gleichzeitig werden weniger Bäume gefällt – mit Folgen für die Preise. Betrüger nutzen die Lage aus. Was Verbraucher jetzt machen können.</p>
+<p class="teaser zh" lang="zh-Hant">由於石油和天然氣價格昂貴，更多的人用木材取暖，同時砍伐的樹木也減少了——這對價格產生了影響。詐騙者正在利用這種情況。消費者現在可以做什麼。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>18.12. 23:29</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/wirtschaft/2026-12/batteriespeicherkraftwerk-ads-tec-energy-pulverdingen-baden-wuerttemberg-gxe" target="_blank" rel="noopener">Batteriespeicherkraftwerk: Einer der größten Batteriespeicher Europas entsteht bei Stuttgart</a></h3>
+<p class="zh zh-title" lang="zh-Hant">電池儲存發電廠：歐洲最大的電池儲存系統之一正在斯圖加特附近建造</p>
+<p class="teaser" lang="de">2027 ist der Bau eines der größten Batteriespeicherkraftwerke Europas in Baden-Württemberg geplant. Die Anlage soll so viel Leistung wie ein Atomkraftwerk erbringen.</p>
+<p class="teaser zh" lang="zh-Hant">歐洲最大的電池儲存發電廠之一計劃於 2027 年在巴登符騰堡州建成。該發電廠預計發電量與核電廠相當。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>18.12. 23:20</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/zeit-fuer-unternehmer/2026/04/celine-flores-willers-linkedin-influencer-unternehmerin" target="_blank" rel="noopener">Céline Flores Willers: »Ich bin oft Anti-Mainstream, das nutze ich für Reichweite«</a></h3>
+<p class="zh zh-title" lang="zh-Hant">Céline Flores Willers：“我經常反主流，我用它來達到影響力”</p>
+<p class="teaser" lang="de">Postet ein CEO etwas, steckt vielleicht sie dahinter: Céline Flores Willers wollte Model werden. Jetzt ist sie berühmt auf LinkedIn – auch für zwei, drei Shitstorms.</p>
+<p class="teaser zh" lang="zh-Hant">如果執行長發布了一些內容，她可能是幕後黑手：Céline Flores Willers 想成為一名模特兒。現在她在 LinkedIn 上出名了——還因為兩三場垃圾風暴而出名。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 23:03</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/teilkrankschreibung-arbeitnehmer-arbeitswelt-krankmeldung-kommentar-li.3598344" target="_blank" rel="noopener">Arbeitswelt: Endlich kommt die Teilkrankschreibung</a></h3>
+<p class="zh zh-title" lang="zh-Hant">職場：部分病假終於來了</p>
+<p class="teaser" lang="de">Mit ihr können Arbeitnehmer selbst entscheiden, wie viel sie bei einer Erkrankung arbeiten wollen. Das darf man den Menschen ruhig zutrauen.</p>
+<p class="teaser zh" lang="zh-Hant">這使得員工可以自己決定生病時想要工作多少時間。你可以相信人們會這麼做。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 22:38</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/galeries-lafayette-kaufhaeuser-paris-online-handel-galeria-li.3596203" target="_blank" rel="noopener">Traditionshäuser in Paris: Das Kaufhaus ist tot? Lang lebe das Kaufhaus</a></h3>
+<p class="zh zh-title" lang="zh-Hant">巴黎的傳統商店：百貨公司已死？百貨公司萬歲</p>
+<p class="teaser" lang="de">Große Kaufhäuser kämpfen gegen den Online-Handel. Galeries Lafayette oder Le Bon Marché locken selbst Jugendliche an. Wie machen die das? Ein Adventsbummel durch Paris.</p>
+<p class="teaser zh" lang="zh-Hant">大型百货商店正在与网上零售作斗争。老佛爺百貨公司和樂蓬馬歇爾百貨公司甚至吸引了年輕人。他們是怎麼做到的？巴黎降臨節漫步。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>18.12. 22:29</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wirtschaft/service/karlsberg-brauerei-ruft-falsch-etikettiertes-bier-zurueck-a-08843073-7c7c-484b-80ef-c6179fdd1625#ref=rss" target="_blank" rel="noopener">Karlsberg-Brauerei ruft falsch etikettiertes Bier zurück</a></h3>
+<p class="zh zh-title" lang="zh-Hant">卡爾斯伯格啤酒廠召回貼有錯誤標籤的啤酒</p>
+<p class="teaser" lang="de">Biertrinker können sich fälschlich als alkoholfrei ausgezeichnete Pilsener einer saarländischen Brauerei erstatten lassen.</p>
+<p class="teaser zh" lang="zh-Hant">啤酒饮用者可以从萨尔州一家被错误标记为不含酒精的啤酒厂获得比尔森啤酒退款。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>18.12. 22:27</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wirtschaft/new-york-city-neues-gesetz-soll-paketzusteller-besser-schuetzen-a-bbefc84e-70d7-4dee-9d8b-6b2c5b9165dd#ref=rss" target="_blank" rel="noopener">New York: Stadt beschließt besseren Schutz für Paketzusteller</a></h3>
+<p class="zh zh-title" lang="zh-Hant">紐約：市政府決定更好地保護包裹投遞者</p>
+<p class="teaser" lang="de">Versandhändler dürfen Paketboten von Subunternehmen künftig keine direkten Vorgaben mehr zu Paketmengen und Routen machen. Amazon soll mit einer millionenschweren Kampagne gescheitert sein.</p>
+<p class="teaser zh" lang="zh-Hant">今后，邮购公司将不再被允许向分包包裹快递公司提供有关包裹数量和路线的直接说明。据称，亚马逊耗资数百万美元的营销活动以失败告终。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 22:14</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/christine-lagarde-ezb-europaeische-zentralbank-kommentar-2026-li.3598291" target="_blank" rel="noopener">EZB: Lagarde: Versprechen gehalten, Abgang verpatzt</a></h3>
+<p class="zh zh-title" lang="zh-Hant">歐洲央行：拉加德：信守諾言，離職卻搞砸了</p>
+<p class="teaser" lang="de">Als Juristin an der EZB-Spitze galt Christine Lagarde vielen als Fehlbesetzung. Dann kamen Pandemie, Krieg, Inflationsschock und Handelskrieg. Eine Bilanz.</p>
+<p class="teaser zh" lang="zh-Hant">許多人認為克里斯蒂娜·拉加德作為歐洲央行高層的律師是錯誤的選擇。然後是大流行、戰爭、通膨衝擊和貿易戰。資產負債表。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 22:14</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/tankrabatt-spritpreisdeckel-benzinpreise-diesel-essay-li.3594319" target="_blank" rel="noopener">Bezahlbarkeit: Auch wenn es schwerfällt: Ignoriert die Tankrechnung</a></h3>
+<p class="zh zh-title" lang="zh-Hant">負擔能力：即使很困難：忽略燃油費用</p>
+<p class="teaser" lang="de">12-Uhr-Regel, Tankrabatt, Spritpreisdeckel: Die Regierung hat sich 2026 in Aktionismus überboten – jedenfalls fürs Autofahren. Dabei ist die Tankrechnung völlig überschätzt.</p>
+<p class="teaser zh" lang="zh-Hant">12 點規則、燃油折扣、燃油價格上限：政府在 2026 年的行動主義方面超越了自己——至少在駕駛方面。燃油费用完全被高估了。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 22:14</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/nvidia-corporate-governance-volker-potthoff-interview-jensen-huang-li.3594936" target="_blank" rel="noopener">Nvidia: „Wenn KI-Unternehmen nicht kontrolliert werden, ist das das Ende des liberalen Kapitalismus“</a></h3>
+<p class="zh zh-title" lang="zh-Hant">英偉達：“如果人工智慧公司不受控制，那將是自由資本主義的終結”</p>
+<p class="teaser" lang="de">Der Fall Nvidia ist für den ehemaligen Vorstand der Deutschen Börse mehr als ein Unternehmensskandal. Volker Potthoff wirft Investoren und Verwaltungsrat des Tech-Riesen Versagen vor: Sie würden ihre Kontrollfunktion dem Hype unterordnen.</p>
+<p class="teaser zh" lang="zh-Hant">對德意志交易所前董事會成員來說，英偉達案不僅僅是一起公司醜聞。沃克·波特霍夫 (Volker Potthoff) 指責這家科技巨頭的投資者和董事會失敗了：他們將控制職能置於炒作之下。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 22:13</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/sleep-tech-eight-sleep-pod-6-schlafoptimierung-matratzenauflage-li.3592043" target="_blank" rel="noopener">Sleep-Tech: Sie wärmt, sie misst, sie weckt: Muss das eine Matratze können?</a></h3>
+<p class="zh zh-title" lang="zh-Hant">Sleep-Tech：它可以溫暖、可以測量、可以叫醒你：床墊必須具備這些功能嗎？</p>
+<p class="teaser" lang="de">Wenn die Tech-Industrie versucht, mit Schlaf Geld zu verdienen, kommt eine Matratzenauflage mit Wärmepumpe und KI für 3000 Euro heraus. Ist das Luxus oder Wahnsinn? Beides.</p>
+<p class="teaser zh" lang="zh-Hant">當科技業試圖透過睡眠賺錢時，一款帶有熱泵和人工智慧的床墊售價 3,000 歐元。这是奢侈还是疯狂？兩個都。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>18.12. 21:31</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wirtschaft/bundesrat-laender-beschliessen-stromsteuersenkung-und-aenderung-der-bonpflicht-a-76d1c2cc-39e2-4910-8d7c-2a76dad9e763#ref=rss" target="_blank" rel="noopener">Bundesrat: Länder beschließen Stromsteuersenkung und Änderung der Bonpflicht</a></h3>
+<p class="zh zh-title" lang="zh-Hant">聯邦委員會：各州決定降低電稅並改變收據要求</p>
+<p class="teaser" lang="de">Der Bundesrat hat neben einer Arbeitsgruppe zur AfD-Prüfung eine Reihe von Gesetzen beschlossen, für die zuvor bereits der Bundestag gestimmt hatte. Die Entscheidungen im Überblick.</p>
+<p class="teaser zh" lang="zh-Hant">除了審查德國選擇黨的工作小組外，聯邦委員會還通過了聯邦議院先前投票通過的多項法律。決策一目了然。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>18.12. 20:28</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wirtschaft/service/immobilien-selbst-spitzenverdiener-muessen-jetzt-beim-hauskauf-sparen-a-5c09c40f-9e09-4402-99b8-00a9f468be17#ref=rss" target="_blank" rel="noopener">Immobilien: Selbst Spitzenverdiener müssen jetzt beim Hauskauf sparen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">房地產：即使是高收入者現在買房子也必須存錢</p>
+<p class="teaser" lang="de">Die gestiegenen Zinsen machen das Bauen teuer: Kreditfinanzierungen scheitern, Investoren rutschen in die Pleite. Welche Chancen es noch gibt.</p>
+<p class="teaser zh" lang="zh-Hant">利率上升使得建築成本高：貸款融資失敗，投資人破產。還存在哪些機會？</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>18.12. 19:59</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/2026/55/rheinmetall-armin-papperger-ruestungskonzern-aktie" target="_blank" rel="noopener">Rheinmetall: »Mit uns ist es wie mit dem FC Bayern«</a></h3>
+<p class="zh zh-title" lang="zh-Hant">莱茵金属：“对我们来说就像对拜仁慕尼黑一样”</p>
+<p class="teaser" lang="de">Die Rüstung boomt, doch die Rheinmetall-Aktie bricht ein. Warum? Hier spricht CEO Armin Papperger über richtige und falsche Waffen, die AfD – und Anschlagspläne auf ihn.</p>
+<p class="teaser zh" lang="zh-Hant">軍備業務蓬勃發展，但萊茵金屬公司的股價卻在暴跌。為什麼？執行長阿明·帕珀格 (Armin Papperger) 在此談論了 AfD 正確與錯誤的武器，並計劃攻擊他。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>18.12. 19:33</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/wirtschaft/2026-12/portoerhoehung-deutsche-post-briefporto-standardbrief-kompaktbrief-grossbrief-maxibrief-gxe" target="_blank" rel="noopener">Deutsche Post: Versand von Briefen und Paketen wird teurer</a></h3>
+<p class="zh zh-title" lang="zh-Hant">德國郵政：寄送信件和包裹變得越來越貴</p>
+<p class="teaser" lang="de">Die Bundesnetzagentur genehmigt die bisher stärkste Portoerhöhung der Deutschen Post. Das Unternehmen begründet die Erhöhung mit steigenden Personal- und Energiekosten.</p>
+<p class="teaser zh" lang="zh-Hant">聯邦網路局批准了德國郵政迄今為止最大規模的郵資成長。該公司認為人員和能源成本上升是合理的。</p>
+</article></div></section>
+<section id="kultur"><h2>文化・藝文 <span>Kultur &amp; Feuilleton</span></h2><div class="grid"><article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>05:03</time></div>
+<h3 lang="de"><a href="https://www.focus.de/kultur/kino-tv/zuschauer-irritiert-von-let-s-dance-weihnachtsshow-im-hochsommer-aufgenommen_3aca8efb-4a11-4a2e-9f43-6b966ea8200b.html" target="_blank" rel="noopener">Zuschauer irritiert von „Let&#x27;s Dance“-Weihnachtsshow: „Im Hochsommer aufgenommen“</a></h3>
+<p class="zh zh-title" lang="zh-Hant">《跳舞吧》聖誕節目激怒觀眾：“錄製於盛夏”</p>
+<p class="teaser" lang="de">Die „Let’s Dance“-Weihnachtsshow sorgt für Vorfreude, aber auch für offene Fragen. Im Netz wundern sich RTL-Zuschauer über die Aufzeichnung im Sommer. Vor allem die Abstimmung wirft Fragen auf.</p>
+<p class="teaser zh" lang="zh-Hant">「讓我們跳舞吧」聖誕節秀讓人期待，但也帶來了一些懸而未決的問題。 RTL 線上觀眾對夏天的錄音感到驚訝。這次投票尤其引發了疑問。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>04:39</time></div>
+<h3 lang="de"><a href="https://www.focus.de/kultur/entschuldigung-sagt-jan-boehmermann-in-letzter-zdf-magazin-royale-folge_60c5d347-38f9-4801-b1f0-af98a54ebd50.html" target="_blank" rel="noopener">„Entschuldigung“, sagt Jan Böhmermann in letzter „ZDF Magazin Royale“-Folge</a></h3>
+<p class="zh zh-title" lang="zh-Hant">「抱歉，」Jan Böhmermann 在最後一集《ZDF 皇家雜誌》中說道</p>
+<p class="teaser" lang="de">Das „ZDF Magazin Royale“ ist Geschichte. Die 187. und letzte Ausgabe inszenierte Jan Böhmermann als große Entschuldigungsgeste. Die war freilich nichts anderes als eine gallige Abrechnung mit dem „zunehmend autoritären Klima in Deutschland“.</p>
+<p class="teaser zh" lang="zh-Hant">《ZDF 皇家雜誌》已經成為歷史。 Jan Böhmermann 上演了第 187 期，也是最後一期，以示歉意。當然，這無非是對「德國日益獨裁的氣候」的憤怒清算。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>04:32</time></div>
+<h3 lang="de"><a href="https://www.focus.de/kultur/royals/weihnachten-ohne-britische-koenigsfamilie-prinz-harry-und-herzogin-meghan-zurueck-in-den-usa_60ab2457-b5ae-4e8d-9667-6ec12c0ebf37.html" target="_blank" rel="noopener">Weihnachten ohne britische Königsfamilie: Prinz Harry und Herzogin Meghan zurück in den USA</a></h3>
+<p class="zh zh-title" lang="zh-Hant">沒有英國王室的聖誕節：哈利王子和梅根公爵夫人回到美國</p>
+<p class="teaser" lang="de">Prinz Harry und Herzogin Meghan sind mit ihren Kindern Archie und Lilibet nach Kalifornien gereist. Die Festtage verbringen die Sussexes erneut fernab der britischen Königsfamilie.</p>
+<p class="teaser zh" lang="zh-Hant">哈利王子和梅根公爵夫人帶著孩子阿奇和莉莉貝特前往加州。蘇塞克斯夫婦再次遠離英國王室度假。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>04:21</time></div>
+<h3 lang="de"><a href="https://www.focus.de/kultur/stars/ich-weine-viel-katy-karrenbauer-kaempft-nach-chemo-mit-heftigen-nebenwirkungen_d185248c-42c6-4e33-9eb4-90ae859c9387.html" target="_blank" rel="noopener">„Ich weine viel“: Katy Karrenbauer kämpft nach Chemo mit heftigen Nebenwirkungen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">「我經常哭」：凱蒂·卡倫鮑爾在化療後與嚴重的副作用作鬥爭</p>
+<p class="teaser" lang="de">Katy Karrenbauer hat ihre erste Chemotherapie hinter sich – und die hat ihr deutlich mehr zugesetzt als erwartet. Selbst alltägliche Aufgaben werden für die ehemalige „Hinter Gittern“-Darstellerin plötzlich zur Herausforderung.</p>
+<p class="teaser zh" lang="zh-Hant">凱蒂·卡倫鮑爾 (Katy Karrenbauer) 接受了第一次化療，這對她造成的傷害比她預期的要大得多。對於這位前《鐵窗之後》女演員來說，甚至日常工作也突然變成了挑戰。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>01:52</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/kultur/derek-jarman-moderne-natur-vom-paradies-am-ende-der-welt-a-91a680da-7674-44c9-a6b5-4b7588045013#ref=rss" target="_blank" rel="noopener">Derek Jarmans »Moderne Natur«: Vom Paradies am Ende der Welt</a></h3>
+<p class="zh zh-title" lang="zh-Hant">德瑞克賈曼的《現代自然》：關於世界盡頭的天堂</p>
+<p class="teaser" lang="de">Die Tagebuchaufzeichnungen des britischen Künstlers und Schwulenaktivisten Derek Jarman sind ein einzigartiges Zeugnis von Optimismus – botanische Tipps gibt es dazu.</p>
+<p class="teaser zh" lang="zh-Hant">英國藝術家兼同性戀活動家德里克·賈曼的日記是樂觀主義的獨特見證——其中有植物學的秘訣。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>01:37</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/kultur/tv/lily-collins-schwaenzt-emily-in-paris-party-nachdem-sich-jd-vance-selbst-eingeladen-hat-a-4115e1ca-5388-4d47-a0cb-046d4fbbdc13#ref=rss" target="_blank" rel="noopener">Lily Collins schwänzt »Emily in Paris«-Party – nachdem sich JD Vance selbst eingeladen hat</a></h3>
+<p class="zh zh-title" lang="zh-Hant">在 JD 萬斯邀請自己之後，莉莉柯林斯 (Lily Collins) 缺席了“艾米麗在巴黎”派對</p>
+<p class="teaser" lang="de">JD Vance ist großer »Emily in Paris«-Fan, bei der Feier der Netflix-Serie in Washington wollte der US-Vizepräsident deshalb nicht fehlen. Doch dann zog die Hauptdarstellerin ihre Teilnahme zurück.</p>
+<p class="teaser zh" lang="zh-Hant">JD 萬斯是《艾米莉在巴黎》的忠實粉絲，這就是為什麼美國副總統不想錯過 Netflix 影集在華盛頓舉行的慶祝活動。但隨後女主角退出了參演。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>18.12. 23:29</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/2026/55/alexander-hoffmann-csu-landesgruppe-bundestag" target="_blank" rel="noopener">Alexander Hoffmann: Der Kampfsternkommandant</a></h3>
+<p class="zh zh-title" lang="zh-Hant">亞歷山大霍夫曼：太空堡壘指揮官</p>
+<p class="teaser" lang="de">Als Landesgruppenvorsitzender seiner Partei steht Alexander Hoffmann in direkter Nachfolge von Franz Josef Strauß. Mit Patchworkfamilie und einer gewissen Liebe zur SPD.</p>
+<p class="teaser zh" lang="zh-Hant">作為該黨的地區集團主席，亞歷山大·霍夫曼是弗朗茨·約瑟夫·施特勞斯的直接繼任者。擁有一個拼湊而成的家庭，對社會民主黨有一定的熱愛。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>18.12. 23:26</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/kultur/mathias-doepfner-wehrt-sich-gegen-erbschleicher-vorwurf-von-felix-banaszak-a-8aa87e18-4fea-48e4-817a-6f80bb97e630#ref=rss" target="_blank" rel="noopener">Mathias Döpfner wehrt sich gegen »Erbschleicher«-Vorwurf von Felix Banaszak</a></h3>
+<p class="zh zh-title" lang="zh-Hant">马蒂亚斯·多普夫纳 (Mathias Döpfner) 为菲利克斯·巴纳扎克 (Felix Banaszak) 的“继承运动鞋”指控辩护</p>
+<p class="teaser" lang="de">Dem Axel-Springer-Chef Mathias Döpfner wurde ein milliardenschweres Aktienpaket geschenkt, er zahlte dafür kaum Steuern. Von Grünenchef Felix Banaszak gab es scharfe Kritik – doch die hat nun ein rechtliches Nachspiel.</p>
+<p class="teaser zh" lang="zh-Hant">阿克塞爾·施普林格（Axel Springer）的老闆馬蒂亞斯·多普夫納（Mathias Döpfner）獲得了價值數十億美元的股份，但幾乎沒有繳納任何稅款。綠黨領袖菲利克斯·巴納扎克(Felix Banaszak)提出了尖銳批評，但這現在已經產生了法律影響。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>18.12. 22:05</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/kultur/mehr-als-5500-mutmasslich-gefaelschte-kunstwerke-in-belgien-beschlagnahmt-darunter-auch-banksy-bilder-a-01a77fe4-ac2b-4f4e-8aa3-5fab82f60798#ref=rss" target="_blank" rel="noopener">Belgien: Tausende mutmaßliche Kunstfälschungen beschlagnahmt – darunter auch Banksy-Bilder</a></h3>
+<p class="zh zh-title" lang="zh-Hant">比利時：數千件疑似藝術贗品被沒收，其中包括班克斯的畫作</p>
+<p class="teaser" lang="de">Reproduktionen, Siegel, Echtheitszertifikate: Razzien in Belgien brachten eine außergewöhnlich große Menge an offenbar gefälschten Kunstwerken zutage. Ein Hauptverdächtiger wurde tot aufgefunden.</p>
+<p class="teaser zh" lang="zh-Hant">複製品、印章、真品證書：在比利時的突襲搜查中發現了大量顯然是贗品的藝術品。一名主要嫌疑人被發現死亡。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 22:00</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/kultur/social-media-woher-kommt-die-blaue-welle-li.3597432" target="_blank" rel="noopener">Social Media: Woher kommt die blaue Welle?</a></h3>
+<p class="zh zh-title" lang="zh-Hant">社群媒體：藍色浪潮從何而來？</p>
+<p class="teaser" lang="de">Im Netz kursiert eine Grafik, die belegen soll, wie geschickt die AfD die sozialen Medien bespielt. Aber vielleicht liegen die Gründe für den Erfolg der Partei eher in unserer Aufmerksamkeitsökonomie.</p>
+<p class="teaser zh" lang="zh-Hant">網路上流傳著一張圖片，旨在展示德國選擇黨如何巧妙地利用社群媒體。但也許該黨成功的原因更在於我們的注意力經濟。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 20:37</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/kultur/hollywood-stars-op-facelift-schauspiel-nicole-kidman-anne-hathaway-li.3585923" target="_blank" rel="noopener">Film: Zerstört Botox die Schauspielkunst?</a></h3>
+<p class="zh zh-title" lang="zh-Hant">電影：肉毒桿菌會破壞表演藝術嗎？</p>
+<p class="teaser" lang="de">Nicole Kidman, Sandra Bullock, Anne Hathaway: Wenn das Gesicht nicht mehr zu den Gefühlen passt, verändert sich auf der Leinwand etwas grundsätzlich. Ein Jahresrückblick in Stirnfalten.</p>
+<p class="teaser zh" lang="zh-Hant">妮可基嫚、珊卓布拉克、安海瑟薇：當臉孔不再符合情感時，螢幕上的某些東西就會發生根本性的變化。前額皺紋回顧一年。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>18.12. 19:51</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/kultur/musik/haftbefehl-zwei-neue-alben-als-schonungslose-abrechnung-mit-seinem-leben-a-9a974591-1b28-4da7-9bed-06a7b4716d87#ref=rss" target="_blank" rel="noopener">Haftbefehl: Zwei neue Alben als schonungslose Abrechnung mit seinem Leben</a></h3>
+<p class="zh zh-title" lang="zh-Hant">逮捕令：兩張新專輯是對他生命的無情清算</p>
+<p class="teaser" lang="de">Spontan veröffentlicht der schwer angeschlagene Rapper Haftbefehl zwei Alben: »Licht« und »Gottlos« sind eine kaputte, ehrliche, brutal traurige Abrechnung mit seiner Sucht. Der Stream of Consciousness eines Mannes am Boden.</p>
+<p class="teaser zh" lang="zh-Hant">這位病重的說唱歌手逮捕令自發地發行了兩張專輯：《Light》和《Godless》是對他的毒癮的破碎、誠實、殘酷悲傷的清算。地面上一個人的意識流。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 19:27</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/kultur/haftbefehl-neue-alben-licht-gottlos-kokain-li.3598214" target="_blank" rel="noopener">Pop: „Und bei der nächsten Line ist vorbei …“</a></h3>
+<p class="zh zh-title" lang="zh-Hant">Pop：“下一句結束了…”</p>
+<p class="teaser" lang="de">Der Rapper Haftbefehl hat unangekündigt zwei neue Alben veröffentlicht. Sie sind einmal mehr: Sterbebegleitung eines Süchtigen. Es ist kaum auszuhalten.</p>
+<p class="teaser zh" lang="zh-Hant">說唱歌手逮捕令未經宣布就發行了兩張新專輯。它們再次是：為癮君子提供臨終關懷。這幾乎讓人難以忍受。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>18.12. 19:25</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/kultur/tv/walross-antje-ndr-schafft-sich-mit-ki-ein-neues-sendermaskottchen-a-d12925e0-b196-423b-8a20-b5e40a51df6e#ref=rss" target="_blank" rel="noopener">Walross Antje: NDR schafft sich mit KI ein neues Sendermaskottchen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">Walrus Antje：NDR 正在利用 AI 創建新的電台吉祥物</p>
+<p class="teaser" lang="de">Jahrelang war die Walrossdame Antje Pausenfüllerin im TV und sogar im NDR-Logo. Als sie 2003 starb, trauerte nicht nur Hamburg. Nun präsentiert der Sender dank künstlicher Intelligenz eine Nachfolgerin.</p>
+<p class="teaser zh" lang="zh-Hant">多年來，海象女士 Antje 一直是電視節目甚至 NDR 標誌中的插曲。 2003 年她去世時，哀悼的不僅是漢堡。現在，借助人工智慧，該電台推出了繼任者。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 19:04</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/kultur/tesla-cybercab-autonomes-fahren-miami-strand-li.3597858" target="_blank" rel="noopener">Künstliche Intelligenz: Nutzlos rollen wir in die Zukunft</a></h3>
+<p class="zh zh-title" lang="zh-Hant">人工智慧：我們正毫無意義地走向未來</p>
+<p class="teaser" lang="de">Ein verirrt am Strand von Miami herumfahrendes Robotaxi von Tesla löst Panik aus. Dabei ist die Unfallgefahr gar nicht der Grund, warum Autos ohne Lenkräder so gruselig sind.</p>
+<p class="teaser zh" lang="zh-Hant">一輛特斯拉機器人計程車在邁阿密海灘失蹤引發恐慌。事故風險並不是沒有方向盤的汽車如此可怕的原因。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 18:45</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/kultur/richard-david-precht-andreas-loff-ki-dialog-li.3573107" target="_blank" rel="noopener">Künstliche Intelligenz: „Wir tauschen ständig Freiheit gegen Bequemlichkeit“</a></h3>
+<p class="zh zh-title" lang="zh-Hant">人工智慧：“我們不斷地用自由換取便利”</p>
+<p class="teaser" lang="de">Der Philosoph Richard David Precht sieht in KI den Untergang der Kultur, der Filmer Andreas Loff die Ermächtigung der Kreativen. Ein Gespräch über Demokratisierung, Emotion und die Frage: Wer beherrscht wen?</p>
+<p class="teaser zh" lang="zh-Hant">哲學家理查德大衛普雷希特 (Richard David Precht) 將人工智慧視為文化的衰落，而電影製片人安德烈亞斯洛夫 (Andreas Loff) 則將人工智慧視為創意人士的賦權。一場關於民主化、情感與議題的對話：誰控制誰？</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 18:36</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/kultur/rechtspopulismus-talkshows-populismus-kommentar-2026-li.3594703" target="_blank" rel="noopener">Debatte: Das Karussell des Populismus</a></h3>
+<p class="zh zh-title" lang="zh-Hant">辯論：民粹主義的旋轉木馬</p>
+<p class="teaser" lang="de">Eines Tages werden wir auf diese Jahre der dauernden Talkshows, der simulierten Politik und der ressentimentgeladenen Kommunikation zurückblicken. Und wir werden uns fragen: Was war das denn?</p>
+<p class="teaser zh" lang="zh-Hant">有一天，我們會回顧這些年來不斷的脫口秀、模擬政治和怨恨的溝通。我們會問自己：那是什麼？</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>18.12. 15:31</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/entdecken/2026-12/edgar-selge-wochenende-tipps-podcast" target="_blank" rel="noopener">Edgar Selge: »Beim Frühstück lesen wir in unseren Gesichtern«</a></h3>
+<p class="zh zh-title" lang="zh-Hant">埃德加·塞爾吉（Edgar Selge）：“我們在早餐時讀我們的臉”</p>
+<p class="teaser" lang="de">Im Wochenendpodcast verrät Schauspieler Edgar Selge, warum die Zeitung am Frühstückstisch zubleibt. Und warum er sich mit 14 von Gott verabschiedet hat.</p>
+<p class="teaser zh" lang="zh-Hant">在周末播客中，演員埃德加·塞爾奇揭示了早餐桌上報紙為何保持關閉的原因。以及為什麼他在 14 歲時就告別了上帝。</p>
+</article></div></section>
+<section id="wissen"><h2>科學・教育 <span>Wissen &amp; Bildung</span></h2><div class="grid"><article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>03:04</time></div>
+<h3 lang="de"><a href="https://www.focus.de/wissen/nach-ueber-125-000-fangversuchen-forscher-entdecken-neues-land-saeugetier-in-den-usa_cba941f4-91ca-4bf2-9cf9-35611e1484a6.html" target="_blank" rel="noopener">Nach über 125.000 Fangversuchen: Forscher entdecken neues Land-Säugetier in den USA</a></h3>
+<p class="zh zh-title" lang="zh-Hant">經過 125,000 次捕獲嘗試後：研究人員在美國發現了新的陸地哺乳動物</p>
+<p class="teaser" lang="de">Forscher haben bestätigt: Eine winzige Spitzmaus aus den Bergen Colorados ist eine bislang unbekannte Art.</p>
+<p class="teaser zh" lang="zh-Hant">研究人員證實：來自科羅拉多山脈的小鼩鼱是一個以前未知的物種。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>02:13</time></div>
+<h3 lang="de"><a href="https://www.focus.de/wissen/23-5-zentimeter-lang-biologen-entdecken-tiefsee-oktopus-mit-2-fortpflanzungsarmen_41d616a4-5530-4dc5-b190-362325cf38a7.html" target="_blank" rel="noopener">23,5 Zentimeter lang: Biologen entdecken Tiefsee-Oktopus mit 2 Fortpflanzungsarmen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">23.5公分長：生物學家發現深海章魚有2個生殖臂</p>
+<p class="teaser" lang="de">Biologen dokumentieren ersten Oktopus einer Tiefwasserart mit zwei Fortpflanzungsarmen</p>
+<p class="teaser zh" lang="zh-Hant">生物學家記錄了第一隻有兩條生殖臂的深水章魚</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>02:13</time></div>
+<h3 lang="de"><a href="https://www.focus.de/wissen/mensch/neue-ausgrabungen-zeigen-hier-entstand-vor-5000-jahren-eine-der-ersten-staedte-der-welt_f0de6e81-45dd-4609-875c-5a04d5efd3f8.html" target="_blank" rel="noopener">Neue Ausgrabungen zeigen: Hier entstand vor 5000 Jahren eine der ersten Städte der Welt</a></h3>
+<p class="zh zh-title" lang="zh-Hant">新的發掘顯示：5000年前世界上最早的城市之一就建在這裡</p>
+<p class="teaser" lang="de">Inventarlisten, eine Tafel mit dem Stadtnamen – und jetzt Vorrats- und Verteilungsräume: Funde im heutigen Irak zeigen, wie wichtig die sumerische Stadt war. Die neunte Grabungskampagne zeigt die Anfänge urbanen Lebens.</p>
+<p class="teaser zh" lang="zh-Hant">庫存清單、寫有城市名稱的牌子，以及現在的儲藏室和配送室：在今天的伊拉克發現的物品表明了蘇美城市的重要性。第九次發掘活動展示了城市生活的開始。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>02:00</time></div>
+<h3 lang="de"><a href="https://www.focus.de/wissen/mensch/aussergewoehnlicher-archaeologischer-wert-spanische-polizei-birgt-krieger-denkmal-von-privatgrundstueck_ed45bf0a-a4f4-4025-8b57-fa2f9fc6e637.html" target="_blank" rel="noopener">„Außergewöhnlicher archäologischer Wert“: Spanische Polizei birgt Krieger-Denkmal von Privatgrundstück</a></h3>
+<p class="zh zh-title" lang="zh-Hant">「非凡的考古價值」：西班牙警方從私人財產中恢復戰士紀念碑</p>
+<p class="teaser" lang="de">Jahrelang lag ein rätselhafter Stein auf einem Privatgrundstück in Spanien. Erst jetzt stellte sich heraus, dass es sich um eine jahrtausendealte Kriegerstele handelt. Der Besitzer übergab das Fundstück freiwillig der Guardia Civil.</p>
+<p class="teaser zh" lang="zh-Hant">多年來，西班牙的私人財產上一直躺著一塊神秘的石頭。現在才發現，那是一座有著數千年歷史的武士石碑。失主自愿将物品交给国民警卫队。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>18.12. 23:44</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wissenschaft/lego-daenischer-mathematiker-berechnet-zahl-moeglicher-kombinationen-von-elf-bausteinen-a-8bc83985-ae99-4bac-999e-5f9866a8b751#ref=rss" target="_blank" rel="noopener">Lego: Dänischer Mathematiker berechnet Zahl möglicher Kombinationen von elf Bausteinen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">樂高：丹麥數學家計算十一個積木的可能組合數</p>
+<p class="teaser" lang="de">Wie viele Varianten gibt es, elf 2x4-Legosteine aneinander zu stecken? Ein Wissenschaftler der Universität Kopenhagen hat nachgerechnet. Er benötigte dafür 20 Jahre, die Hilfe von KI und einen Supercomputer.</p>
+<p class="teaser zh" lang="zh-Hant">有多少種方法可以把 11 塊 2x4 樂高積木拼在一起？哥本哈根大學的一位科學家做了數學計算。在人工智慧和超級電腦的幫助下，他花了 20 年。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 22:54</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wissen/studie-wespen-gesichtserkennung-gehirn-zellen-li.3584656" target="_blank" rel="noopener">Neurologie: Wie Wespen Gesichter erkennen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">神經學：黃蜂如何辨識臉孔</p>
+<p class="teaser" lang="de">Die Insekten unterscheiden sich durch Muster in ihren Gesichtern. Forscher haben nun untersucht, was im Gehirn passiert, wenn Wespen Artgenossen sehen.</p>
+<p class="teaser zh" lang="zh-Hant">這些昆蟲透過它們臉上的圖案來區分。研究人員現在已經研究了當黃蜂看到同類黃蜂時大腦中會發生什麼。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 22:52</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wissen/santa-claus-schornstein-weihnachten-kuriose-unfaelle-li.3596039" target="_blank" rel="noopener">Weihnachtsbräuche: Santa Claus: ein verheerendes Vorbild</a></h3>
+<p class="zh zh-title" lang="zh-Hant">聖誕節傳統：聖誕老人：毀滅性的榜樣</p>
+<p class="teaser" lang="de">Was passiert, wenn man wie der angelsächsische Santa Claus über den Schornstein ins Haus will? Grauenvolles, warnen australische Wissenschaftler.</p>
+<p class="teaser zh" lang="zh-Hant">如果你嘗試像盎格魯-撒克遜聖誕老人那樣通過煙囪進入房子，會發生什麼？澳大利亚科学家警告说，这很可怕。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>18.12. 21:29</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/gesundheit/2026-12/galleri-bluttest-fda-krebs-erkennung-usa" target="_blank" rel="noopener">Galleri-Bluttest: Dieser Test soll Leben retten. Doch es gibt Zweifel</a></h3>
+<p class="zh zh-title" lang="zh-Hant">Galleri 血液檢查：此測試旨在拯救生命。但也有疑問</p>
+<p class="teaser" lang="de">Ein Bluttest soll helfen, rund 100 Krebsarten früh zu erkennen. Funktioniert er, wäre das für viele ein Traum. Aber er könnte Menschen in trügerischer Sicherheit wiegen.</p>
+<p class="teaser zh" lang="zh-Hant">血液檢查旨在幫助及早發現約 100 種癌症。如果成功的話，這將是許多人的夢想。但這可能會讓人們產生錯誤的安全感。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 20:08</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wissen/blacklight-science-david-baker-zufallszahlen-fachartikel-wissenschaftsbetrug-li.3597747" target="_blank" rel="noopener">Forschung: Fehler oder Betrug? KI findet Zufallszahlen in Fachartikeln, auch von einem Nobelpreisträger</a></h3>
+<p class="zh zh-title" lang="zh-Hant">研究：錯誤還是詐欺？人工智慧在專業文章中找到隨機數，甚至是諾貝爾獎得主的文章</p>
+<p class="teaser" lang="de">Ein kalifornisches Start-up findet in 500 Fachartikeln Messergebnisse, die wie Zahlen aus Zufallsgeneratoren aussehen. Wie sind sie in den Aufsätzen gelandet?</p>
+<p class="teaser zh" lang="zh-Hant">一家加州新創公司在 500 篇專業文章中發現了測量結果，這些文章看起來像是隨機產生器中的數字。他们最后是如何出现在论文中的？</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>18.12. 19:30</time></div>
+<h3 lang="de"><a href="https://www.focus.de/wissen/mensch/ploetzlich-lag-direkt-vor-meinen-fuessen-dieser-kieferknochen-david-66-findet-beim-gassigehen-historisches-gebiss_8477c2d6-8f9b-47bd-a93e-f60e718a4ca1.html" target="_blank" rel="noopener">„Plötzlich lag direkt vor meinen Füßen dieser Kieferknochen“: David (66) findet beim Gassigehen historisches Gebiss</a></h3>
+<p class="zh zh-title" lang="zh-Hant">「突然間，我的腳前出現了這塊下顎骨」：大衛（66 歲）在遛狗時發現了歷史悠久的牙齒</p>
+<p class="teaser" lang="de">Für die Polizei ist der Fall erledigt: Der Kieferknochen, den ein 66-jähriger Schotte am Strand gefunden hat, ist kein Hinweis auf ein Verbrechen, sondern historisch. Er könnte einem Wikinger oder Pikten gehört haben.</p>
+<p class="teaser zh" lang="zh-Hant">對警方來說，案件已經結案：一名 66 歲的蘇格蘭人在海灘上發現的顎骨不是犯罪證據，而是歷史證據。它可能属于维京人或皮克特人。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>18.12. 19:28</time></div>
+<h3 lang="de"><a href="https://www.focus.de/wissen/archaeologen-entdecken-verfallenen-sarg-eines-maechtigen-gouverneurs-mit-seltenen-grabbeigaben_88a5cbf4-a5f8-4948-9333-3b9067e9616b.html" target="_blank" rel="noopener">Archäologen entdecken verfallenen Sarg eines mächtigen Gouverneurs mit seltenen Grabbeigaben</a></h3>
+<p class="zh zh-title" lang="zh-Hant">考古學家發現一位權力總督的破舊棺材，裡面有稀有的陪葬品</p>
+<p class="teaser" lang="de">Archäologen haben das über 3500 Jahre alte Grab des lokalen Herrschers Teti Nefer entdeckt. Forscher staunen über die außergewöhnlich gut erhaltenen Grabbeigaben.</p>
+<p class="teaser zh" lang="zh-Hant">考古學家發現了當地統治者 Teti Nefer 擁有 3,500 多年歷史的墳墓。研究人員對保存完好的隨葬品感到驚訝。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>18.12. 18:38</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wissenschaft/groesster-supermond-des-jahres-an-weihnachten-zu-sehen-a-e0f20c79-95db-4a16-a4eb-a1ad0d81513d#ref=rss" target="_blank" rel="noopener">Größter Supermond des Jahres an Weihnachten zu sehen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">聖誕節將看到今年最大的超級月亮</p>
+<p class="teaser" lang="de">Weiße Weihnachten sind in diesem Jahr vielerorts eher unwahrscheinlich. Dafür dürfte der Mond für feierliche Stimmung sorgen. Er ist der Erde gerade so nah wie selten.</p>
+<p class="teaser zh" lang="zh-Hant">今年許多地方不太可能迎來白色聖誕節。月亮應該營造出節日的氣氛。它與地球的距離是前所未有的接近。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 18:37</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wissen/gerechtigkeit-psychologie-li.3558803" target="_blank" rel="noopener">Psychologie: Was heißt eigentlich gerecht?</a></h3>
+<p class="zh zh-title" lang="zh-Hant">心理學：公平到底意味著什麼？</p>
+<p class="teaser" lang="de">Alle Welt und Vertreter jedes politischen Lagers fordern Gerechtigkeit. Nur was meinen sie damit genau? Ein Blick in die Forschung zeigt, wie unterschiedlich Menschen Fairness verstehen.</p>
+<p class="teaser zh" lang="zh-Hant">全世界和各個政治陣營的代表都在要求正義。但這到底是什麼意思呢？研究顯示不同的人如何理解公平。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 16:48</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/projekte/artikel/wissen/schnee-weisse-weihnachten-wetter-deutschland-2026-e197476/" target="_blank" rel="noopener">Wetter: Wie häufig sind weiße Weihnachten?</a></h3>
+<p class="zh zh-title" lang="zh-Hant">天氣：白色聖誕節有多常見？</p>
+<p class="teaser" lang="de">Immer seltener liegt in Deutschland an Weihnachten Schnee. Finden Sie heraus, wie oft es an Ihrem Wohnort an den Feiertagen weiß ist.</p>
+<p class="teaser zh" lang="zh-Hant">聖誕節期間德國的降雪變得越來越少。了解您居住的地方假期有多少次是白色的。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 15:10</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wissen/physik-ki-yang-mills-theorie-beweis-li.3582054" target="_blank" rel="noopener">Mathematik: Die Physik kämpft mit einem KI-Beweis</a></h3>
+<p class="zh zh-title" lang="zh-Hant">數學：物理學與人工智慧證明的鬥爭</p>
+<p class="teaser" lang="de">Lange war unklar, ob die Teilchenphysik auf soliden mathematischen Füßen steht. Nun scheint die KI spektakulär gezeigt zu haben: Es ist so. Doch damit fangen die Schwierigkeiten erst an.</p>
+<p class="teaser zh" lang="zh-Hant">長期以來，人們並不清楚粒子物理學是否有堅實的數學基礎。現在人工智慧似乎已經驚人地表明：這是真的。但這正是困難的開始。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>18.12. 12:48</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/arbeit/2026-12/tipp-fuehrungskraefte-karriere-arbeitsmarkt-motivation" target="_blank" rel="noopener">Tipps von Führungskräften: Wir haben 15 Chefs gefragt: Was war der wichtigste Rat Ihres Lebens?</a></h3>
+<p class="zh zh-title" lang="zh-Hant">經理小秘訣：我們詢問了 15 位老闆：您一生中最重要的建議是什麼？</p>
+<p class="teaser" lang="de">Sie leiten Konzerne, Start-ups oder sogar ein Bundesministerium. Führungskräfte verraten Sätze, die ihre Karriere geprägt haben und die sie gerne an andere weitergeben.</p>
+<p class="teaser zh" lang="zh-Hant">他們領導公司、新創公司甚至聯邦部門。經理們會透露一些影響他們職業生涯的句子，並且他們很樂意將這些句子傳遞給其他人。</p>
+</article></div></section>
+<section id="gesellschaft"><h2>社會 <span>Gesellschaft &amp; Panorama</span></h2><div class="grid"><article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>06:46</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/gesellschaft/2026-12/luigi-mangione-brian-thompson-unitedhealthcare-new-york" target="_blank" rel="noopener">Mord an Brian Thompson: Luigi Mangione zu 35 Jahren Haft verurteilt</a></h3>
+<p class="zh zh-title" lang="zh-Hant">布萊恩湯普森謀殺案：路易吉曼喬內被判處 35 年監禁</p>
+<p class="teaser" lang="de">Vor zwei Jahren erschoss Luigi Mangione in Manhattan auf offener Straße einen Versicherungschef. Jetzt hat ein Gericht in New York das Strafmaß verkündet.</p>
+<p class="teaser zh" lang="zh-Hant">兩年前，路易吉·曼吉奧內 (Luigi Mangione) 在曼哈頓街頭槍殺了一名保險公司老闆。現在紐約一家法院已經宣布了判決。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>04:29</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/leute/kirche-warum-ricarda-lang-wieder-mitglied-geworden-ist-a-27159f76-6533-40fb-9bdf-6caf829dee15#ref=rss" target="_blank" rel="noopener">Kirche: Warum Ricarda Lang wieder Mitglied geworden ist</a></h3>
+<p class="zh zh-title" lang="zh-Hant">教會：為什麼里卡達朗再次成為會員</p>
+<p class="teaser" lang="de">Viele Menschen kehren der Kirche den Rücken. Grünenpolitikerin Ricarda Lang geht den umgekehrten Weg: Sie hat zurück zum Glauben gefunden. Der Tod ihrer Großmutter spielte dabei eine Rolle.</p>
+<p class="teaser zh" lang="zh-Hant">許多人背棄了教會。綠色政治人物里卡達·朗採取了相反的做法：她找到了回歸信仰的道路。她祖母的去世起了一定作用。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>04:19</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/justiz/schale-nordrhein-westfalen-auslaenderbehoerde-dringt-in-kirche-ein-um-familie-abzuschieben-a-e0ff0644-e704-416b-9b91-1f4ba5e43c3b#ref=rss" target="_blank" rel="noopener">Schale – Nordrhein-Westfalen: Ausländerbehörde dringt in Kirche ein, um Familie abzuschieben</a></h3>
+<p class="zh zh-title" lang="zh-Hant">殼牌 - 北萊茵-威斯特法倫州：移民當局闖入教堂驅逐家人</p>
+<p class="teaser" lang="de">Das sogenannte Kirchenasyl hat keine Gesetzesgrundlage, aber der Staat toleriert es in der Regel. Im Kreis Tecklenburg ist nun ein Fall eskaliert.</p>
+<p class="teaser zh" lang="zh-Hant">所謂的教會庇護沒有法律依據，但國家大體上是容忍的。泰克倫堡地區的案件現已升級。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>03:39</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/welt/einer-guenstig-einer-teuer-xavier-und-matteo-bringen-app-die-hilft-im-supermarkt-den-richtigen-wein-auszuwaehlen_4c5ca75d-72be-4792-8880-dd66408e26f0.html" target="_blank" rel="noopener">„Einer günstig, einer teuer“: Xavier und Matteo bringen App, die hilft im Supermarkt den richtigen Wein auszuwählen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">「一個便宜，一個貴」：Xavier 和 Matteo 帶來了一個應用程序，可以幫助您在超市選擇合適的葡萄酒</p>
+<p class="teaser" lang="de">Welcher Wein passt zum Essen? Eine App in belgischen Supermärkten führt Kunden mit Fragen und Lämpchen zur passenden Flasche.</p>
+<p class="teaser zh" lang="zh-Hant">哪種酒適合搭配食物？比利時超市的一款應用程式透過問題和燈光引導顧客找到正確的瓶子。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>03:32</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/welt/simeon-25-verdient-als-stromnetzmonteur-4222-euro_30940ed4-830a-4ec4-936c-f96ea738e2cc.html" target="_blank" rel="noopener">Simeon (25) verdient als Stromnetzmonteur 4222 Euro</a></h3>
+<p class="zh zh-title" lang="zh-Hant">Simeon (25) 作為電網安裝工人賺取 4,222 歐元</p>
+<p class="teaser" lang="de">Simeon sorgt als Stromnetzmonteur dafür, dass die Städte Minden und Hille mit Strom versorgt werden. Im BR-Format „Lohnt sich das?“ gewährt er Einblicke in die Gefahren seines Arbeitsalltags und verrät, wie viel er in seinem Beruf verdient.</p>
+<p class="teaser zh" lang="zh-Hant">作為電網工程師，西蒙確保明登和希勒市的電力供應。 BR 格式「值得嗎？」他深入了解了他日常工作的危險，並透露了他的工作收入。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>03:31</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/familie/2026-12/stress-alltag-familie-beruf-ende-40-dauerstress" target="_blank" rel="noopener">Stress im Alltag: Wenn die Rushhour des Lebens einfach nicht aufhört</a></h3>
+<p class="zh zh-title" lang="zh-Hant">日常生活中的壓力：當生活的高峰時段不停歇時</p>
+<p class="teaser" lang="de">Die stressigsten Jahre sind zwischen 30 und 40? Eltern haben oft das Gefühl, dass es auch danach nicht ruhiger wird. Die Frage ist, wie lange man das Tempo halten kann.</p>
+<p class="teaser zh" lang="zh-Hant">壓力最大的年紀是30歲到40歲？父母常常有這樣的感覺：事後事情不會變得更平靜。問題是你能保持這個節奏多久。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>03:23</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/welt/weil-zu-viel-gestohlen-wird-lebensmittelmarkt-legt-nur-noch-fotos-von-fleisch-ins-kuehlregal-ich-war-schockiert_34b28257-35a3-470f-9dc1-0ff65e822159.html" target="_blank" rel="noopener">Weil zu viel gestohlen wird: Lebensmittelmarkt legt nur noch Fotos von Fleisch ins Kühlregal – „Ich war schockiert“</a></h3>
+<p class="zh zh-title" lang="zh-Hant">因為太多被偷了：雜貨店只把肉的照片放在冰箱架上——“我很震驚”</p>
+<p class="teaser" lang="de">Statt Steak liegt im Kühlregal nur noch ein Papieraufsteller – kaufen können Kunden das Fleisch auf Anfrage. Die ungewöhnliche Maßnahme nicht bei allen auf Begeisterung.</p>
+<p class="teaser zh" lang="zh-Hant">冷藏架上沒有牛排，只有一個紙架——顧客可以根據要求購買肉。這項不尋常的措施並沒有讓所有人都滿意。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>02:15</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/welt/nur-8-leute-beim-geburtstag-anniki-53-beklagt-verlust-von-freunden-im-alter_30dbb9ad-6cf2-43b6-8d58-7967350058bc.html" target="_blank" rel="noopener">Nur 8 Leute beim Geburtstag: Anniki (53) beklagt Verlust von Freunden im Alter</a></h3>
+<p class="zh zh-title" lang="zh-Hant">生日派對只有8人：Anniki（53歲）感嘆晚年失去朋友</p>
+<p class="teaser" lang="de">An ihrem 53. Geburtstag wird Anniki Sommerville bewusst, wie viele Freunde sie im Laufe ihres Lebens verloren hat. Es kamen nur sieben Gäste.</p>
+<p class="teaser zh" lang="zh-Hant">在 Anniki Sommerville 53 歲生日那天，她意識到自己在一生中失去了多少朋友。只有七位客人來了。</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>02:11</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/welt/mit-81-jahren-maeht-paul-noch-immer-sieben-tage-die-woche-rasen-influencer-sammeln-600-000-euro-fuer-gaertner_7bbf5856-2848-4ac4-9153-b40e0565dc98.html" target="_blank" rel="noopener">Mit 81 Jahren mäht Paul noch immer sieben Tage die Woche Rasen: Influencer sammeln 600.000 Euro für Gärtner</a></h3>
+<p class="zh zh-title" lang="zh-Hant">81 歲的保羅仍然每週 7 天修剪草坪：影響者為園丁籌集 60 萬歐元</p>
+<p class="teaser" lang="de">Der Australier Paul McCarthy konnte sich den Ruhestand auch mit 81 nicht leisten. Dann starteten zwei Australier eine Spendenaktion für ihn.</p>
+<p class="teaser zh" lang="zh-Hant">澳洲人保羅麥卡錫 (Paul McCarthy) 即使在 81 歲時也無法退休。隨後，兩名澳洲人為他發起了一場募款活動。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>01:41</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/leute/wien-richard-moertel-lugner-simone-lugner-muss-luxus-villa-raeumen-a-cf101ec9-f7aa-493c-87f2-8dff8471664c#ref=rss" target="_blank" rel="noopener">Wien – Richard »Mörtel« Lugner: Simone Lugner muss Luxus-Villa räumen</a></h3>
+<p class="zh zh-title" lang="zh-Hant">維也納 – 理查德「莫特爾」魯格納：西蒙娜魯格納必須騰出豪華別墅</p>
+<p class="teaser" lang="de">Die Witwe des österreichischen Baulöwen Richard »Mörtel« Lugner wollte in seinem Haus bleiben. Nun muss Simone Lugner ausziehen. Dafür gibt es offenbar eine saftige Abfindung.</p>
+<p class="teaser zh" lang="zh-Hant">奧地利建築大師理查德·“莫特爾”·魯格納的遺孀想住在他的房子裡。現在西蒙·魯格納必須搬出去。顯然，對此有很高的補償。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>00:02</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/leute/paul-rudds-nummer-haengt-auf-timothee-chalamets-toilette-a-751327b6-6fb6-4f20-8a4d-7465a677b184#ref=rss" target="_blank" rel="noopener">Paul Rudds Nummer? Hängt auf Timothée Chalamets Toilette</a></h3>
+<p class="zh zh-title" lang="zh-Hant">保羅路德的電話號碼？掛在 Timothée Chalamet 的馬桶上</p>
+<p class="teaser" lang="de">Beide starten diese Woche mit einem Film in den Kinos, Paul Rudd mit »Avengers: Doomsday« und Timothée Chalamet mit »Dune 3«. Das ist nicht das Einzige, was die beiden Schauspieler verbindet.</p>
+<p class="teaser zh" lang="zh-Hant">本週，兩人都有電影上映，保羅路德主演的《復仇者聯盟：世界末日》，蒂莫西查拉梅主演的《沙丘 3》。這並不是連接兩位演員的唯一原因。</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>18.12. 23:58</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/justiz/belgien-zwei-haeftlinge-fliehen-mit-bettlaken-aus-gefaengnis-in-mons-a-49e82090-85c9-496d-99e7-45cddd66bcd4#ref=rss" target="_blank" rel="noopener">Belgien: Zwei Häftlinge fliehen mit Bettlaken aus Gefängnis in Mons</a></h3>
+<p class="zh zh-title" lang="zh-Hant">比利時：兩名囚犯攜帶床單越獄</p>
+<p class="teaser" lang="de">Erst zersägten sie die Gitterstäbe, dann seilten sie sich mit zusammengeknoteten Bettlaken ab: Zwei Männer sind in Belgien aus der Haft geflohen. Es ist der zweite Ausbruch innerhalb weniger Wochen.</p>
+<p class="teaser zh" lang="zh-Hant">首先，他們將鐵柵欄鋸成兩半，然後用繩子將床單綁在一起垂下：兩名男子從比利時的監獄越獄。這是短短幾週內第二次爆發。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>18.12. 21:53</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/2026/55/sprechende-namen-politiker-gadi-eisenkot-laurens-nothdurft-holly-golightly" target="_blank" rel="noopener">Sprechende Namen: Jetzt mal was anderes</a></h3>
+<p class="zh zh-title" lang="zh-Hant">有意義的名字：現在換點不同的</p>
+<p class="teaser" lang="de">Eisenkot und Nothdurft, Holly Golightly und Else Schweigestill: Manche Namen schmücken und manche sprechen zu uns – und manche versprechen viel.</p>
+<p class="teaser zh" lang="zh-Hant">Eisenkot 和 Nothdurft、Holly Golightly 和 Else Schweigestill：有些名字是装饰性的，有些是对我们说话的，有些则预示着很多。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 21:04</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/panorama/nepal-sturzflut-nuwakot-rasuwa-klimawandel-ueberlebende-ortsbesuch-li.3591952" target="_blank" rel="noopener">Nepal: „Für die Leute ist das wie ein Friedhof“</a></h3>
+<p class="zh zh-title" lang="zh-Hant">尼泊爾：“這就像人們的墓地”</p>
+<p class="teaser" lang="de">Vier Monate nach der Sturzflut haben die Behörden in Nepal fast 4000 Vermisste für tot erklärt. Wie geht es jenen, die sich retten konnten? Zu Besuch bei Menschen, die um ein neues Leben kämpfen.</p>
+<p class="teaser zh" lang="zh-Hant">山洪爆发四个月后，尼泊尔当局宣布近 4,000 名失踪人员死亡。那些能夠自救的人現在怎麼樣了？探訪正在為新生活奮鬥的人們。</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>18.12. 21:02</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/panorama/bbc-interview-1971-gleichberechtigung-schuelerinnen-identifziert-promis-li.3598259" target="_blank" rel="noopener">Leute: Zweites Mädchen aus viralem BBC-Interview von 1971 identifiziert</a></h3>
+<p class="zh zh-title" lang="zh-Hant">人物：1971 年 BBC 訪談中第二名女孩身分被瘋傳</p>
+<p class="teaser" lang="de">Polly Weitzmann hat ihren Wunsch nach Gleichberechtigung für sich verwirklicht: Sie arbeitet heute als Anwältin. Und Heidi Klums früheres Kindermädchen mischt sich in die Diskussion um Nicky Hiltons Hummer-Anekdote ein.</p>
+<p class="teaser zh" lang="zh-Hant">波莉·韦茨曼实现了她对平等权利的愿望：她现在是一名律师。海蒂·克拉姆 (Heidi Klum) 的前保姆也加入了有关尼基·希尔顿 (Nicky Hilton) 龙虾轶事的讨论。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>18.12. 18:53</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/lampedusa-fluechtlinge-schiffbruch-mittelmeer-gxe" target="_blank" rel="noopener">Lampedusa: Mindestens 14 Tote bei Bootsunglück vor Lampedusa</a></h3>
+<p class="zh zh-title" lang="zh-Hant">蘭佩杜薩島：蘭佩杜薩島附近發生船隻事故，至少14人死亡</p>
+<p class="teaser" lang="de">Bei dem Untergang eines Boots kurz vor der italienischen Mittelmeerinsel Lampedusa sind mindestens 14 Menschen gestorben. Die Zahl der Toten könnte noch steigen.</p>
+<p class="teaser zh" lang="zh-Hant">一艘船在意大利地中海兰佩杜萨岛附近沉没，造成至少 14 人死亡。死亡人數仍有可能上升。</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>18.12. 13:53</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/nationalpark-pass-usa-donald-trump-portraet-america-the-beautiful-gxe" target="_blank" rel="noopener">USA: Jahrespass für US-Nationalparks ab 2027 wieder ohne Trump-Porträt</a></h3>
+<p class="zh zh-title" lang="zh-Hant">美國：2027年起美國國家公園年票再次無川普肖像</p>
+<p class="teaser" lang="de">Für das kommende Jahr zeigt die Jahreskarte der US-Nationalparks entsprechend der Vorgaben wieder ein preisgekröntes Nationalparkmotiv. Es ersetzt ein Porträt Trumps.</p>
+<p class="teaser zh" lang="zh-Hant">来年，美国国家公园年度地图将再次按照规范展示屡获殊荣的国家公园主题。它取代了川普的肖像。</p>
+</article></div></section>
+</main>
+<footer>
+  <p>中文為機器翻譯（Google Translate），僅供參考。標題與導言著作權屬各報社，點標題閱讀原文（部分為付費內容）。時間為台灣時間。</p>
+  <details><summary>來源狀態 Quellenstatus：28/35 正常，7 個無法讀取</summary><table><tr><th>FAZ</th><td><span class="bad" title="https://www.faz.net/rss/aktuell/ — HTTPError: HTTP Error 302: Moved Temporarily">✗ 頭條</span> <span class="bad" title="https://www.faz.net/rss/aktuell/politik/inland/ — HTTPError: HTTP Error 302: Moved Temporarily">✗ 德國政治</span> <span class="bad" title="https://www.faz.net/rss/aktuell/politik/ausland/ — HTTPError: HTTP Error 302: Moved Temporarily">✗ 國際</span> <span class="bad" title="https://www.faz.net/rss/aktuell/wirtschaft/ — HTTPError: HTTP Error 302: Moved Temporarily">✗ 經濟</span> <span class="bad" title="https://www.faz.net/rss/aktuell/feuilleton/ — HTTPError: HTTP Error 302: Moved Temporarily">✗ 文化・藝文</span> <span class="bad" title="https://www.faz.net/rss/aktuell/wissen/ — HTTPError: HTTP Error 302: Moved Temporarily">✗ 科學・教育</span> <span class="bad" title="https://www.faz.net/rss/aktuell/gesellschaft/ — HTTPError: HTTP Error 302: Moved Temporarily">✗ 社會</span></td></tr><tr><th>SZ</th><td><span class="ok" title="https://rss.sueddeutsche.de/rss/Topthemen — 5 Artikel">✓ 頭條</span> <span class="ok" title="https://rss.sueddeutsche.de/rss/Politik — 6 Artikel">✓ 德國政治</span> <span class="ok" title="https://rss.sueddeutsche.de/rss/Wirtschaft — 6 Artikel">✓ 經濟</span> <span class="ok" title="https://rss.sueddeutsche.de/rss/Kultur — 6 Artikel">✓ 文化・藝文</span> <span class="ok" title="https://rss.sueddeutsche.de/rss/Wissen — 6 Artikel">✓ 科學・教育</span> <span class="ok" title="https://rss.sueddeutsche.de/rss/Bildung — 0 Artikel">✓ 科學・教育</span> <span class="ok" title="https://rss.sueddeutsche.de/rss/Panorama — 3 Artikel">✓ 社會</span></td></tr><tr><th>ZEIT</th><td><span class="ok" title="https://newsfeed.zeit.de/index — 5 Artikel">✓ 頭條</span> <span class="ok" title="https://newsfeed.zeit.de/politik/deutschland/index — 6 Artikel">✓ 德國政治</span> <span class="ok" title="https://newsfeed.zeit.de/politik/ausland/index — 6 Artikel">✓ 國際</span> <span class="ok" title="https://newsfeed.zeit.de/wirtschaft/index — 6 Artikel">✓ 經濟</span> <span class="ok" title="https://newsfeed.zeit.de/entdecken/index — 2 Artikel">✓ 文化・藝文</span> <span class="ok" title="https://newsfeed.zeit.de/gesundheit/index — 1 Artikel">✓ 科學・教育</span> <span class="ok" title="https://newsfeed.zeit.de/arbeit/index — 3 Artikel">✓ 科學・教育</span> <span class="ok" title="https://newsfeed.zeit.de/gesellschaft/index — 6 Artikel">✓ 社會</span></td></tr><tr><th>SPIEGEL</th><td><span class="ok" title="https://www.spiegel.de/schlagzeilen/tops/index.rss — 5 Artikel">✓ 頭條</span> <span class="ok" title="https://www.spiegel.de/politik/deutschland/index.rss — 6 Artikel">✓ 德國政治</span> <span class="ok" title="https://www.spiegel.de/ausland/index.rss — 6 Artikel">✓ 國際</span> <span class="ok" title="https://www.spiegel.de/wirtschaft/index.rss — 6 Artikel">✓ 經濟</span> <span class="ok" title="https://www.spiegel.de/kultur/index.rss — 6 Artikel">✓ 文化・藝文</span> <span class="ok" title="https://www.spiegel.de/wissenschaft/index.rss — 2 Artikel">✓ 科學・教育</span> <span class="ok" title="https://www.spiegel.de/panorama/index.rss — 6 Artikel">✓ 社會</span></td></tr><tr><th>FOCUS</th><td><span class="ok" title="https://rss.focus.de/ — 5 Artikel">✓ 頭條</span> <span class="ok" title="https://rss.focus.de/politik/ — 6 Artikel">✓ 德國政治</span> <span class="ok" title="https://rss.focus.de/finanzen/ — 6 Artikel">✓ 經濟</span> <span class="ok" title="https://rss.focus.de/kultur/ — 6 Artikel">✓ 文化・藝文</span> <span class="ok" title="https://rss.focus.de/wissen/ — 6 Artikel">✓ 科學・教育</span> <span class="ok" title="https://rss.focus.de/panorama/ — 6 Artikel">✓ 社會</span></td></tr></table></details>
+</footer>
+<script>
+(function () {
+  var KEY = "presseschau-prefs", prefs = { zh: true, teaser: true, hidden: [] };
+  try { var s = JSON.parse(localStorage.getItem(KEY) || "{}"); for (var k in s) prefs[k] = s[k]; } catch (e) {}
+  function apply() {
+    document.body.classList.toggle("no-zh", !prefs.zh);
+    document.body.classList.toggle("no-teaser", !prefs.teaser);
+    document.getElementById("t-zh").setAttribute("aria-pressed", prefs.zh);
+    document.getElementById("t-teaser").setAttribute("aria-pressed", prefs.teaser);
+    document.querySelectorAll("[data-chip]").forEach(function (b) {
+      b.setAttribute("aria-pressed", prefs.hidden.indexOf(b.dataset.chip) < 0);
+    });
+    document.querySelectorAll("[data-p]").forEach(function (el) {
+      el.hidden = prefs.hidden.indexOf(el.dataset.p) >= 0;
+    });
+    try { localStorage.setItem(KEY, JSON.stringify(prefs)); } catch (e) {}
+  }
+  document.getElementById("t-zh").onclick = function () { prefs.zh = !prefs.zh; apply(); };
+  document.getElementById("t-teaser").onclick = function () { prefs.teaser = !prefs.teaser; apply(); };
+  document.querySelectorAll("[data-chip]").forEach(function (b) {
+    b.onclick = function () {
+      var id = b.dataset.chip, i = prefs.hidden.indexOf(id);
+      if (i >= 0) prefs.hidden.splice(i, 1); else prefs.hidden.push(id);
+      apply();
+    };
+  });
+  apply();
+})();
+</script>
+</body>
+</html>

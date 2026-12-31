@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presseschau · 2026/12/31（週四）</title>
+<style>
+:root { --bg:#f7f6f2; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --line:#e4e2dc; --accent:#8a2b1f; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#17171a; --card:#222226; --ink:#ececee; --muted:#a0a0a8; --line:#34343a; --accent:#e08a6f; }
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:110px; }
+body { margin:0; background:var(--bg); color:var(--ink);
+  font:16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+a { color:inherit; }
+header { padding:28px 20px 14px; max-width:1180px; margin:0 auto; }
+header h1 { margin:0; font:700 30px/1.15 Georgia, "Times New Roman", serif; letter-spacing:-.01em; }
+header h1 small { font:500 16px/1 inherit; color:var(--muted); margin-left:8px; font-family:inherit; }
+.date { margin-top:6px; color:var(--muted); }
+.date b { color:var(--ink); font-weight:600; }
+.bar { position:sticky; top:0; z-index:5; background:color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+.bar-in { max-width:1180px; margin:0 auto; padding:8px 20px; display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; }
+.chips, .toggles { display:flex; flex-wrap:wrap; gap:6px; }
+.chip, .tog { border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px;
+  padding:4px 11px; font:600 13px/1.4 inherit; cursor:pointer; }
+.chip[aria-pressed="true"] { background:var(--c); border-color:var(--c); color:#fff; }
+.chip[aria-pressed="false"] { opacity:.55; text-decoration:line-through; }
+.tog[aria-pressed="true"] { background:var(--ink); color:var(--bg); border-color:var(--ink); }
+nav { display:flex; gap:4px 14px; flex-wrap:wrap; font-size:14px; width:100%; }
+nav a { text-decoration:none; color:var(--muted); }
+nav a:hover { color:var(--accent); }
+main { max-width:1180px; margin:0 auto; padding:6px 20px 40px; }
+section { margin-top:30px; }
+h2 { font:700 22px/1.3 inherit; margin:0 0 12px; padding-bottom:6px; border-bottom:2px solid var(--ink); }
+h2 span { font:italic 400 17px/1 Georgia, serif; color:var(--muted); margin-left:6px; }
+.hint { color:var(--muted); font-size:14px; margin:-4px 0 12px; }
+.cols { display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:16px; }
+.colhead { margin:0 0 8px; font:700 15px/1.3 inherit; color:var(--c); border-bottom:1px solid var(--line); padding-bottom:4px; }
+.col .item { margin-bottom:10px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(320px, 1fr)); gap:12px; }
+.item { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:11px 13px; }
+.meta { display:flex; gap:8px; align-items:center; font-size:12px; color:var(--muted); margin-bottom:3px; }
+.badge { background:var(--c); color:#fff; border-radius:4px; padding:1px 6px; font-weight:700; letter-spacing:.02em; font-size:11px; }
+.item h3 { margin:0; font:600 16.5px/1.38 Georgia, "Times New Roman", serif; }
+.item h3 a { text-decoration:none; }
+.item h3 a:hover { text-decoration:underline; color:var(--accent); }
+.zh-title { margin:3px 0 0; font-size:15px; color:var(--ink); opacity:.82; }
+.teaser { margin:6px 0 0; font-size:14px; color:var(--muted); }
+.teaser.zh { margin-top:3px; }
+.clusters { display:grid; grid-template-columns:repeat(auto-fill, minmax(340px, 1fr)); gap:14px; }
+.cluster { border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; padding:10px 12px; background:var(--card); }
+.clhead { display:flex; justify-content:space-between; gap:8px; margin-bottom:6px; }
+.clhead strong { font:600 15px/1.3 Georgia, serif; }
+.count { font-size:12px; color:var(--muted); white-space:nowrap; }
+.item.compact { border:0; border-top:1px dashed var(--line); border-radius:0; padding:7px 0 4px; background:none; }
+.item.compact h3 { font-size:15px; }
+.item.compact .zh-title { font-size:14px; }
+body.no-zh .zh { display:none; }
+body.no-teaser .teaser { display:none; }
+[hidden] { display:none !important; }
+footer { max-width:1180px; margin:0 auto; padding:16px 20px 40px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); }
+footer table { border-collapse:collapse; margin-top:8px; }
+footer th { text-align:left; padding:3px 12px 3px 0; vertical-align:top; color:var(--ink); }
+footer td { padding:3px 0; }
+footer td span { display:inline-block; margin:0 10px 2px 0; }
+.ok { color:#2c7a57; } .bad { color:#c0392b; font-weight:600; }
+.empty { color:var(--muted); }
+@media (max-width:600px) {
+  header h1 { font-size:25px; }
+  .grid, .cols, .clusters { grid-template-columns:1fr; }
+  html { scroll-padding-top:130px; }
+  nav { flex-wrap:nowrap; overflow-x:auto; white-space:nowrap; padding-bottom:2px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Presseschau<small>德國報紙每日導覽</small></h1>
+  <div class="date"><b>2026/12/31（週四）</b> · <span lang="de">Donnerstag, 31. Dezember 2026</span> · 更新於 10:49（台灣時間） · <a href="../archiv/">存檔 Archiv</a></div>
+</header>
+<div class="bar"><div class="bar-in">
+  <div class="chips" aria-label="報紙篩選"><button class="chip" data-chip="faz" style="--c:#33598f" aria-pressed="true">FAZ</button><button class="chip" data-chip="sz" style="--c:#2c7a57" aria-pressed="true">SZ</button><button class="chip" data-chip="zeit" style="--c:#6a4c9c" aria-pressed="true">ZEIT</button><button class="chip" data-chip="spiegel" style="--c:#b8432f" aria-pressed="true">SPIEGEL</button><button class="chip" data-chip="focus" style="--c:#c06f00" aria-pressed="true">FOCUS</button></div>
+  <div class="toggles">
+    <button class="tog" id="t-zh" aria-pressed="true" hidden>中文</button>
+    <button class="tog" id="t-teaser" aria-pressed="true">導言 Teaser</button>
+  </div>
+  <nav><a href="#top">頭條 Top</a><a href="#gemeinsam">多報共同 Gemeinsam</a><a href="#politik">德國政治</a><a href="#ausland">國際</a><a href="#wirtschaft">經濟</a><a href="#kultur">文化・藝文</a><a href="#wissen">科學・教育</a><a href="#gesellschaft">社會</a></nav>
+</div></div>
+<main>
+<section id="top"><h2>今日頭條 <span>Die Top-Meldungen</span></h2><div class="cols"><div class="col" data-p="sz"><h3 class="colhead" style="--c:#2c7a57">Süddeutsche Zeitung</h3><article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>07:12</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/meinung/friedrich-merz-neujahrsansprache-kommentar-bundesregierung-2027-li.3602631" target="_blank" rel="noopener">Jahreswechsel: Beim Joggen und beim Regieren: Die Ziele sollten realistisch sein</a></h3>
+<p class="teaser" lang="de">Wer Dinge ankündigt oder verspricht, sollte sie idealerweise auch einhalten können – und Erwartungen nicht nur an andere stellen. Womit man bei der Neujahrsansprache des Bundeskanzlers wäre.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>07:11</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/kanzler-merz-neujahrsansprache-zuversicht-li.3602606" target="_blank" rel="noopener">Neujahrsansprache: „Seien wir geduldig, wenn die Demokratie Zeit braucht“</a></h3>
+<p class="teaser" lang="de">Der Kanzler bittet in seiner Neujahrsansprache um Vertrauen und einen zuversichtlichen Blick auf das eigene Land, trotz aller Krisen. Den Kurs seiner Regierung will er fortsetzen – in vielen kleinen Schritten.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>05:33</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-tote-kiew-li.3597521" target="_blank" rel="noopener">Krieg in der Ukraine: Zweite von drei kurzen Feuerpausen im Ukraine-Krieg beginnt</a></h3>
+<p class="teaser" lang="de">Rund um den Jahreswechsel war zwischen Moskau und Kiew eine Waffenruhe vereinbart worden. Allerdings gab es im Vorfeld heftige gegenseitige Angriffe mit Toten und Verletzten.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>02:44</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/bayern/zugspitze-garmisch-partenkirchen-bergwacht-rettung-jugendliche-li.3603152" target="_blank" rel="noopener">Garmisch-Partenkirchen: Falsche Ausrüstung: Jugendliche von der Zugspitze gerettet</a></h3>
+<p class="teaser" lang="de">Drei Heranwachsende brechen zu einer Wanderung auf die Zugspitze auf, doch einer kehrt bald um. Als die beiden anderen nicht zurückkommen, beginnt eine Suche – zunächst ohne Erfolg.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 22:58</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/muenchen/muenchen-ingolstadt-flughafen-deutsche-bahn-fernverkehr-li.3602875" target="_blank" rel="noopener">Streit um den Deutschlandtakt: München – Ingolstadt: Woran der Bahnausbau scheitern könnte</a></h3>
+<p class="teaser" lang="de">Eigentlich sollte der Münchner Flughafen an den Fernverkehr angeschlossen werden. Doch ein Gutachten schürt Zweifel am Ausbau der Strecke. Nun macht der Freistaat Druck.</p>
+</article></div><div class="col" data-p="zeit"><h3 class="colhead" style="--c:#6a4c9c">DIE ZEIT / ZEIT ONLINE</h3><article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>10:30</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/news/2026-12/31/dackel-dino-zahn-grillen-im-dom-das-tierische-jahr-2026" target="_blank" rel="noopener">Tierischer Jahresrückblick: Dackel, Dino-Zahn, Grillen im Dom: Das tierische Jahr 2026</a></h3>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>10:30</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/news/2026-12/31/ein-jahr-nach-crans-montana-wie-rheinland-pfalz-opfern-half" target="_blank" rel="noopener">Brandkatastrophe in einer Bar: Ein Jahr nach Crans-Montana: Wie Rheinland-Pfalz Opfern half</a></h3>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>10:30</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/news/2026-12/31/silvesternacht-zwischen-partystimmung-und-anspannung" target="_blank" rel="noopener">Pyrotechnik: Silvesternacht zwischen Partystimmung und Anspannung</a></h3>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>10:30</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/news/2026-12/31/wie-rheinland-pfalz-sich-auf-die-silvesternacht-vorbereitet" target="_blank" rel="noopener">Letzter Tag des Jahres: Wie Rheinland-Pfalz sich auf die Silvesternacht vorbereitet</a></h3>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>10:30</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/news/2026-12/31/hessen-stockt-polizei-in-silvesternacht-deutlich-auf" target="_blank" rel="noopener">Sicherheit: Hessen stockt Polizei in Silvesternacht deutlich auf</a></h3>
+</article></div><div class="col" data-p="spiegel"><h3 class="colhead" style="--c:#b8432f">DER SPIEGEL</h3><article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>03:59</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/crans-montana-wie-arthurs-mutter-ein-jahr-nach-der-katastrophe-trauert-a-a855c91a-1d7f-468e-a14b-c609a3a9a486#ref=rss" target="_blank" rel="noopener">Crans-Montana: Wie Arthurs Mutter ein Jahr nach der Katastrophe trauert</a></h3>
+<p class="teaser" lang="de">Arthur war 16, als er beim Barbrand von Crans-Montana starb. Fast ein Jahr später hat seine Mutter ihm ein Zimmer eingerichtet. Sie wirft den Behörden Versagen vor und ringt um die Kraft, für ihr zweites Kind da zu sein.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>00:34</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/monchi-robert-habeck-uli-hoeness-im-best-of-spitzengespraech-2026-a-f227fede-6622-4b8b-ade0-1989fc7f9aed#ref=rss" target="_blank" rel="noopener">Monchi, Robert Habeck &amp; Uli Hoeneß im Best of Spitzengespräch 2026</a></h3>
+<p class="teaser" lang="de">2026 war ein Jahr voller Emotionen, Debatten und besonderer Momente. So auch im SPIEGEL-Spitzengespräch. Sehen Sie hier einige Highlights des vergangenen Jahres.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>07:07</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/friedrich-merz-fordert-in-neujahrsansprache-geduld-kompromissbereitschaft-und-ausdauer-a-d30f5917-8bf3-4462-84f2-04f03fccf362#ref=rss" target="_blank" rel="noopener">Friedrich Merz fordert in Neujahrsansprache »Geduld, Kompromissbereitschaft und Ausdauer«</a></h3>
+<p class="teaser" lang="de">Kanzler Merz bittet in seiner Neujahrsansprache um Verständnis für das schrittweise Angehen von Reformen. »Seien wir geduldig, wenn die Demokratie Zeit braucht«, heißt es laut vorab verbreitetem Redetext.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>02:55</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/kuba-rum-rache-regimewechsel-bacardis-langer-krieg-gegen-die-machthaber-a-ed71f9a9-6c02-4f31-8caf-d439217db698#ref=rss" target="_blank" rel="noopener">Kuba: Rum, Rache, Regimewechsel – Bacardís langer Krieg gegen die Machthaber</a></h3>
+<p class="teaser" lang="de">Bacardí steht für Palmen und Leichtigkeit. Doch die Rumdynastie kämpft seit Jahrzehnten gegen das Regime in Havanna, auch mithilfe eines umstrittenen US-Gesetzes. Nun scheint sie ihrem Ziel so nah wie nie.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>02:07</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/libanon-israel-greift-hisbollah-einen-tag-vor-ende-der-blauhelm-mission-unifil-an-a-9a4ddb26-1f89-4312-88d3-47d1d0dc6070#ref=rss" target="_blank" rel="noopener">Libanon: Israel greift Hisbollah einen Tag vor Ende der Blauhelm-Mission Unifil an</a></h3>
+<p class="teaser" lang="de">An Silvester endet nach fast einem halben Jahrhundert der Einsatz der Uno-Friedenstruppe Unifil im Libanon. Die Lage im Land ist angespannt. Nun hat Israel einen Bus angegriffen. Seine Ladung: offenbar Waffen.</p>
+</article></div><div class="col" data-p="focus"><h3 class="colhead" style="--c:#c06f00">FOCUS online</h3><article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>10:06</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/ausland/nordkoreas-kim-sichert-putin-weitere-unterstuetzung-zu_c83dec57-a4a1-45df-9042-b803ded78e88.html" target="_blank" rel="noopener">Nordkoreas Kim sichert Putin weitere Unterstützung zu</a></h3>
+<p class="teaser" lang="de">Nordkorea hat Russland im Krieg gegen die Ukraine bereits mit Soldaten unterstützt. Der russische Präsident Putin kann auch im neuen Jahr auf Nordkoreas Machthaber Kim setzen.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>10:05</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/welt/grosseinsatz-gegen-oelteppich-auf-suedkoreas-ferieninsel-jeju_39471d30-f8de-4bc7-a6ad-00a8ab9b4bcd.html" target="_blank" rel="noopener">Großeinsatz gegen Ölteppich auf Südkoreas Ferieninsel Jeju</a></h3>
+<p class="teaser" lang="de">Nach einer Tankerkollision rund 100 Kilometer vor Jeju hat ein Ölteppich die Küste der Ferieninsel erreicht. Hunderte Helfer wurden mobilisiert.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>08:14</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/welt/kellerbrand-in-leipzig-bewohner-aus-wohnblock-evakuiert_2fb0f607-4882-404a-852a-06b86d8ade1c.html" target="_blank" rel="noopener">Kellerbrand in Leipzig: Bewohner aus Wohnblock evakuiert</a></h3>
+<p class="teaser" lang="de">Wegen eines Kellerbrands in einem Leipziger Mehrfamilienhaus müssen die Bewohner eines Wohnblocks ihre Wohnungen verlassen. Das Gebäude ist vorerst nicht bewohnbar – was über den Einsatz bekannt ist.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>08:14</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/welt/fussgaenger-bei-guetersloh-von-auto-erfasst-lebensgefahr_280159ef-577d-43e2-971a-fe88e69ae0fd.html" target="_blank" rel="noopener">Fußgänger bei Gütersloh von Auto erfasst - Lebensgefahr</a></h3>
+<p class="teaser" lang="de">Ein Fußgänger ist auf der Fahrbahn, als es zum Zusammenstoß mit einem Auto kam. Er wird lebensbedrohlich verletzt.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>08:13</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/ausland/berichte-trump-regierung-beraet-ueber-vorgehen-im-iran_f17e7796-8a4e-49fb-8d6e-f1c25b9de4c8.html" target="_blank" rel="noopener">Berichte: Trump-Regierung berät über Vorgehen im Iran</a></h3>
+<p class="teaser" lang="de">Immer wieder kommt es in der Straße von Hormus zu Angriffen auf Handelsschiffe. Berichten zufolge berät die Trump-Regierung nun, wie es weitergehen soll.</p>
+</article></div></div></section>
+<section id="gemeinsam"><h2>多家報紙共同報導 <span>Worüber mehrere Zeitungen berichten</span></h2><p class="hint">同一件事，看各報怎麼下標題。（依關鍵字自動比對，偶有誤差）</p><div class="clusters"><div class="cluster"><div class="clhead"><strong lang="de">Donald · Trump · Ukraine</strong><span class="count">4 家報紙</span></div><article class="item compact" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>30.12. 23:19</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/ausland/panamakanal-trump-wird-von-panamas-praesident-korrigiert_026b53ba-4b2b-4d4b-ba69-18e2042a2acc.html" target="_blank" rel="noopener">Panamakanal: Trump wird von Panamas Präsident korrigiert</a></h3>
+</article>
+<article class="item compact" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:40</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/meinung/trump-wirft-taiwan-vor-den-bus-deutschland-ist-machtlos_3d744741-21a9-46b5-8c99-e274c1c6e097.html" target="_blank" rel="noopener">„Trump wirft Taiwan vor den Bus“ – Deutschland ist machtlos</a></h3>
+</article>
+<article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>04:58</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/ukraine-russland-krieg-grosse-teile-von-kyjiw-ohne-strom-wolodymyr-selenskyj-fordert-us-reaktion-a-64d64c55-ceb8-48f6-976c-aa79f0e9c84e#ref=rss" target="_blank" rel="noopener">Ukraine-Russland-Krieg: Große Teile von Kyjiw ohne Strom – Wolodymyr Selenskyj fordert US-Reaktion</a></h3>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>05:33</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-tote-kiew-li.3597521" target="_blank" rel="noopener">Krieg in der Ukraine: Zweite von drei kurzen Feuerpausen im Ukraine-Krieg beginnt</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>04:03</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog" target="_blank" rel="noopener">Krieg gegen die Ukraine: Großteil Kyjiws nach Raketenangriffen ohne Strom</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>30.12. 20:38</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-12/us-angriff-kuba-donald-trump-drohnen-militaer-fabian-hoffmann" target="_blank" rel="noopener">US-Angriff auf Kuba: »Eine unmittelbare Bedrohung sehe ich nicht«</a></h3>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Leverkusen · Silvester · Tonnen</strong><span class="count">4 家報紙</span></div><article class="item compact" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>06:17</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/welt/fuenf-tonnen-pyrotechnik-in-berlin-beschlagnahmt_08e43933-69c2-4951-8c01-6af81d0915b7.html" target="_blank" rel="noopener">Fünf Tonnen Pyrotechnik in Berlin beschlagnahmt</a></h3>
+</article>
+<article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>02:01</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/justiz/leverkusen-stadt-erlaesst-feuerwerksverbot-rund-um-eingestuerztes-haus-a-276cbcaa-7e7b-46ed-ba10-906f9873049d#ref=rss" target="_blank" rel="noopener">Leverkusen: Stadt erlässt Feuerwerksverbot rund um eingestürztes Haus</a></h3>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>00:24</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/panorama/leverkusen-hauseinsturz-tote-ermittlungen-staatsanwaltschaft-achtfacher-mord-li.3602804" target="_blank" rel="noopener">Hauseinsturz in Leverkusen: Staatsanwaltschaft ermittelt jetzt wegen achtfachen Mordes</a></h3>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 22:57</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/panorama/leverkusen-explosion-hauseinsturz-vermisste-unglueck-li.3601878" target="_blank" rel="noopener">Leverkusen: Als wäre das Haus weggesprengt worden</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>01:01</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/dortmund-feuerwerkskoerper-polizei-illegaler-verkauf-gxe" target="_blank" rel="noopener">Silvester: Polizei findet tonnenweise Feuerwerkskörper für illegalen Verkauf</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>30.12. 23:45</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/haftbefehl-gegen-bewohner-nach-hauseinsturz-in-leverkusen-erlassen" target="_blank" rel="noopener">Hauseinsturz in Leverkusen: Bewohner nach Hauseinsturz in Leverkusen unter Mordverdacht</a></h3>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Krieg · Kuba · Machthaber</strong><span class="count">4 家報紙</span></div><article class="item compact" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>10:06</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/ausland/nordkoreas-kim-sichert-putin-weitere-unterstuetzung-zu_c83dec57-a4a1-45df-9042-b803ded78e88.html" target="_blank" rel="noopener">Nordkoreas Kim sichert Putin weitere Unterstützung zu</a></h3>
+</article>
+<article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>02:55</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/kuba-rum-rache-regimewechsel-bacardis-langer-krieg-gegen-die-machthaber-a-ed71f9a9-6c02-4f31-8caf-d439217db698#ref=rss" target="_blank" rel="noopener">Kuba: Rum, Rache, Regimewechsel – Bacardís langer Krieg gegen die Machthaber</a></h3>
+</article>
+<article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>06:09</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/kuba-verbleib-von-regierungskritiker-manuel-cuesta-morua-unklar-papst-mahnt-dialog-an-a-8671c035-c4dc-419e-bd84-b48d9e73cec9#ref=rss" target="_blank" rel="noopener">Kuba: Verbleib von Regierungskritiker Manuel Cuesta Morúa unklar - Papst mahnt Dialog an</a></h3>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>09:49</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/usa-news-liveblog-kuba-havanna-li.3603183" target="_blank" rel="noopener">USA: Kuba bestreitet formellen Dialog mit den USA</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>30.12. 23:23</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-12/gefangenenaustausch-ukraine-russland-belarus-kriegsgefangene-gxe" target="_blank" rel="noopener">Krieg gegen die Ukraine: Russland und Ukraine setzen großen Gefangenenaustausch fort</a></h3>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Luca · Kunden · Gucci</strong><span class="count">4 家報紙</span></div><article class="item compact" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:53</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/news/chef-vergleicht-gucci-kunden-mit-milchkuehen-aktie-sackt-ab_bfdb1b8c-17d0-45f4-af02-cea99b289c28.html" target="_blank" rel="noopener">Chef vergleicht Gucci-Kunden mit Milchkühen: Aktie sackt ab</a></h3>
+</article>
+<article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 19:52</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wirtschaft/luca-de-meo-gucci-konzernchef-zieht-ueber-seine-besten-kunden-her-a-bbacbf14-7315-4498-bcdb-92969fabb47a#ref=rss" target="_blank" rel="noopener">Luca de Meo: Gucci-Konzernchef zieht über seine besten Kunden her</a></h3>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 22:10</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/gucci-kering-chef-aeusserungen-li.3603054" target="_blank" rel="noopener">Luxusmarke Gucci: Kunden beleidigen? Keine gute Idee</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>00:14</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/wirtschaft/2026-12/gucci-kering-francesca-bellettini-luca-de-meo-video-luxus" target="_blank" rel="noopener">Luca de Meo: Chef von Gucci-Konzern bezeichnet Stammkunden als »verrückt«</a></h3>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Kanzler · Neujahrsansprache · Kurs</strong><span class="count">3 家報紙</span></div><article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>07:07</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/friedrich-merz-fordert-in-neujahrsansprache-geduld-kompromissbereitschaft-und-ausdauer-a-d30f5917-8bf3-4462-84f2-04f03fccf362#ref=rss" target="_blank" rel="noopener">Friedrich Merz fordert in Neujahrsansprache »Geduld, Kompromissbereitschaft und Ausdauer«</a></h3>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>07:11</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/kanzler-merz-neujahrsansprache-zuversicht-li.3602606" target="_blank" rel="noopener">Neujahrsansprache: „Seien wir geduldig, wenn die Demokratie Zeit braucht“</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>07:04</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/neujahrsansprache-friedrich-merz-cdu-politik-der-mitte-reformen-gxe" target="_blank" rel="noopener">Neujahrsansprache von Friedrich Merz: Friedrich Merz ruft für 2027 zu Zuversicht und Geduld auf</a></h3>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Berlin · Linke · Rigaer</strong><span class="count">3 家報紙</span></div><article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>00:16</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben-a-25136c64-4485-44c0-8986-46eb78573625#ref=rss" target="_blank" rel="noopener">Berlin: Aktivisten besetzen seit über einer Woche Büro von Elif Eralp – und wollen bleiben</a></h3>
+</article>
+<article class="item compact" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>02:44</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/elif-eralp-wahlkreisbuero-besetzt-rigaer-strasse-94-linke-berlin-li.3603146" target="_blank" rel="noopener">Linke in Berlin: Aktivisten besetzen seit einer Woche Eralps Wahlkreisbüro</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>01:45</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/koalitionsverhandlungen-berlin-linke-gruene-spd" target="_blank" rel="noopener">Regierungsbildung in Berlin: Noch keine vollständige Einigung bei Koalitionsverhandlungen in Berlin</a></h3>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Kuba · Miguel · Präsident</strong><span class="count">2 家報紙</span></div><article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>05:35</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/kuba-wird-nicht-vor-dem-imperium-knien-schwoert-der-praesident-im-radio-a-c162db71-58fe-4e2e-898b-385c44c0ebfd#ref=rss" target="_blank" rel="noopener">Kuba wird nicht »vor dem Imperium knien«, schwört der Präsident im Radio</a></h3>
+</article>
+<article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 20:28</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/kuba-bundesregierung-sieht-keine-voelkerrechtliche-grundlage-fuer-us-angriff-auf-kuba-a-3e564d9b-920c-4887-ace0-f4bfa6ffa0dc#ref=rss" target="_blank" rel="noopener">Kuba: Bundesregierung sieht keine völkerrechtliche Grundlage für US-Angriff auf Kuba</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>05:36</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-12/kuba-usa-miguel-diaz-canel-marco-rubio-raul-guillermo-rodriguez-castro" target="_blank" rel="noopener">US-Angriff auf Kuba: Kubas Präsident ruft sein Volk zur Einheit auf</a></h3>
+</article></div><div class="cluster"><div class="clhead"><strong lang="de">Brandkatastrophe · Crans-Montana</strong><span class="count">2 家報紙</span></div><article class="item compact" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>03:59</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/brandkatastrophe-crans-montana-ich-sehe-wieder-ein-wenig-licht-a-842a7c18-ab89-47a0-8df3-703c627e6ab6#ref=rss" target="_blank" rel="noopener">Brandkatastrophe Crans-Montana: »Ich sehe wieder ein wenig Licht«</a></h3>
+</article>
+<article class="item compact" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>10:30</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/news/2026-12/31/ein-jahr-nach-crans-montana-wie-rheinland-pfalz-opfern-half" target="_blank" rel="noopener">Brandkatastrophe in einer Bar: Ein Jahr nach Crans-Montana: Wie Rheinland-Pfalz Opfern half</a></h3>
+</article></div></div></section>
+<section id="politik"><h2>德國政治 <span>Politik Deutschland</span></h2><div class="grid"><article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>09:49</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/usa-news-liveblog-kuba-havanna-li.3603183" target="_blank" rel="noopener">USA: Kuba bestreitet formellen Dialog mit den USA</a></h3>
+<p class="teaser" lang="de">Nach dem Militärangriff betont US-Präsident Trump die intensiven Gespäche mit der Regierung in Havanna. Dort werden Verhandlungen oder strukturierter bilateraler Austausch jedoch dementiert.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>07:54</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/heimkosten-pflegebeduerftige-pflegeversicherung-wohngeld-nrw" target="_blank" rel="noopener">Heimkosten für Pflegebedürftige: NRW-Gesundheitsminister fordert Wohngeld für Pflegeheimbewohner</a></h3>
+<p class="teaser" lang="de">Der CDU-Politiker Karl-Josef Laumann will Bewohner von Pflegeheimen mit Steuergeldern entlasten. Einen SPD-Vorschlag hält er für unbezahlbar.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>07:04</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/neujahrsansprache-friedrich-merz-cdu-politik-der-mitte-reformen-gxe" target="_blank" rel="noopener">Neujahrsansprache von Friedrich Merz: Friedrich Merz ruft für 2027 zu Zuversicht und Geduld auf</a></h3>
+<p class="teaser" lang="de">Der Kanzler beschwört in seiner Neujahrsansprache einen Kurs der Mitte. Für die »vielen kleinen Schritte« bei den Reformen bittet er um Verständnis.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>02:44</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/elif-eralp-wahlkreisbuero-besetzt-rigaer-strasse-94-linke-berlin-li.3603146" target="_blank" rel="noopener">Linke in Berlin: Aktivisten besetzen seit einer Woche Eralps Wahlkreisbüro</a></h3>
+<p class="teaser" lang="de">Seit einer Woche halten Sympathisanten der Hausbesetzer in der Rigaer Straße 94 das Wahlkreisbüro der Linke-Fraktionschefin besetzt. Bisher will Eralp die Polizei nicht einschalten.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>02:06</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/liveblog-nahost-libanon-israel-drone-bus-waffenlieferung-hisbollah-li.3600447" target="_blank" rel="noopener">Krieg in Nahost: Israelischer Angriff auf Bus nahe Tripoli – angebliche Waffenlieferung</a></h3>
+<p class="teaser" lang="de">Eine israelische Drohne feuert im Norden Libanons zwei Raketen auf einen Bus, der Waffen für die Hisbollah transportiert haben soll.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>01:45</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/koalitionsverhandlungen-berlin-linke-gruene-spd" target="_blank" rel="noopener">Regierungsbildung in Berlin: Noch keine vollständige Einigung bei Koalitionsverhandlungen in Berlin</a></h3>
+<p class="teaser" lang="de">Am 4. Januar wollen Linke, Grüne und SPD ihren Koalitionsvertrag für Berlin vorstellen. Die Parteien haben sich bisher aber noch nicht komplett geeinigt.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:40</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/meinung/trump-wirft-taiwan-vor-den-bus-deutschland-ist-machtlos_3d744741-21a9-46b5-8c99-e274c1c6e097.html" target="_blank" rel="noopener">„Trump wirft Taiwan vor den Bus“ – Deutschland ist machtlos</a></h3>
+<p class="teaser" lang="de">Im Falle eines chinesischen Angriffs auf Taiwan könnten die USA „nichts dagegen tun“ – mit diesen Worten sorgte US-Präsident Donald Trump für Empörung. In Gesprächen mit China verfüge Trump dennoch über ein Faustpfand, analysiert FOCUS-online-Chefkorrespondent Ulrich Reitz. …</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>00:27</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/politik/news-ansturm-auf-tankstellen-suche-in-leverkusen-beendet-bundesregierung-kritisiert-us-angriff-auf-kuba-li.3603117" target="_blank" rel="noopener">SZ am Abend: News vom 30. Dezember 2026</a></h3>
+<p class="teaser" lang="de">SZ am Abend.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>00:16</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben-a-25136c64-4485-44c0-8986-46eb78573625#ref=rss" target="_blank" rel="noopener">Berlin: Aktivisten besetzen seit über einer Woche Büro von Elif Eralp – und wollen bleiben</a></h3>
+<p class="teaser" lang="de">Ausgerechnet die Linksjugend hilft dabei, das Büro von Elif Eralp zu kapern: im Protest gegen die Räumung an der Rigaer – und gegen eine Koalition mit SPD und Grünen. Die Partei lässt sie gewähren.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>00:05</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/news-des-tages-hacker-angriff-auf-google-boris-pistorius-preise-fuer-sprit-und-bahntickets-a-cbe034e7-68b8-47bf-b46a-4e09e67f0acc#ref=rss" target="_blank" rel="noopener">News des Tages: Hacker-Angriff auf Google, Boris Pistorius, Preise für Sprit und Bahntickets</a></h3>
+<p class="teaser" lang="de">Hacker erbeuten womöglich Googles KI-Kronjuwelen. Pistorius bringt geheimen Militärplan vor Regierungsübernahme der AfD in Sicherheit. Und für Autofahrer und Bahnfahrer wird es teurer. Das ist die Lage am Mittwochabend.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>30.12. 23:57</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/deutschland/namentliche-abstimmung-haette-siegmund-wahl-wohl-verhindert_33e8b761-72e1-40a9-80a2-86dd707cb3da.html" target="_blank" rel="noopener">„Namentliche Abstimmung hätte Siegmund-Wahl wohl verhindert“</a></h3>
+<p class="teaser" lang="de">SPD-Politiker Dirk Wiese fordert, dass Regierungschefs namentlich gewählt werden. Politikwissenschaftler Jürgen W. Falter von der Uni Mainz warnt im Interview mit FOCUS online vor einem gefährlichen Eingriff. Die geheime Wahl Siegmunds sei rechtmäßig.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>30.12. 23:54</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/ausland/metas-ki-chef-erklaert-warum-menschen-ueberfluessig-werden_a0e2cc74-8e46-4e7c-950f-bcda912d6274.html" target="_blank" rel="noopener">Metas KI-Chef erklärt, warum Menschen überflüssig werden</a></h3>
+<p class="teaser" lang="de">Meta-Chef Mark Zuckerberg verspricht, dass KI Menschen bei der Arbeit unterstützen soll. Doch sein KI-Chef Alexandr Wang zeichnet hinter verschlossenen Türen ein ganz anderes Zukunftsbild.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>30.12. 23:24</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/bima-militaerische-liegenschaften-reserve-bundeswehr-moratorium-gxe" target="_blank" rel="noopener">Bundeswehr: Bund gibt ehemals militärische Liegenschaften für zivile Nutzung frei</a></h3>
+<p class="teaser" lang="de">Mit Ablauf eines Moratoriums gibt der Bund 99 ehemals militärische Liegenschaften frei. 115 Liegenschaften werden als Reserve für die Bundeswehr vorgehalten.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>30.12. 23:19</time></div>
+<h3 lang="de"><a href="https://www.focus.de/politik/ausland/panamakanal-trump-wird-von-panamas-praesident-korrigiert_026b53ba-4b2b-4d4b-ba69-18e2042a2acc.html" target="_blank" rel="noopener">Panamakanal: Trump wird von Panamas Präsident korrigiert</a></h3>
+<p class="teaser" lang="de">US-Präsident Donald Trump sorgte mit einer Aussage zum Panamakanal für Widerspruch von Präsident José Raúl Mulino.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 21:26</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-bundesregierung-behaelt-sich-nach-geplantem-anschlag-diplomatische-schritte-vor-a-b0ef8f14-6e05-41aa-82de-91f0fc18fe99#ref=rss" target="_blank" rel="noopener">Baden-Württemberg: Bundesregierung behält sich nach geplantem Anschlag diplomatische Schritte vor</a></h3>
+<p class="teaser" lang="de">Nach einem geplanten Anschlag auf eine Rüstungsfirma in Südbaden führt die Spur nach Russland. Der Vorsitzende des Verteidigungsausschusses äußert sich alarmiert.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 20:28</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/kuba-bundesregierung-sieht-keine-voelkerrechtliche-grundlage-fuer-us-angriff-auf-kuba-a-3e564d9b-920c-4887-ace0-f4bfa6ffa0dc#ref=rss" target="_blank" rel="noopener">Kuba: Bundesregierung sieht keine völkerrechtliche Grundlage für US-Angriff auf Kuba</a></h3>
+<p class="teaser" lang="de">Die Bundesregierung war zunächst zögerlich mit Kritik am US-Angriff auf Kuba. Nun distanziert sich Deutschland stärker und fordert alle Beteiligten auf, das Völkerrecht zu achten.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>30.12. 20:15</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/grenzkontrollen-luxemburg-ovg-rheinland-pfalz-bundespolizei-gxe" target="_blank" rel="noopener">Grenzkontrollen zu Luxemburg: Grenzkontrollen an deutsch-luxemburgischer Grenze 2025 rechtmäßig</a></h3>
+<p class="teaser" lang="de">Von März bis September 2025 kontrollierte Deutschland die Grenze zu Luxemburg – das war laut Oberverwaltungsgericht rechtmäßig. Die Vorinstanz hatte anders geurteilt.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 20:00</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/politik/deutschland/afd-vier-tipps-wie-gesunder-menschenverstand-gegen-die-afd-wirkt-a-8822de6e-4937-4725-b0af-7d47b9f83c4a#ref=rss" target="_blank" rel="noopener">AfD: Vier Tipps, wie gesunder Menschenverstand gegen die AfD wirkt - Kolumne</a></h3>
+<p class="teaser" lang="de">Es herrscht Unsicherheit, wie man mit der AfD umgehen sollte. Ein Ratgeber.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>30.12. 18:07</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/deutschland/2026-12/verfassungsgericht-sieht-rechte-zweier-asylbewerberinnen-verletzt" target="_blank" rel="noopener">Klage von Asylbewerberinnen: Verfassungsgericht sieht Rechte zweier Asylbewerberinnen verletzt</a></h3>
+<p class="teaser" lang="de">In Grenzverfahren am Flughafen wurden Asylanträge zweier genitalverstümmelter Frauen abgelehnt. Sie zogen vor das Bundesverfassungsgericht, das ihrer Beschwerde stattgab.</p>
+</article></div></section>
+<section id="ausland"><h2>國際 <span>Ausland</span></h2><div class="grid"><article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>10:08</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/zahl-der-toten-nach-explosionen-in-serbien-auf-21-gestiegen-a-a423bfad-44a4-4275-8c1b-5cfcb62cfa18#ref=rss" target="_blank" rel="noopener">Zahl der Toten nach Explosionen in Serbien auf 21 gestiegen</a></h3>
+<p class="teaser" lang="de">Fast 200 Häuser wurden vollständig zerstört, als es in einem serbischen Sprengstoffwerk zu einer Serie von Detonationen kam. Nun ist ein weiteres Opfer im Krankenhaus gestorben.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>09:30</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-12/sprengstofffabrik-prva-iskra-baric-explosion-serbien-gru" target="_blank" rel="noopener">Serbien: Zahl der Toten nach Explosionen in Sprengstoffwerk steigt auf 21</a></h3>
+<p class="teaser" lang="de">Nach der Explosionskatastrophe in Serbien ist ein weiteres Opfer gestorben. Sachverständige zählen fast 200 vollständig zerstörte Häuser.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>07:22</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/brasilien-keine-haftverkuerzung-fuer-ex-praesident-jair-bolsonaro-a-d4500705-964b-4148-9197-a4d7eaeea78a#ref=rss" target="_blank" rel="noopener">Brasilien: Keine Haftverkürzung für Ex-Präsident Jair Bolsonaro</a></h3>
+<p class="teaser" lang="de">Kein Rabatt für Jair Bolsonaro: Brasiliens Justiz bleibt bei der vollen Strafe für den Putschversuch im Jahr 2022. Der Ex-Präsident verbringt seine Haft aus gesundheitlichen Gründen im Hausarrest.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>06:09</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/kuba-verbleib-von-regierungskritiker-manuel-cuesta-morua-unklar-papst-mahnt-dialog-an-a-8671c035-c4dc-419e-bd84-b48d9e73cec9#ref=rss" target="_blank" rel="noopener">Kuba: Verbleib von Regierungskritiker Manuel Cuesta Morúa unklar - Papst mahnt Dialog an</a></h3>
+<p class="teaser" lang="de">»Wir haben weder einen Lebensbeweis noch wissen wir, wo er sich aufhält«: Angehörige bangen um den kubanischen Regierungskritiker Manuel Cuesta Morúa. Derweil fordert Papst Leo einen konstruktiven Dialog zwischen den USA und Kuba.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>05:36</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-12/kuba-usa-miguel-diaz-canel-marco-rubio-raul-guillermo-rodriguez-castro" target="_blank" rel="noopener">US-Angriff auf Kuba: Kubas Präsident ruft sein Volk zur Einheit auf</a></h3>
+<p class="teaser" lang="de">»Kein Angriff wird uns auseinanderbringen«: Miguel Díaz-Canel ruft dazu auf, dem US-Druck standzuhalten. Laut Kubas Außenministerium gibt es derzeit keine Verhandlungen.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>05:35</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/kuba-wird-nicht-vor-dem-imperium-knien-schwoert-der-praesident-im-radio-a-c162db71-58fe-4e2e-898b-385c44c0ebfd#ref=rss" target="_blank" rel="noopener">Kuba wird nicht »vor dem Imperium knien«, schwört der Präsident im Radio</a></h3>
+<p class="teaser" lang="de">Miguel Díaz-Canel attackiert die Trump-Regierung – und die kubanische Exilgemeinde in Miami um US-Außenminister Marco Rubio. Die bezeichnet er als »Mafia«.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>05:20</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-12/jair-bolsonaro-haftstrafe-putschversuch-alexandre-de-moraes" target="_blank" rel="noopener">Putschversuch nach Wahlniederlage: Gericht in Brasilien lehnt Haftverkürzung für Jair Bolsonaro ab</a></h3>
+<p class="teaser" lang="de">Der brasilianische Ex-Präsident muss seine Haftstrafe in ganzer Länge absitzen. Das oberste Gericht Brasiliens weist die von seinen Anwälten geforderte Verkürzung zurück.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>04:58</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/ukraine-russland-krieg-grosse-teile-von-kyjiw-ohne-strom-wolodymyr-selenskyj-fordert-us-reaktion-a-64d64c55-ceb8-48f6-976c-aa79f0e9c84e#ref=rss" target="_blank" rel="noopener">Ukraine-Russland-Krieg: Große Teile von Kyjiw ohne Strom – Wolodymyr Selenskyj fordert US-Reaktion</a></h3>
+<p class="teaser" lang="de">Kurz vor einer zweitägigen Waffenruhe beklagt die Ukraine einen großflächigen Angriff Russlands. Viele Bürger der Hauptstadt sitzen im Dunkeln. Präsident Selenskyj richtet deutliche Worte an Donald Trump.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>04:03</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog" target="_blank" rel="noopener">Krieg gegen die Ukraine: Großteil Kyjiws nach Raketenangriffen ohne Strom</a></h3>
+<p class="teaser" lang="de">Wenige Stunden vor Beginn einer Waffenruhe sind weite Teile Kyjiws von der Stromversorgung abgeschnitten. Russland kündigt neue Verhandlungen im Januar an. Das Liveblog</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>03:59</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/ausland/brandkatastrophe-crans-montana-ich-sehe-wieder-ein-wenig-licht-a-842a7c18-ab89-47a0-8df3-703c627e6ab6#ref=rss" target="_blank" rel="noopener">Brandkatastrophe Crans-Montana: »Ich sehe wieder ein wenig Licht«</a></h3>
+<p class="teaser" lang="de">Fünfzig Prozent seiner Haut sind verbrannt. Leonardo überlebte die Brandkatastrophe von Crans-Montana nur knapp, 41 Menschen starben in der Silvesternacht. Im Video spricht er über seinen Weg zurück ins Leben.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>30.12. 23:23</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-12/gefangenenaustausch-ukraine-russland-belarus-kriegsgefangene-gxe" target="_blank" rel="noopener">Krieg gegen die Ukraine: Russland und Ukraine setzen großen Gefangenenaustausch fort</a></h3>
+<p class="teaser" lang="de">Je 350 Ukrainer und Russen kehren in ihre jeweilige Heimat zurück. Die Freilassung von insgesamt 3.404 Gefangenen soll um weitere 1.000 Menschen ausgeweitet werden.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>30.12. 20:38</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/politik/ausland/2026-12/us-angriff-kuba-donald-trump-drohnen-militaer-fabian-hoffmann" target="_blank" rel="noopener">US-Angriff auf Kuba: »Eine unmittelbare Bedrohung sehe ich nicht«</a></h3>
+<p class="teaser" lang="de">Donald Trump rechtfertigt den Angriff auf Kuba mit dem Drohnenprogramm des Landes. Der Militärexperte Fabian Hoffmann erklärt, warum er die Gefahr für überschaubar hält.</p>
+</article></div></section>
+<section id="wirtschaft"><h2>經濟 <span>Wirtschaft</span></h2><div class="grid"><article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>07:10</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/geld/2026-12/abschlaege-vorzeitiger-renteneintritt-rente-2025-reform" target="_blank" rel="noopener">Rente: Frührentner müssen mit höheren Abschlägen rechnen</a></h3>
+<p class="teaser" lang="de">Wer früher aus der Lohnarbeit austritt, muss mit immer höheren Kürzungen leben. Die Linke sieht darin »massive Folgen« für Rentnerinnen und Rentner.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>03:39</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/2027/01/bali-time-chamber-maennlichkeit-retreat-manosphere-frauen" target="_blank" rel="noopener">Bali Time Chamber: Wehe, du kommst als Alphamann zurück!</a></h3>
+<p class="teaser" lang="de">Keine Frauen, aber ein Kilogramm Fleisch am Tag: Die Bali Time Chamber verspricht reinste Männlichkeit. Wer sucht die? Neben unserem Autor (letztes Steak vor 15 Jahren)?</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:58</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/seit-etwa-einem-jahr-weht-der-wind-spuerbar-rauer-traditionscafe-schliesst-endgueltig-nach-neun-jahren_26f4869c-4221-4904-b21b-4651c7433977.html" target="_blank" rel="noopener">„Seit etwa einem Jahr weht der Wind spürbar rauer“: Traditionscafé schließt endgültig nach neun Jahren</a></h3>
+<p class="teaser" lang="de">Nach dem vierten Advent ist Schluss: Das Hamburger Café Beerental schließt nach 15 Jahren. Wirtschaftliche Sorgen und Personalmangel zwangen Inhaberin Nicole Günther zur Aufgabe.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:53</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/news/chef-vergleicht-gucci-kunden-mit-milchkuehen-aktie-sackt-ab_bfdb1b8c-17d0-45f4-af02-cea99b289c28.html" target="_blank" rel="noopener">Chef vergleicht Gucci-Kunden mit Milchkühen: Aktie sackt ab</a></h3>
+<p class="teaser" lang="de">Reiche Kunden sind „Verrückte“ und können gemolken werden „wie Kühe“: Abfällige Bemerkungen von Kering-Chef Luca de Meo über gut betuchte Kunden der Luxusmarke Gucci haben der Aktie des französischen Konzerns zugesetzt.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:12</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/fluggesellschaft-bot-50-passagieren-je-7469-euro-wenn-sie-nicht-von-dallas-nach-shanghai-mitfliegen_1c799af8-4cc0-4ce4-8a91-b404b4d9122e.html" target="_blank" rel="noopener">Fluggesellschaft bot 50 Passagieren je 7469 Euro, wenn sie nicht von Dallas nach Shanghai mitfliegen</a></h3>
+<p class="teaser" lang="de">Wegen starker Gegenwinde musste American Airlines bei einem Flug nach Shanghai Gewicht einsparen. 50 Freiwillige verzichteten für bis zu 7469 Euro und einen Ersatzflug auf ihre Plätze.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:11</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/haustechnikfirma-inhaber-marvin-verdient-4000-euro-im-monat_54e65f20-8241-43ab-a04d-5225b08861f9.html" target="_blank" rel="noopener">Haustechnikfirma-Inhaber Marvin verdient 4000 Euro im Monat</a></h3>
+<p class="teaser" lang="de">Marvin ist Handwerker durch und durch, greift aber selbst nur noch selten zum Werkzeug: Der 32-Jährige führt seit 2022 eine Haustechnikfirma in Lübbecke. Die Verantwortung für das Unternehmen und lange Arbeitstage gehen zulasten seiner Familie. Doch das Gehalt stimmt.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>01:08</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/wirtschaft/2026-12/solarenergie-photovoltaik-deutschland-rekord-pv-anlagen-2026" target="_blank" rel="noopener">Energiewende: Solarausbau steigt auf neuen Höchststand</a></h3>
+<p class="teaser" lang="de">In diesem Jahr hat die Erzeugung von Solarstrom erstmals die Marke von 100 Terawattstunden überschritten. Die installierte Leistung ist um 15 Prozent gestiegen.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:06</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/karriere/habe-stundenlang-hamburger-eingepackt-michael-fuehrt-nach-44-jahren-54-mcdonald-s-filialen_16bd64f7-c712-4eee-9212-966895d1fcdd.html" target="_blank" rel="noopener">„Habe stundenlang Hamburger eingepackt“: Michael führt nach 44 Jahren 54 McDonald’s-Filialen</a></h3>
+<p class="teaser" lang="de">Nach 44 Jahren übergibt McDonald’s-Unternehmer Michael Heinritzi den Großteil seines Filialimperiums. Er hahttps://vibe.burda-forward.de/articlestte mit dem Einpacken von Burgern begonnen.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:02</time></div>
+<h3 lang="de"><a href="https://www.focus.de/finanzen/lampantoel-statt-extra-nativ-olivenoel-behoerden-stellen-931-liter-sicher_41e5b6da-6d45-449e-ac19-a69908a91373.html" target="_blank" rel="noopener">Lampantöl statt „extra nativ“ Olivenöl: Behörden stellen 931 Liter sicher</a></h3>
+<p class="teaser" lang="de">Im Hafen von Brindisi wurde Olivenöl als „extra nativ“ deklariert – doch die Analyse ergab Lampantöl. Die Behörden beschlagnahmten 931 Liter.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>00:34</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/geld/2026-12/cyberangriff-hanseatic-bank-hamburg-online-banking-kundendaten" target="_blank" rel="noopener">Hamburg: Hanseatic Bank meldet Cyberangriff</a></h3>
+<p class="teaser" lang="de">Ein Cyberangriff hat auch personenbezogene Daten von Kunden der Hanseatic Bank getroffen. Ein finanzieller Schaden sei aber nicht entstanden. Die Bank erstattete Anzeige.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>00:14</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/wirtschaft/2026-12/gucci-kering-francesca-bellettini-luca-de-meo-video-luxus" target="_blank" rel="noopener">Luca de Meo: Chef von Gucci-Konzern bezeichnet Stammkunden als »verrückt«</a></h3>
+<p class="teaser" lang="de">Der Chef des Luxuskonzerns Kering muss sich für abschätzige Worte über Stammkunden entschuldigen. Er hatte sie mit Milchkühen verglichen, die »eine Art Krankheit« hätten.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 22:52</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b#ref=rss" target="_blank" rel="noopener">BGH: Tesla-Fahrer bekommt nach Unfall kein Extrageld für teureres Modell</a></h3>
+<p class="teaser" lang="de">Nach einem unverschuldeten Unfall wollte ein Tesla-Fahrer von der Versicherung ein neues Auto bezahlt bekommen. Sein bisheriges Modell war nicht lieferbar, er orderte ein teureres. Der BGH bremste den Mann nun.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 22:43</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/oezlem-tuereci-ugur-sahin-biontech-gruendung-arife-li.3602511" target="_blank" rel="noopener">Biotechnologie: Das Comeback der Biontech-Gründer beginnt mit einem Zerwürfnis</a></h3>
+<p class="teaser" lang="de">Uğur Şahin und Özlem Türeci wollen mit ihrer neuen Firma Arife noch einmal Großes wagen. Doch die Trennung von Biontech verläuft offenbar alles andere als harmonisch.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 22:10</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/gucci-kering-chef-aeusserungen-li.3603054" target="_blank" rel="noopener">Luxusmarke Gucci: Kunden beleidigen? Keine gute Idee</a></h3>
+<p class="teaser" lang="de">Konzernchef de Meo nennt Gucci-Kunden „Verrückte“, die man „bis zur Erschöpfung wie die Kühe gemolken hat“. Das löst scharfe Kritik aus und lässt den Börsenkurs absacken.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 22:03</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027-a-739a98eb-7994-4ebc-8ecb-e4f4e379bae7#ref=rss" target="_blank" rel="noopener">Solaranlagen: Noch keine EU-Genehmigung für Förderung ab 2027</a></h3>
+<p class="teaser" lang="de">Ab 1. Januar droht beim Kauf einer neuen Solaranlage eine Förderlücke. Grund ist die ausstehende EU-Genehmigung für das neue EEG. Die Grünen machen Wirtschaftsministerin Reiche verantwortlich.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 21:03</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/reden-wir-ueber-geld-ich-muss-so-malen-auch-wenn-keiner-meine-arbeiten-kaufen-wuerde-li.3583010" target="_blank" rel="noopener">Reden wir über Geld: „Ich muss so malen, auch wenn keiner meine Arbeiten kaufen würde“</a></h3>
+<p class="teaser" lang="de">Der Leipziger Maler Michael Triegel über seinen altmeisterlichen Stil, die Mechanismen des Kunstmarkts und darüber, warum er gerne das Porträt von Angela Merkel für das Bundeskanzleramt gemalt hätte.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 21:02</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/schokolade-preis-kakao-elfenbeinkueste-ghana-fairtrade-li.3599520" target="_blank" rel="noopener">Konsum: Schokolade im Supermarkt kostet mehr – doch die Kakaobauern verdienen weniger</a></h3>
+<p class="teaser" lang="de">Um 57 Prozent hat die Elfenbeinküste den staatlich garantierten Erzeugerpreis für Kakao gesenkt. So bleibt bei den Bauern noch weniger hängen als bisher schon. Sind Fairtrade-Vereinbarungen eine Lösung?</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 20:40</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/hackerangriff-google-gemini-ki-modelle-cybersicherheit-li.3602868" target="_blank" rel="noopener">Technologie: Hackerangriff auf Googles Kronjuwelen</a></h3>
+<p class="teaser" lang="de">Am Weihnachtsabend stehlen Hacker Google womöglich zwei seiner fortschrittlichsten Sprachmodelle. Besonders eines davon kann in falschen Händen viel Schaden anrichten.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 20:38</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wirtschaft/spritpreisdeckel-stromsteuer-solarfoerderung-tankrabatt-2027-li.3599506" target="_blank" rel="noopener">Energie: Spritpreisdeckel, Solarförderung, Stromsteuer: Das ändert sich 2027</a></h3>
+<p class="teaser" lang="de">Werden Kraftstoffe und Strom dann günstiger? Und wie schnell sollte man noch eine neue Photovoltaik-Anlage installieren? Ein Überblick zum Jahreswechsel.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 19:52</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wirtschaft/luca-de-meo-gucci-konzernchef-zieht-ueber-seine-besten-kunden-her-a-bbacbf14-7315-4498-bcdb-92969fabb47a#ref=rss" target="_blank" rel="noopener">Luca de Meo: Gucci-Konzernchef zieht über seine besten Kunden her</a></h3>
+<p class="teaser" lang="de">»Es muss eine Art Pathologie vorliegen«: Was Luca de Meo über die elitären Vorzeigekunden von Gucci sagt, ist nicht schmeichelhaft. Und offenbar geschäftsschädigend.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 17:41</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen-a-6e3c6df9-063a-4399-8acd-5388b359a468#ref=rss" target="_blank" rel="noopener">Vermögen: Wie unbekannte US-Millionäre zu ihrem Reichtum kommen</a></h3>
+<p class="teaser" lang="de">Multimilliardäre wie Elon Musk mögen superreich und berühmt sein. Doch das Vermögen weitgehend unbekannter US-Millionäre ist zusammengenommen um ein Vielfaches höher. Ihren Reichtum verdanken sie oft vergleichsweise langweiligen Firmen.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 15:04</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wirtschaft/soziales/dinosaurier-des-jahres-negativpreis-fuer-energiepolitik-der-bundesregierung-a-34d289d7-3278-42ad-ab65-6ad4599cbef4#ref=rss" target="_blank" rel="noopener">Dinosaurier des Jahres: Negativpreis für Energiepolitik der Bundesregierung</a></h3>
+<p class="teaser" lang="de">Der Nabu zeichnet die Bundesregierung als »Dinosaurier des Jahres« aus. Neue Gaskraftwerke und Hürden für Wind- und Solarenergie gefährden aus seiner Sicht das Klima. Und das Wirtschaftswachstum.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 14:20</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94#ref=rss" target="_blank" rel="noopener">LNG: Was der Stopp russischer Gasimporte für die EU bedeutet</a></h3>
+<p class="teaser" lang="de">Die EU kappt mit dem neuen Jahr alle Gaslieferungen aus Russland. Damit endet eine 80-jährige Beziehung, die Europa erpressbar machte. Doch sehr viel besser wird die Lage nicht.</p>
+</article></div></section>
+<section id="kultur"><h2>文化・藝文 <span>Kultur &amp; Feuilleton</span></h2><div class="grid"><article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>05:31</time></div>
+<h3 lang="de"><a href="https://www.focus.de/kultur/kino-tv/serienfinale-babylon-berlin-verabschiedet-sich-mit-millionen-erfolg_9db73dec-0a50-44a3-916e-8b0c951002f7.html" target="_blank" rel="noopener">Serienfinale: „Babylon Berlin“ verabschiedet sich mit Millionen-Erfolg</a></h3>
+<p class="teaser" lang="de">„Babylon Berlin“ gehört zu den erfolgreichsten Produktionen des Jahres in der ARD‑Mediathek. Knapp 18 Millionen Abrufe entfallen allein auf die acht Folgen der finalen Staffel.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>04:56</time></div>
+<h3 lang="de"><a href="https://www.focus.de/kultur/kino-tv/erstmals-nach-ralph-siegels-tod-nicole-singt-ein-bisschen-frieden-beim-silvester-schlagerbooom_78a97704-b947-4bb5-86ff-06fdcfa7756b.html" target="_blank" rel="noopener">Erstmals nach Ralph Siegels Tod: Nicole singt „Ein bisschen Frieden“ beim „Silvester-Schlagerbooom“</a></h3>
+<p class="teaser" lang="de">Nicole steht beim Silvester-Schlagerbooom ein besonderer Auftritt bevor. Gemeinsam mit John Kelly singt sie erstmals seit dem Tod von Ralph Siegel „Ein bisschen Frieden“ im Fernsehen.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>04:20</time></div>
+<h3 lang="de"><a href="https://www.focus.de/kultur/stars/motsi-mabuse-blickt-auf-ein-bewegendes-jahr-zurueck-es-hat-unglaublich-wehgetan_0a75329f-4cd8-48bb-9133-35e0614f65be.html" target="_blank" rel="noopener">Motsi Mabuse blickt auf ein bewegendes Jahr zurück: „Es hat unglaublich wehgetan“</a></h3>
+<p class="teaser" lang="de">Motsi Mabuse musste in diesem Jahr offenbar einige schmerzhafte Erfahrungen machen. Kurz vor dem Jahreswechsel blickt die „Let’s Dance“-Jurorin mit emotionalen Worten auf 2026 zurück.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>03:58</time></div>
+<h3 lang="de"><a href="https://www.focus.de/kultur/stars/nach-chemotherapie-katy-karrenbauer-zeigt-kurzhaar-frisur-gewoehnungsbeduerftig_4ca17fca-5c4b-41ad-867f-5751722ce889.html" target="_blank" rel="noopener">Nach Chemotherapie: Katy Karrenbauer zeigt Kurzhaar-Frisur - „Gewöhnungsbedürftig“</a></h3>
+<p class="teaser" lang="de">Katy Karrenbauer hat sich von ihren langen Haaren verabschiedet. Nach ihrer zweiten Chemotherapie trägt der „Hinter Gittern“-Star nun einen Kurzhaarschnitt. Auf Instagram spricht sie auch über die Nebenwirkungen der Behandlung.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>03:36</time></div>
+<h3 lang="de"><a href="https://www.focus.de/kultur/kino-tv/kuenstliche-stimmung-florian-silbereisen-kritisiert-aufgezeichnete-silvester-shows_39644baf-d465-443c-949e-f31c31069dc0.html" target="_blank" rel="noopener">„Künstliche Stimmung“: Florian Silbereisen kritisiert aufgezeichnete Silvester-Shows</a></h3>
+<p class="teaser" lang="de">Florian Silbereisen will an Silvester echte Partystimmung statt Fernseh-Kulisse. Deshalb besteht er beim „Silvester-Schlagerbooom“ auf eine Live-Übertragung.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>03:09</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/kultur/tv/fabian-koester-berichtet-von-morddrohungen-nur-nach-interviews-mit-afd-politikern-a-43a964fa-9a2d-4f97-b7d5-58ce51700d7e#ref=rss" target="_blank" rel="noopener">Fabian Köster berichtet von Morddrohungen »nur nach Interviews mit AfD-Politikern«</a></h3>
+<p class="teaser" lang="de">ZDF-»heute-show«-Reporter Fabian Köster führt Politiker aller Parteien aufs Glatteis, aber nur manchmal erhält er extreme Reaktionen. Über die politische Lage im Land fällte der Comedian in einem Interview ein klares Urteil.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>03:07</time></div>
+<h3 lang="de"><a href="https://www.focus.de/kultur/stars/yellowstone-star-marlin-boots-southerland-80-ist-tot_5641919c-a9e8-46a5-9987-7bd55b6d3d99.html" target="_blank" rel="noopener">„Yellowstone“-Star Marlin „Boots“ Southerland (†80) ist tot</a></h3>
+<p class="teaser" lang="de">Marlin „Boots“ Southerland ist im Alter von 80 Jahren gestorben. Ausgerechnet am ersten Weihnachtsfeiertag musste seine Familie Abschied von dem „Yellowstone“-Star nehmen. Seine Tochter machte seinen Tod öffentlich.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>01:09</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/kultur/schauspielerin-gudrun-ritter-ist-tot-a-352e98a2-eabc-4e40-85f0-f50f8caf8e96#ref=rss" target="_blank" rel="noopener">Gudrun Ritter: Schauspielerin ist tot</a></h3>
+<p class="teaser" lang="de">Sie begann ihre Karriere am Deutschen Theater, später stand sie etwa für »Bella Block« oder den Film »Boxhagener Platz« vor der Kamera: Schauspielerin Gudrun Ritter ist im Alter von 90 Jahren gestorben.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 22:01</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/kultur/kino/dune-3-china-laesst-neuen-teil-nach-streit-um-dalai-lama-kostuem-anlaufen-a-77016d47-336d-4e8c-929a-f3167fb9d4f6#ref=rss" target="_blank" rel="noopener">Dune 3: Nach abgesagter Premiere startet der Film doch in China</a></h3>
+<p class="teaser" lang="de">Die China-Premiere des dritten »Dune«-Films war überraschend abgesagt worden. Ein vom Dalai Lama inspiriertes Kostüm habe »eine rote Linie« überschritten, hieß es. Nun startet das Epos doch in den chinesischen Kinos.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>30.12. 21:44</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/2027/01/kochen-mit-ketchup-holm-friebe-rainer-kirberg-buch" target="_blank" rel="noopener">»Kochen mit Ketchup«: Kochen Sie doch mal was mit Ketchup!</a></h3>
+<p class="teaser" lang="de">Ist Ketchup Trash? Radikal? Oder die demokratischste Soße der Welt? Wir haben diese Fragen mit dem Sachbuchautor Holm Friebe diskutiert – beim Kochen.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 21:30</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/projekte/artikel/kultur/matthias-brandt-deutsche-bahn-interview-schauspieler-verspaetungen-e020747/" target="_blank" rel="noopener">Deutsche Bahn: „Der Arschloch-Faktor in der 1. Klasse ist gewaltig“</a></h3>
+<p class="teaser" lang="de">Matthias Brandt und die Bahn verbindet eine epische Beziehung: Inzwischen wählt der Schauspieler Auftritte im Land danach aus, wo die Bahn gerade (nicht) baut. Zeit für ein Gespräch über das Jahr auf den Schienen.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 21:29</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/kultur/tv/ard-und-zdf-welche-sender-und-programme-im-neuen-jahr-wegfallen-a-99c98bce-2f5c-49c2-b897-e783aa1c862e#ref=rss" target="_blank" rel="noopener">ARD und ZDF: Welche Sender und Programme im neuen Jahr wegfallen</a></h3>
+<p class="teaser" lang="de">Zum Jahreswechsel werden die ARD-Spartensender One, ARD alpha und tagesschau24 eingestellt. Es sind nicht die einzigen großen Einschnitte im Angebot der Öffentlich-Rechtlichen – der Überblick.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 21:25</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/kultur/hermann-luebbe-100-geburtstag-philosoph-li.3602202" target="_blank" rel="noopener">Ideengeschichte: Ein konservativer Optimist</a></h3>
+<p class="teaser" lang="de">Hermann Lübbe ist der Last Man Standing der skeptischen Generation der deutschen Philosophie. Heute feiert er seinen 100. Geburtstag. Sein nervenstarker Liberalismus verdient es, wiederentdeckt zu werden.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 21:21</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/kultur/elfriede-jelinek-letzter-text-achtung-abfahrt-homepage-li.3601879" target="_blank" rel="noopener">Literatur: Kassensturz der Trauer</a></h3>
+<p class="teaser" lang="de">Elfriede Jelinek veröffentlicht auf ihrer Homepage mit „Achtung, Abfahrt!“ ein Requiem zum Tod ihres Mannes: intim, weltumspannend, bewegend. Es soll, sagt die Dichterin, ihr letzter literarischer Text gewesen sein.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 21:18</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/kultur/kunst-museen-fitness-biennale-venedig-li.3590920" target="_blank" rel="noopener">Kunst: Das Bodybildungsbürgertum</a></h3>
+<p class="teaser" lang="de">Zentraler Gegenstand des Ausstellungsjahres 2026 war der menschliche Körper. Er performte, machte Gymnastik oder stand sich die Beine in den Bauch. Ein letztes Aufbäumen des Humanismus?</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 21:15</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/kultur/papst-leo-haustier-der-hund-gottes-max-chow-chow-li.3602878" target="_blank" rel="noopener">Chow-Chow im Vatikan: Der Hund Gottes</a></h3>
+<p class="teaser" lang="de">Bei Papst Leo XIV. wohnt neuerdings ein flauschiger Welpe namens Max. Er wird mit einem Patchwork-Modell umsorgt und darf im Vatikan wohnen, obwohl Haustiere dort eigentlich verboten sind. Warum das Hoffnung spendet.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>30.12. 20:40</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/2027/01/jahresrueckblick-apps-musik-e-scooter" target="_blank" rel="noopener">Jahresrückblicke: Der Druck, Musik so zu hören, dass man später damit angeben kann</a></h3>
+<p class="teaser" lang="de">Spotify Wrapped ist nichts anderes als eine alljährliche Leistungsschau des eigenen Geschmacks, findet unsere Autorin. Sie trumpft lieber mit ihrer E-Scooter-Performance.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 19:09</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/kultur/tugan-sokhiev-dirigent-neujahrskonzert-wiener-philharmoniker-russland-li.3599682" target="_blank" rel="noopener">Tugan Sokhiev und das Neujahrskonzert: „Wieso müssen Künstler Verantwortung tragen für das, was andere verbrechen?“</a></h3>
+<p class="teaser" lang="de">Der aus Russland stammende Spitzendirigent hatte vier Jahre lang keinen Chefposten inne. Schuld daran war der Ukraine-Krieg. Am 1. Januar aber wird er den legendären Auftritt der Wiener Philharmoniker leiten.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 17:56</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/kultur/tv/babylon-berlin-holt-zum-abschied-17-millionen-abrufe-a-69856e65-f99a-4ece-949d-7e06fe6e924c#ref=rss" target="_blank" rel="noopener">»Babylon Berlin«: Letzte Staffel erzielt Rekord mit 17 Millionen Abrufen</a></h3>
+<p class="teaser" lang="de">Mit der fünften Staffel ist die Erfolgsserie »Babylon Berlin« zu Ende gegangen – und hat Rekorde in der ARD-Mediathek aufgestellt. Auch »Die Friesenjunkies« und »Westend Girl« erreichten millionenfache Abrufe.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 14:12</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/kultur/tv/im-trash-tv-wurde-2026-emsig-kopuliert-aber-nirgendwo-so-folgenreich-wie-bei-prominent-verwandt-was-macht-einen-guten-fernsehbums-aus-a-ab3ae91d-04a3-427e-94f7-7900b2a112fc#ref=rss" target="_blank" rel="noopener">»Prominent verwandt«: Was einen guten Fernsehbums im Trash-TV ausmacht</a></h3>
+</article></div></section>
+<section id="wissen"><h2>科學・教育 <span>Wissen &amp; Bildung</span></h2><div class="grid"><article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>01:58</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/gesundheit/2026-12/depression-entzuendungen-koerper-gehirn-ursachen" target="_blank" rel="noopener">Depression und Entzündungen : Depressiv? Vielleicht ist eine Entzündung schuld</a></h3>
+<p class="teaser" lang="de">Entzündungen erfüllen im Körper wichtige Funktionen. Sie können sich aber auch auf Psyche und Gehirn auswirken. Was Fachleute über »entzündliche Depressionen« wissen.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>01:18</time></div>
+<h3 lang="de"><a href="https://www.focus.de/wissen/forscher-entdecken-womoeglich-erdnaechstes-schwarzes-loch_b5b22ff0-9b33-4abe-914b-254b18006026.html" target="_blank" rel="noopener">Forscher entdecken womöglich erdnächstes Schwarzes Loch</a></h3>
+<p class="teaser" lang="de">Ein unsichtbarer Begleiter zwingt einen ausgebrannten Stern auf eine ungewöhnliche Bahn. Seine Schwerkraft verrät ein mögliches Rekordobjekt.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>00:58</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen-a-bafac9f4-6913-4ae2-a68c-aed3ad046b2f#ref=rss" target="_blank" rel="noopener">Hilfe bei Migräne: So können Betroffene lernen, Attacken vorzubeugen</a></h3>
+<p class="teaser" lang="de">Rund zehn Millionen Menschen in Deutschland leiden unter Migräne. Viele Patienten sind nicht optimal versorgt. Dabei hat die Forschung längst gezeigt: Gezielte Methoden können Beschwerden lindern.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 23:37</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wissenschaft/natur/wetterbilanz-2026-des-dwd-nie-gab-es-an-einem-einzigen-tag-so-viele-tornados-a-b0f4cba3-9a2e-4f5e-bc0d-5339fcf30cd3#ref=rss" target="_blank" rel="noopener">Wetterbilanz 2026 des DWD: Nie gab es an einem einzigen Tag so viele Tornados</a></h3>
+<p class="teaser" lang="de">Hitze und Trockenheit haben das Wetter in diesem Jahr bestimmt. Der Deutsche Wetterdienst registrierte gleich mehrere Extreme. Der Klimawandel trägt daran einen großen Anteil.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>30.12. 23:36</time></div>
+<h3 lang="de"><a href="https://www.focus.de/wissen/astronomie-2027-bringt-lange-sternschnuppennaechte-und-die-zweitlaengste-sonnenfinsternis-des-jahrhunderts_445028d8-7ee6-4251-bf70-99bbc19a5ed4.html" target="_blank" rel="noopener">Astronomie: 2027 bringt lange Sternschnuppennächte und die zweitlängste Sonnenfinsternis des Jahrhunderts</a></h3>
+<p class="teaser" lang="de">2027 wird ein spannendes Jahr für Himmelsbeobachter: Im August zieht eine totale Sonnenfinsternis über Spanien und Ägypten. Dazu gibt es Sternschnuppen, eine Mondfinsternis und gut sichtbare Planeten.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>30.12. 21:42</time></div>
+<h3 lang="de"><a href="https://www.focus.de/wissen/interaktive-karte-zeigt-welche-invasiven-arten-vor-ihrer-haustuer-leben_af16d145-5a01-447f-b3c3-a2a0e1819778.html" target="_blank" rel="noopener">Interaktive Karte zeigt, welche invasiven Arten vor Ihrer Haustür leben</a></h3>
+<p class="teaser" lang="de">Waschbären bedrohen seltene Schildkröten, Nilgänse verdrängen heimische Vögel und Asiatische Hornissen machen Jagd auf Bienen: Immer mehr fremde Arten breiten sich in Deutschland aus. Wo sie leben, welche Schäden sie anrichten – und was sich noch tun lässt.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 20:59</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wissenschaft/medizin/gesundheit-warum-geht-jeder-vierte-deutsche-nicht-zur-vorsorge-a-23970c31-0ab6-4692-976a-806abbddbd09#ref=rss" target="_blank" rel="noopener">Gesundheit: Warum geht jeder vierte Deutsche nicht zur Vorsorge?</a></h3>
+<p class="teaser" lang="de">Aktuelle Umfragen zeigen: Millionen Deutsche verzichten auf Vorsorgeuntersuchungen, obwohl sie ihnen zustehen. Woran könnte das liegen?</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 20:43</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/projekte/artikel/wissen/lebenserwartung-deutschland-bayern-sachsen-anhalt-regionale-unterschiede-e656567/" target="_blank" rel="noopener">Regionale Lebenserwartung: Warum Männer in Bayern länger leben als in Sachsen-Anhalt</a></h3>
+<p class="teaser" lang="de">Die Lebenserwartung der Deutschen steigt weiter an, unterscheidet sich aber regional. Zwischen Sachsen-Anhalt und Bayern liegen für Männer mehr als drei Jahre. Warum ist das so? Eine Spurensuche.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 20:38</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/wissen/psychologie-gute-vorsaetze-anstrengung-sinn-gewissenhaftigkeit-li.3602457" target="_blank" rel="noopener">Psychologie: Ohne Mühe wird es fad</a></h3>
+<p class="teaser" lang="de">Gute Vorsätze scheitern oft daran, dass sie anstrengend sind. Dabei würden viele Menschen gerade aus Strapazen etwas Wichtiges schöpfen.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 19:40</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wissenschaft/mensch/weltbevoelkerung-auf-der-erde-leben-jetzt-geschaetzt-8-34-milliarden-menschen-a-505360f1-afd6-4b7e-baa6-5aa64e889969#ref=rss" target="_blank" rel="noopener">Demografie: Weltbevölkerung steigt auf 8,34 Milliarden Menschen</a></h3>
+<p class="teaser" lang="de">Die globale Bevölkerungszahl ist in diesem Jahr weiter gestiegen. Allerdings verlangsamt sich das Wachstum. Zwischen den Weltregionen gibt es enorme Unterschiede.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 19:34</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wissenschaft/medizin/feuerwerk-experten-rechnen-mit-feinstaub-rekord-in-der-silvesternacht-a-92e2b159-03e4-4cde-af20-d602f9516f86#ref=rss" target="_blank" rel="noopener">Silvester: Umweltbundesamt erwartet Rekordwerte bei Feinstaub</a></h3>
+<p class="teaser" lang="de">Böllern macht nicht nur Lärm, es verschmutzt auch die Luft: Das Umweltbundesamt rechnet an Silvester mit den höchsten Feinstaubwerten des Jahres. Immerhin ist das Wetter in diesem Jahr günstig.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>30.12. 18:59</time></div>
+<h3 lang="de"><a href="https://www.focus.de/wissen/weltraum/form-der-wechselwirkung-stern-saugt-atmosphaere-eines-exoplaneten-ab_5783e95d-fb1f-430a-b0c7-b4b34cacdd4b.html" target="_blank" rel="noopener">Form der Wechselwirkung: Stern saugt Atmosphäre eines Exoplaneten ab</a></h3>
+<p class="teaser" lang="de">Beobachtungen zeigen, dass das Magnetfeld eines Sterns die entweichende Atmosphäre eines Exoplaneten einfängt und zum Stern leitet.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>30.12. 18:28</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/wissenschaft/technik/elon-musk-und-seine-firma-spacex-planen-satelliteninternet-fuer-den-mond-a-eff2a034-4a76-4072-8fbb-08187412ac26#ref=rss" target="_blank" rel="noopener">SpaceX: Elon Musk plant Satelliteninternet für künftige Mondmissionen</a></h3>
+<p class="teaser" lang="de">Der Techmilliardär möchte auch den Mond mit Internet versorgen – als Vorbereitung für künftige Missionen. Hunderte Satelliten sind dafür vorgesehen. Die Europäer wollen eine eigene Konstellation aufbauen.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>30.12. 17:14</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/arbeit/2026-12/beruflicher-erfolg-kinder-eltern-erziehung-aufruf" target="_blank" rel="noopener">Beruflicher Erfolg der Kinder: Ist Ihr Kind beruflich sehr erfolgreich?</a></h3>
+<p class="teaser" lang="de">Wenn der Nachwuchs beruflich erfolgreich ist, sind Eltern stolz – oft auch auf sich. Wir wollen von Ihnen wissen: Was haben Sie dazu beigetragen? Erzählen Sie uns davon.</p>
+</article></div></section>
+<section id="gesellschaft"><h2>社會 <span>Gesellschaft &amp; Panorama</span></h2><div class="grid"><article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>10:34</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/panorama/oel-olteppich-umwelt-tanker-meeresschutz-meeresbiologie-li.3603187" target="_blank" rel="noopener">Umweltverschmutzung: Großeinsatz gegen Ölteppich auf Südkoreas Ferieninsel Jeju</a></h3>
+<p class="teaser" lang="de">Nach einer Tankerkollision vor Jeju hat ein Ölteppich die Küste der Ferieninsel erreicht. Hunderte Helfer wurden mobilisiert.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>08:06</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/nick-park-macher-von-wallace-und-gromit-wird-zum-ritter-geschlagen-a-b366f201-d1bc-492b-8f14-8adf9b6b3713#ref=rss" target="_blank" rel="noopener">Nick Park: Macher von »Wallace und Gromit« wird zum Ritter geschlagen</a></h3>
+<p class="teaser" lang="de">Seit Jahrzehnten erfreut Nick Park die Zuschauer mit seinen Knet-Animationen. Nun wird er für seine Verdienste mit dem Ritterschlag ausgezeichnet. Gerechnet hatte er damit nach eigenen Angaben nicht.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>07:03</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/welt/mensch-bei-auseinandersetzung-verletzt-polizei-fahndet_5ded59d2-1888-42f8-92e1-ffabf8716056.html" target="_blank" rel="noopener">Mensch bei Auseinandersetzung verletzt – Polizei fahndet</a></h3>
+<p class="teaser" lang="de">In der Dresdner Johannstadt kommt es zu einem Streit. Am Ende kommt ein Mensch ins Krankenhaus. Ein anderer flüchtet, nach ihm fahndet die Polizei.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>06:40</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-kalifornien-wintersturm-san-francisco-evakuierung-ueberschwemmungen" target="_blank" rel="noopener">Unwetter in Kalifornien: Wintersturm in Kalifornien bringt Überschwemmungen und Stromausfälle</a></h3>
+<p class="teaser" lang="de">Die Behörden in Kalifornien haben in mehreren Landkreisen Evakuierungen angeordnet. Der Wetterdienst warnt weiterhin vor starken Windböen.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>06:17</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/welt/fuenf-tonnen-pyrotechnik-in-berlin-beschlagnahmt_08e43933-69c2-4951-8c01-6af81d0915b7.html" target="_blank" rel="noopener">Fünf Tonnen Pyrotechnik in Berlin beschlagnahmt</a></h3>
+<p class="teaser" lang="de">Seit Wochen versuchen Polizisten, illegale Böller sicherzustellen. Mehr als 100 Kugelbomben haben sie schon beschlagnahmt. Wenige Stunden vor Silvester kommen mehrere Lkw-Ladungen Pyrotechnik hinzu.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>05:16</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/uno-mehr-als-4400-tote-und-vermisste-bei-bootsfluchten-a-6cea8e4b-8214-4523-be47-b5a8b282689a#ref=rss" target="_blank" rel="noopener">Uno: Mehr als 4400 Tote und Vermisste bei Bootsfluchten</a></h3>
+<p class="teaser" lang="de">Mindestens 4400 Menschen sind in diesem Jahr auf den wichtigsten Fluchtrouten weltweit gestorben oder werden vermisst. Ein aktuelles Schiffsunglück vor der Küste Tunesiens zeigt die dramatische Lage im Mittelmeer.</p>
+</article>
+<article class="item" data-p="focus">
+<div class="meta"><span class="badge" style="--c:#c06f00">FOCUS</span><time>04:01</time></div>
+<h3 lang="de"><a href="https://www.focus.de/panorama/welt/es-tut-ein-bisschen-weh-klaas-78-sieht-wie-sein-lebenswerk-unter-den-hammer-kommt_46fa06a2-9e88-4525-8607-e4006337cebd.html" target="_blank" rel="noopener">„Es tut ein bisschen weh“: Klaas (78) sieht wie sein Lebenswerk unter den Hammer kommt</a></h3>
+<p class="teaser" lang="de">Klaas Veenstra arbeitete 46 Jahre lang in einer Fahrradfabrik. Dieser blieb er auch im Rentenalter verbunden. Doch jetzt werden die Räder wegen einer Insolvenz versteigert.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>03:28</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/justiz/england-ehepaar-und-sohn-nach-fund-von-84-verwahrlosten-hunden-verurteilt-a-fbc86fd3-9fe8-48f3-8bc7-c6c821f10be8#ref=rss" target="_blank" rel="noopener">England: Ehepaar und Sohn nach Fund von 84 verwahrlosten Hunden verurteilt</a></h3>
+<p class="teaser" lang="de">In einem Haus im nordenglischen Doncaster haben Polizisten 84 unter erbärmlichen Bedingungen gehaltene Hunde entdeckt. Ein Gericht hat nun das Ehepaar und seinen Sohn verurteilt.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>03:23</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/sea-watch-5-oelplattform-didon-mittelmeer-fluechtlinge" target="_blank" rel="noopener">Migration: Mehr als 80 Menschen von Sea-Watch aus dem Mittelmeer gerettet</a></h3>
+<p class="teaser" lang="de">Die Hilfsorganisation Sea-Watch hat mehr als 80 Menschen von einer unbemannten Ölplattform im Mittelmeer gerettet. Überlebende berichteten von mindestens 25 Vermissten.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>02:01</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/justiz/leverkusen-stadt-erlaesst-feuerwerksverbot-rund-um-eingestuerztes-haus-a-276cbcaa-7e7b-46ed-ba10-906f9873049d#ref=rss" target="_blank" rel="noopener">Leverkusen: Stadt erlässt Feuerwerksverbot rund um eingestürztes Haus</a></h3>
+<p class="teaser" lang="de">Nahe der Unglücksstelle in Leverkusen darf an Silvester kein Feuerwerk gezündet werden. Die Stadt will verhindern, dass benachbarte Gebäude in Brand geraten.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>01:33</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/gesellschaft/geas-reform-beschleunigtes-asylgrenzverfahren-von-bundesverfassungsgericht-geprueft-a-7788e66c-cdd0-43f4-9b3c-58f58e620172#ref=rss" target="_blank" rel="noopener">Bundesverfassungsgericht: Genitalverstümmelte Frauen siegen im Asylverfahren</a></h3>
+<p class="teaser" lang="de">Zwei Frauen, verschwundene Pässe und die drohende Zurückweisung: Das Bundesverfassungsgericht hat sich erstmals eingehend mit einem neuen, beschleunigten Asylverfahren beschäftigt. Die Beschlüsse dürften Folgen haben.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>01:01</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/dortmund-feuerwerkskoerper-polizei-illegaler-verkauf-gxe" target="_blank" rel="noopener">Silvester: Polizei findet tonnenweise Feuerwerkskörper für illegalen Verkauf</a></h3>
+<p class="teaser" lang="de">Bei einem 18-Jährigen in Dortmund sind zwei Tonnen Pyrotechnik sichergestellt worden. In der Nähe von Stuttgart fanden Ermittler zwölf Tonnen Feuerwerk in Containern.</p>
+</article>
+<article class="item" data-p="spiegel">
+<div class="meta"><span class="badge" style="--c:#b8432f">SPIEGEL</span><time>00:38</time></div>
+<h3 lang="de"><a href="https://www.spiegel.de/panorama/justiz/muehlhausen-14-jaehrige-soll-jugendlichen-zu-amoktat-angestiftet-haben-a-cbb213b2-73aa-4b69-be66-0495e60715f5#ref=rss" target="_blank" rel="noopener">Mühlhausen: 14-Jährige soll Jugendlichen zu Amoktat angestiftet haben</a></h3>
+<p class="teaser" lang="de">»Menschenverachtendes und rechtsextremes Gedankengut« bewog einen Teenager wohl zu der Gewalttat an einer Thüringer Schule. Der Anstoß kam offenbar von einer Onlinebekanntschaft.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>00:24</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/panorama/leverkusen-hauseinsturz-tote-ermittlungen-staatsanwaltschaft-achtfacher-mord-li.3602804" target="_blank" rel="noopener">Hauseinsturz in Leverkusen: Staatsanwaltschaft ermittelt jetzt wegen achtfachen Mordes</a></h3>
+<p class="teaser" lang="de">Ein Richter erlässt Haftbefehl gegen den 56-jährigen Tatverdächtigen, der derzeit im Koma liegt. Er soll Feuer in seiner Wohnung gelegt haben, das zu einer Explosion und zum Einsturz des Gebäudes führte.</p>
+</article>
+<article class="item" data-p="zeit">
+<div class="meta"><span class="badge" style="--c:#6a4c9c">ZEIT</span><time>30.12. 23:45</time></div>
+<h3 lang="de"><a href="https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/haftbefehl-gegen-bewohner-nach-hauseinsturz-in-leverkusen-erlassen" target="_blank" rel="noopener">Hauseinsturz in Leverkusen: Bewohner nach Hauseinsturz in Leverkusen unter Mordverdacht</a></h3>
+<p class="teaser" lang="de">Der bereits tatverdächtige Bewohner des eingestürzten Hauses in Leverkusen steht laut Ermittlern unter Mordverdacht. Das Amtsgericht Köln hat einen Haftbefehl erlassen.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 22:57</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/panorama/leverkusen-explosion-hauseinsturz-vermisste-unglueck-li.3601878" target="_blank" rel="noopener">Leverkusen: Als wäre das Haus weggesprengt worden</a></h3>
+<p class="teaser" lang="de">In Leverkusen ist ein vierstöckiges Haus explodiert, und es ist nichts mehr übrig, kein Fassadenrest, keine Mauerteile, nur Trümmer. Zwei Menschen sind gestorben, mehrere Menschen werden noch vermisst. Den Nachbarn fällt nur ein Wort ein: „Schock“.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 22:51</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/panorama/nepal-sturzflut-nuwakot-rasuwa-klimawandel-ueberlebende-ortsbesuch-li.3591952" target="_blank" rel="noopener">Nepal: „Für die Leute ist das wie ein Friedhof“</a></h3>
+<p class="teaser" lang="de">Vier Monate nach der Sturzflut haben die Behörden in Nepal fast 4000 Vermisste für tot erklärt. Wie geht es jenen, die sich retten konnten? Zu Besuch bei Menschen, die um ein neues Leben kämpfen.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 21:37</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/panorama/crans-montana-brand-gedenkstaette-schweiz-2026-li.3591000" target="_blank" rel="noopener">Streit um Gedenkstätte: Wie gedenkt man so vieler toter Jugendlicher?</a></h3>
+<p class="teaser" lang="de">Hier starben 41 Menschen, viele von ihnen noch fast Kinder. Vor einem Jahr brannte in der Neujahrsnacht die Bar „Le Constellation“ in Crans-Montana. Und nun? Soll eine Gedenkstätte entstehen. Doch nicht alle möchten das.</p>
+</article>
+<article class="item" data-p="sz">
+<div class="meta"><span class="badge" style="--c:#2c7a57">SZ</span><time>30.12. 21:12</time></div>
+<h3 lang="de"><a href="https://www.sueddeutsche.de/panorama/google-maps-prank-england-manchester-levenshulme-waterfall-li.3602597" target="_blank" rel="noopener">Google-Bewertungen: Fast so beeindruckend wie die Niagarafälle</a></h3>
+<p class="teaser" lang="de">In Google-Maps-Bewertungen schwärmen Besucher von einem sensationellen Wasserfall bei Manchester. Touristen reisen extra aus Pakistan oder Spanien an – und trauen ihren Augen nicht.</p>
+</article></div></section>
+</main>
+<footer>
+  <p>本次未產生中文翻譯（deep-translator: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand u）。標題與導言著作權屬各報社，點標題閱讀原文（部分為付費內容）。時間為台灣時間。</p>
+  <details><summary>來源狀態 Quellenstatus：28/35 正常，7 個無法讀取</summary><table><tr><th>FAZ</th><td><span class="bad" title="https://www.faz.net/rss/aktuell/ — HTTPError: HTTP Error 302: Moved Temporarily">✗ 頭條</span> <span class="bad" title="https://www.faz.net/rss/aktuell/politik/inland/ — HTTPError: HTTP Error 302: Moved Temporarily">✗ 德國政治</span> <span class="bad" title="https://www.faz.net/rss/aktuell/politik/ausland/ — HTTPError: HTTP Error 302: Moved Temporarily">✗ 國際</span> <span class="bad" title="https://www.faz.net/rss/aktuell/wirtschaft/ — HTTPError: HTTP Error 302: Moved Temporarily">✗ 經濟</span> <span class="bad" title="https://www.faz.net/rss/aktuell/feuilleton/ — HTTPError: HTTP Error 302: Moved Temporarily">✗ 文化・藝文</span> <span class="bad" title="https://www.faz.net/rss/aktuell/wissen/ — HTTPError: HTTP Error 302: Moved Temporarily">✗ 科學・教育</span> <span class="bad" title="https://www.faz.net/rss/aktuell/gesellschaft/ — HTTPError: HTTP Error 302: Moved Temporarily">✗ 社會</span></td></tr><tr><th>SZ</th><td><span class="ok" title="https://rss.sueddeutsche.de/rss/Topthemen — 5 Artikel">✓ 頭條</span> <span class="ok" title="https://rss.sueddeutsche.de/rss/Politik — 6 Artikel">✓ 德國政治</span> <span class="ok" title="https://rss.sueddeutsche.de/rss/Wirtschaft — 6 Artikel">✓ 經濟</span> <span class="ok" title="https://rss.sueddeutsche.de/rss/Kultur — 6 Artikel">✓ 文化・藝文</span> <span class="ok" title="https://rss.sueddeutsche.de/rss/Wissen — 2 Artikel">✓ 科學・教育</span> <span class="ok" title="https://rss.sueddeutsche.de/rss/Bildung — 0 Artikel">✓ 科學・教育</span> <span class="ok" title="https://rss.sueddeutsche.de/rss/Panorama — 6 Artikel">✓ 社會</span></td></tr><tr><th>ZEIT</th><td><span class="ok" title="https://newsfeed.zeit.de/index — 5 Artikel">✓ 頭條</span> <span class="ok" title="https://newsfeed.zeit.de/politik/deutschland/index — 6 Artikel">✓ 德國政治</span> <span class="ok" title="https://newsfeed.zeit.de/politik/ausland/index — 6 Artikel">✓ 國際</span> <span class="ok" title="https://newsfeed.zeit.de/wirtschaft/index — 6 Artikel">✓ 經濟</span> <span class="ok" title="https://newsfeed.zeit.de/entdecken/index — 3 Artikel">✓ 文化・藝文</span> <span class="ok" title="https://newsfeed.zeit.de/gesundheit/index — 1 Artikel">✓ 科學・教育</span> <span class="ok" title="https://newsfeed.zeit.de/arbeit/index — 1 Artikel">✓ 科學・教育</span> <span class="ok" title="https://newsfeed.zeit.de/gesellschaft/index — 6 Artikel">✓ 社會</span></td></tr><tr><th>SPIEGEL</th><td><span class="ok" title="https://www.spiegel.de/schlagzeilen/tops/index.rss — 5 Artikel">✓ 頭條</span> <span class="ok" title="https://www.spiegel.de/politik/deutschland/index.rss — 6 Artikel">✓ 德國政治</span> <span class="ok" title="https://www.spiegel.de/ausland/index.rss — 6 Artikel">✓ 國際</span> <span class="ok" title="https://www.spiegel.de/wirtschaft/index.rss — 6 Artikel">✓ 經濟</span> <span class="ok" title="https://www.spiegel.de/kultur/index.rss — 6 Artikel">✓ 文化・藝文</span> <span class="ok" title="https://www.spiegel.de/wissenschaft/index.rss — 6 Artikel">✓ 科學・教育</span> <span class="ok" title="https://www.spiegel.de/panorama/index.rss — 6 Artikel">✓ 社會</span></td></tr><tr><th>FOCUS</th><td><span class="ok" title="https://rss.focus.de/ — 5 Artikel">✓ 頭條</span> <span class="ok" title="https://rss.focus.de/politik/ — 6 Artikel">✓ 德國政治</span> <span class="ok" title="https://rss.focus.de/finanzen/ — 6 Artikel">✓ 經濟</span> <span class="ok" title="https://rss.focus.de/kultur/ — 6 Artikel">✓ 文化・藝文</span> <span class="ok" title="https://rss.focus.de/wissen/ — 4 Artikel">✓ 科學・教育</span> <span class="ok" title="https://rss.focus.de/panorama/ — 6 Artikel">✓ 社會</span></td></tr></table></details>
+</footer>
+<script>
+(function () {
+  var KEY = "presseschau-prefs", prefs = { zh: true, teaser: true, hidden: [] };
+  try { var s = JSON.parse(localStorage.getItem(KEY) || "{}"); for (var k in s) prefs[k] = s[k]; } catch (e) {}
+  function apply() {
+    document.body.classList.toggle("no-zh", !prefs.zh);
+    document.body.classList.toggle("no-teaser", !prefs.teaser);
+    document.getElementById("t-zh").setAttribute("aria-pressed", prefs.zh);
+    document.getElementById("t-teaser").setAttribute("aria-pressed", prefs.teaser);
+    document.querySelectorAll("[data-chip]").forEach(function (b) {
+      b.setAttribute("aria-pressed", prefs.hidden.indexOf(b.dataset.chip) < 0);
+    });
+    document.querySelectorAll("[data-p]").forEach(function (el) {
+      el.hidden = prefs.hidden.indexOf(el.dataset.p) >= 0;
+    });
+    try { localStorage.setItem(KEY, JSON.stringify(prefs)); } catch (e) {}
+  }
+  document.getElementById("t-zh").onclick = function () { prefs.zh = !prefs.zh; apply(); };
+  document.getElementById("t-teaser").onclick = function () { prefs.teaser = !prefs.teaser; apply(); };
+  document.querySelectorAll("[data-chip]").forEach(function (b) {
+    b.onclick = function () {
+      var id = b.dataset.chip, i = prefs.hidden.indexOf(id);
+      if (i >= 0) prefs.hidden.splice(i, 1); else prefs.hidden.push(id);
+      apply();
+    };
+  });
+  apply();
+})();
+</script>
+</body>
+</html>

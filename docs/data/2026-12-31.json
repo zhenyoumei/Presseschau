@@ -1,0 +1,1658 @@
+{
+ "generated": "2026-12-31T10:49:25.257653+08:00",
+ "translated": false,
+ "translation_errors": [
+  "gtx: HTTPError: HTTP Error 429: Too Many Requests",
+  "gtx: HTTPError: HTTP Error 429: Too Many Requests",
+  "gtx: HTTPError: HTTP Error 429: Too Many Requests",
+  "deep-translator: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try",
+  "deep-translator: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try",
+  "deep-translator: TooManyRequests: Server Error: You made too many requests to the server.According to google, you are allowed to make 5 requests per secondand up to 200k requests per day. You can wait and try again later oryou can try"
+ ],
+ "items": [
+  {
+   "paper": "sz",
+   "topic": "top",
+   "title": "Jahreswechsel: Beim Joggen und beim Regieren: Die Ziele sollten realistisch sein",
+   "link": "https://www.sueddeutsche.de/meinung/friedrich-merz-neujahrsansprache-kommentar-bundesregierung-2027-li.3602631",
+   "key": "https://www.sueddeutsche.de/meinung/friedrich-merz-neujahrsansprache-kommentar-bundesregierung-2027-li.3602631",
+   "summary": "Wer Dinge ankündigt oder verspricht, sollte sie idealerweise auch einhalten können – und Erwartungen nicht nur an andere stellen. Womit man bei der Neujahrsansprache des Bundeskanzlers wäre.",
+   "time": "2026-12-30T23:12:34+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "top",
+   "title": "Neujahrsansprache: „Seien wir geduldig, wenn die Demokratie Zeit braucht“",
+   "link": "https://www.sueddeutsche.de/politik/kanzler-merz-neujahrsansprache-zuversicht-li.3602606",
+   "key": "https://www.sueddeutsche.de/politik/kanzler-merz-neujahrsansprache-zuversicht-li.3602606",
+   "summary": "Der Kanzler bittet in seiner Neujahrsansprache um Vertrauen und einen zuversichtlichen Blick auf das eigene Land, trotz aller Krisen. Den Kurs seiner Regierung will er fortsetzen – in vielen kleinen Schritten.",
+   "time": "2026-12-30T23:11:01+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "top",
+   "title": "Krieg in der Ukraine: Zweite von drei kurzen Feuerpausen im Ukraine-Krieg beginnt",
+   "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-tote-kiew-li.3597521",
+   "key": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-tote-kiew-li.3597521",
+   "summary": "Rund um den Jahreswechsel war zwischen Moskau und Kiew eine Waffenruhe vereinbart worden. Allerdings gab es im Vorfeld heftige gegenseitige Angriffe mit Toten und Verletzten.",
+   "time": "2026-12-30T21:33:58+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "top",
+   "title": "Garmisch-Partenkirchen: Falsche Ausrüstung: Jugendliche von der Zugspitze gerettet",
+   "link": "https://www.sueddeutsche.de/bayern/zugspitze-garmisch-partenkirchen-bergwacht-rettung-jugendliche-li.3603152",
+   "key": "https://www.sueddeutsche.de/bayern/zugspitze-garmisch-partenkirchen-bergwacht-rettung-jugendliche-li.3603152",
+   "summary": "Drei Heranwachsende brechen zu einer Wanderung auf die Zugspitze auf, doch einer kehrt bald um. Als die beiden anderen nicht zurückkommen, beginnt eine Suche – zunächst ohne Erfolg.",
+   "time": "2026-12-30T18:44:36+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "top",
+   "title": "Streit um den Deutschlandtakt: München – Ingolstadt: Woran der Bahnausbau scheitern könnte",
+   "link": "https://www.sueddeutsche.de/muenchen/muenchen-ingolstadt-flughafen-deutsche-bahn-fernverkehr-li.3602875",
+   "key": "https://www.sueddeutsche.de/muenchen/muenchen-ingolstadt-flughafen-deutsche-bahn-fernverkehr-li.3602875",
+   "summary": "Eigentlich sollte der Münchner Flughafen an den Fernverkehr angeschlossen werden. Doch ein Gutachten schürt Zweifel am Ausbau der Strecke. Nun macht der Freistaat Druck.",
+   "time": "2026-12-30T14:58:22+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "top",
+   "title": "Tierischer Jahresrückblick: Dackel, Dino-Zahn, Grillen im Dom: Das tierische Jahr 2026",
+   "link": "https://www.zeit.de/news/2026-12/31/dackel-dino-zahn-grillen-im-dom-das-tierische-jahr-2026",
+   "key": "https://www.zeit.de/news/2026-12/31/dackel-dino-zahn-grillen-im-dom-das-tierische-jahr-2026",
+   "summary": "",
+   "time": "2026-12-31T02:30:12+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "top",
+   "title": "Brandkatastrophe in einer Bar: Ein Jahr nach Crans-Montana: Wie Rheinland-Pfalz Opfern half",
+   "link": "https://www.zeit.de/news/2026-12/31/ein-jahr-nach-crans-montana-wie-rheinland-pfalz-opfern-half",
+   "key": "https://www.zeit.de/news/2026-12/31/ein-jahr-nach-crans-montana-wie-rheinland-pfalz-opfern-half",
+   "summary": "",
+   "time": "2026-12-31T02:30:07+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "top",
+   "title": "Pyrotechnik: Silvesternacht zwischen Partystimmung und Anspannung",
+   "link": "https://www.zeit.de/news/2026-12/31/silvesternacht-zwischen-partystimmung-und-anspannung",
+   "key": "https://www.zeit.de/news/2026-12/31/silvesternacht-zwischen-partystimmung-und-anspannung",
+   "summary": "",
+   "time": "2026-12-31T02:30:06+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "top",
+   "title": "Letzter Tag des Jahres: Wie Rheinland-Pfalz sich auf die Silvesternacht vorbereitet",
+   "link": "https://www.zeit.de/news/2026-12/31/wie-rheinland-pfalz-sich-auf-die-silvesternacht-vorbereitet",
+   "key": "https://www.zeit.de/news/2026-12/31/wie-rheinland-pfalz-sich-auf-die-silvesternacht-vorbereitet",
+   "summary": "",
+   "time": "2026-12-31T02:30:05+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "top",
+   "title": "Sicherheit: Hessen stockt Polizei in Silvesternacht deutlich auf",
+   "link": "https://www.zeit.de/news/2026-12/31/hessen-stockt-polizei-in-silvesternacht-deutlich-auf",
+   "key": "https://www.zeit.de/news/2026-12/31/hessen-stockt-polizei-in-silvesternacht-deutlich-auf",
+   "summary": "",
+   "time": "2026-12-31T02:30:05+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "top",
+   "title": "Crans-Montana: Wie Arthurs Mutter ein Jahr nach der Katastrophe trauert",
+   "link": "https://www.spiegel.de/ausland/crans-montana-wie-arthurs-mutter-ein-jahr-nach-der-katastrophe-trauert-a-a855c91a-1d7f-468e-a14b-c609a3a9a486#ref=rss",
+   "key": "https://www.spiegel.de/ausland/crans-montana-wie-arthurs-mutter-ein-jahr-nach-der-katastrophe-trauert-a-a855c91a-1d7f-468e-a14b-c609a3a9a486",
+   "summary": "Arthur war 16, als er beim Barbrand von Crans-Montana starb. Fast ein Jahr später hat seine Mutter ihm ein Zimmer eingerichtet. Sie wirft den Behörden Versagen vor und ringt um die Kraft, für ihr zweites Kind da zu sein.",
+   "time": "2026-12-30T19:59:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "top",
+   "title": "Monchi, Robert Habeck & Uli Hoeneß im Best of Spitzengespräch 2026",
+   "link": "https://www.spiegel.de/politik/monchi-robert-habeck-uli-hoeness-im-best-of-spitzengespraech-2026-a-f227fede-6622-4b8b-ade0-1989fc7f9aed#ref=rss",
+   "key": "https://www.spiegel.de/politik/monchi-robert-habeck-uli-hoeness-im-best-of-spitzengespraech-2026-a-f227fede-6622-4b8b-ade0-1989fc7f9aed",
+   "summary": "2026 war ein Jahr voller Emotionen, Debatten und besonderer Momente. So auch im SPIEGEL-Spitzengespräch. Sehen Sie hier einige Highlights des vergangenen Jahres.",
+   "time": "2026-12-30T16:34:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "top",
+   "title": "Friedrich Merz fordert in Neujahrsansprache »Geduld, Kompromissbereitschaft und Ausdauer«",
+   "link": "https://www.spiegel.de/politik/deutschland/friedrich-merz-fordert-in-neujahrsansprache-geduld-kompromissbereitschaft-und-ausdauer-a-d30f5917-8bf3-4462-84f2-04f03fccf362#ref=rss",
+   "key": "https://www.spiegel.de/politik/deutschland/friedrich-merz-fordert-in-neujahrsansprache-geduld-kompromissbereitschaft-und-ausdauer-a-d30f5917-8bf3-4462-84f2-04f03fccf362",
+   "summary": "Kanzler Merz bittet in seiner Neujahrsansprache um Verständnis für das schrittweise Angehen von Reformen. »Seien wir geduldig, wenn die Demokratie Zeit braucht«, heißt es laut vorab verbreitetem Redetext.",
+   "time": "2026-12-30T23:07:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "top",
+   "title": "Kuba: Rum, Rache, Regimewechsel – Bacardís langer Krieg gegen die Machthaber",
+   "link": "https://www.spiegel.de/ausland/kuba-rum-rache-regimewechsel-bacardis-langer-krieg-gegen-die-machthaber-a-ed71f9a9-6c02-4f31-8caf-d439217db698#ref=rss",
+   "key": "https://www.spiegel.de/ausland/kuba-rum-rache-regimewechsel-bacardis-langer-krieg-gegen-die-machthaber-a-ed71f9a9-6c02-4f31-8caf-d439217db698",
+   "summary": "Bacardí steht für Palmen und Leichtigkeit. Doch die Rumdynastie kämpft seit Jahrzehnten gegen das Regime in Havanna, auch mithilfe eines umstrittenen US-Gesetzes. Nun scheint sie ihrem Ziel so nah wie nie.",
+   "time": "2026-12-30T18:55:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "top",
+   "title": "Libanon: Israel greift Hisbollah einen Tag vor Ende der Blauhelm-Mission Unifil an",
+   "link": "https://www.spiegel.de/ausland/libanon-israel-greift-hisbollah-einen-tag-vor-ende-der-blauhelm-mission-unifil-an-a-9a4ddb26-1f89-4312-88d3-47d1d0dc6070#ref=rss",
+   "key": "https://www.spiegel.de/ausland/libanon-israel-greift-hisbollah-einen-tag-vor-ende-der-blauhelm-mission-unifil-an-a-9a4ddb26-1f89-4312-88d3-47d1d0dc6070",
+   "summary": "An Silvester endet nach fast einem halben Jahrhundert der Einsatz der Uno-Friedenstruppe Unifil im Libanon. Die Lage im Land ist angespannt. Nun hat Israel einen Bus angegriffen. Seine Ladung: offenbar Waffen.",
+   "time": "2026-12-30T18:07:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "top",
+   "title": "Nordkoreas Kim sichert Putin weitere Unterstützung zu",
+   "link": "https://www.focus.de/politik/ausland/nordkoreas-kim-sichert-putin-weitere-unterstuetzung-zu_c83dec57-a4a1-45df-9042-b803ded78e88.html",
+   "key": "https://www.focus.de/politik/ausland/nordkoreas-kim-sichert-putin-weitere-unterstuetzung-zu_c83dec57-a4a1-45df-9042-b803ded78e88.html",
+   "summary": "Nordkorea hat Russland im Krieg gegen die Ukraine bereits mit Soldaten unterstützt. Der russische Präsident Putin kann auch im neuen Jahr auf Nordkoreas Machthaber Kim setzen.",
+   "time": "2026-12-31T02:06:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "top",
+   "title": "Großeinsatz gegen Ölteppich auf Südkoreas Ferieninsel Jeju",
+   "link": "https://www.focus.de/panorama/welt/grosseinsatz-gegen-oelteppich-auf-suedkoreas-ferieninsel-jeju_39471d30-f8de-4bc7-a6ad-00a8ab9b4bcd.html",
+   "key": "https://www.focus.de/panorama/welt/grosseinsatz-gegen-oelteppich-auf-suedkoreas-ferieninsel-jeju_39471d30-f8de-4bc7-a6ad-00a8ab9b4bcd.html",
+   "summary": "Nach einer Tankerkollision rund 100 Kilometer vor Jeju hat ein Ölteppich die Küste der Ferieninsel erreicht. Hunderte Helfer wurden mobilisiert.",
+   "time": "2026-12-31T02:05:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "top",
+   "title": "Kellerbrand in Leipzig: Bewohner aus Wohnblock evakuiert",
+   "link": "https://www.focus.de/panorama/welt/kellerbrand-in-leipzig-bewohner-aus-wohnblock-evakuiert_2fb0f607-4882-404a-852a-06b86d8ade1c.html",
+   "key": "https://www.focus.de/panorama/welt/kellerbrand-in-leipzig-bewohner-aus-wohnblock-evakuiert_2fb0f607-4882-404a-852a-06b86d8ade1c.html",
+   "summary": "Wegen eines Kellerbrands in einem Leipziger Mehrfamilienhaus müssen die Bewohner eines Wohnblocks ihre Wohnungen verlassen. Das Gebäude ist vorerst nicht bewohnbar – was über den Einsatz bekannt ist.",
+   "time": "2026-12-31T00:14:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "top",
+   "title": "Fußgänger bei Gütersloh von Auto erfasst - Lebensgefahr",
+   "link": "https://www.focus.de/panorama/welt/fussgaenger-bei-guetersloh-von-auto-erfasst-lebensgefahr_280159ef-577d-43e2-971a-fe88e69ae0fd.html",
+   "key": "https://www.focus.de/panorama/welt/fussgaenger-bei-guetersloh-von-auto-erfasst-lebensgefahr_280159ef-577d-43e2-971a-fe88e69ae0fd.html",
+   "summary": "Ein Fußgänger ist auf der Fahrbahn, als es zum Zusammenstoß mit einem Auto kam. Er wird lebensbedrohlich verletzt.",
+   "time": "2026-12-31T00:14:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "top",
+   "title": "Berichte: Trump-Regierung berät über Vorgehen im Iran",
+   "link": "https://www.focus.de/politik/ausland/berichte-trump-regierung-beraet-ueber-vorgehen-im-iran_f17e7796-8a4e-49fb-8d6e-f1c25b9de4c8.html",
+   "key": "https://www.focus.de/politik/ausland/berichte-trump-regierung-beraet-ueber-vorgehen-im-iran_f17e7796-8a4e-49fb-8d6e-f1c25b9de4c8.html",
+   "summary": "Immer wieder kommt es in der Straße von Hormus zu Angriffen auf Handelsschiffe. Berichten zufolge berät die Trump-Regierung nun, wie es weitergehen soll.",
+   "time": "2026-12-31T00:13:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "politik",
+   "title": "USA: Kuba bestreitet formellen Dialog mit den USA",
+   "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-kuba-havanna-li.3603183",
+   "key": "https://www.sueddeutsche.de/politik/usa-news-liveblog-kuba-havanna-li.3603183",
+   "summary": "Nach dem Militärangriff betont US-Präsident Trump die intensiven Gespäche mit der Regierung in Havanna. Dort werden Verhandlungen oder strukturierter bilateraler Austausch jedoch dementiert.",
+   "time": "2026-12-31T01:49:19+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "politik",
+   "title": "Heimkosten für Pflegebedürftige: NRW-Gesundheitsminister fordert Wohngeld für Pflegeheimbewohner",
+   "link": "https://www.zeit.de/politik/deutschland/2026-12/heimkosten-pflegebeduerftige-pflegeversicherung-wohngeld-nrw",
+   "key": "https://www.zeit.de/politik/deutschland/2026-12/heimkosten-pflegebeduerftige-pflegeversicherung-wohngeld-nrw",
+   "summary": "Der CDU-Politiker Karl-Josef Laumann will Bewohner von Pflegeheimen mit Steuergeldern entlasten. Einen SPD-Vorschlag hält er für unbezahlbar.",
+   "time": "2026-12-30T23:54:22+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "politik",
+   "title": "Neujahrsansprache von Friedrich Merz: Friedrich Merz ruft für 2027 zu Zuversicht und Geduld auf",
+   "link": "https://www.zeit.de/politik/deutschland/2026-12/neujahrsansprache-friedrich-merz-cdu-politik-der-mitte-reformen-gxe",
+   "key": "https://www.zeit.de/politik/deutschland/2026-12/neujahrsansprache-friedrich-merz-cdu-politik-der-mitte-reformen-gxe",
+   "summary": "Der Kanzler beschwört in seiner Neujahrsansprache einen Kurs der Mitte. Für die »vielen kleinen Schritte« bei den Reformen bittet er um Verständnis.",
+   "time": "2026-12-30T23:04:45+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "politik",
+   "title": "Linke in Berlin: Aktivisten besetzen seit einer Woche Eralps Wahlkreisbüro",
+   "link": "https://www.sueddeutsche.de/politik/elif-eralp-wahlkreisbuero-besetzt-rigaer-strasse-94-linke-berlin-li.3603146",
+   "key": "https://www.sueddeutsche.de/politik/elif-eralp-wahlkreisbuero-besetzt-rigaer-strasse-94-linke-berlin-li.3603146",
+   "summary": "Seit einer Woche halten Sympathisanten der Hausbesetzer in der Rigaer Straße 94 das Wahlkreisbüro der Linke-Fraktionschefin besetzt. Bisher will Eralp die Polizei nicht einschalten.",
+   "time": "2026-12-30T18:44:55+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "politik",
+   "title": "Krieg in Nahost: Israelischer Angriff auf Bus nahe Tripoli – angebliche Waffenlieferung",
+   "link": "https://www.sueddeutsche.de/politik/liveblog-nahost-libanon-israel-drone-bus-waffenlieferung-hisbollah-li.3600447",
+   "key": "https://www.sueddeutsche.de/politik/liveblog-nahost-libanon-israel-drone-bus-waffenlieferung-hisbollah-li.3600447",
+   "summary": "Eine israelische Drohne feuert im Norden Libanons zwei Raketen auf einen Bus, der Waffen für die Hisbollah transportiert haben soll.",
+   "time": "2026-12-30T18:06:56+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "politik",
+   "title": "Regierungsbildung in Berlin: Noch keine vollständige Einigung bei Koalitionsverhandlungen in Berlin",
+   "link": "https://www.zeit.de/politik/deutschland/2026-12/koalitionsverhandlungen-berlin-linke-gruene-spd",
+   "key": "https://www.zeit.de/politik/deutschland/2026-12/koalitionsverhandlungen-berlin-linke-gruene-spd",
+   "summary": "Am 4. Januar wollen Linke, Grüne und SPD ihren Koalitionsvertrag für Berlin vorstellen. Die Parteien haben sich bisher aber noch nicht komplett geeinigt.",
+   "time": "2026-12-30T17:45:24+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "politik",
+   "title": "„Trump wirft Taiwan vor den Bus“ – Deutschland ist machtlos",
+   "link": "https://www.focus.de/politik/meinung/trump-wirft-taiwan-vor-den-bus-deutschland-ist-machtlos_3d744741-21a9-46b5-8c99-e274c1c6e097.html",
+   "key": "https://www.focus.de/politik/meinung/trump-wirft-taiwan-vor-den-bus-deutschland-ist-machtlos_3d744741-21a9-46b5-8c99-e274c1c6e097.html",
+   "summary": "Im Falle eines chinesischen Angriffs auf Taiwan könnten die USA „nichts dagegen tun“ – mit diesen Worten sorgte US-Präsident Donald Trump für Empörung. In Gesprächen mit China verfüge Trump dennoch über ein Faustpfand, analysiert FOCUS-online-Chefkorrespondent Ulrich Reitz. …",
+   "time": "2026-12-30T17:40:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "politik",
+   "title": "SZ am Abend: News vom 30. Dezember 2026",
+   "link": "https://www.sueddeutsche.de/politik/news-ansturm-auf-tankstellen-suche-in-leverkusen-beendet-bundesregierung-kritisiert-us-angriff-auf-kuba-li.3603117",
+   "key": "https://www.sueddeutsche.de/politik/news-ansturm-auf-tankstellen-suche-in-leverkusen-beendet-bundesregierung-kritisiert-us-angriff-auf-kuba-li.3603117",
+   "summary": "SZ am Abend.",
+   "time": "2026-12-30T16:27:05+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "politik",
+   "title": "Berlin: Aktivisten besetzen seit über einer Woche Büro von Elif Eralp – und wollen bleiben",
+   "link": "https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben-a-25136c64-4485-44c0-8986-46eb78573625#ref=rss",
+   "key": "https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben-a-25136c64-4485-44c0-8986-46eb78573625",
+   "summary": "Ausgerechnet die Linksjugend hilft dabei, das Büro von Elif Eralp zu kapern: im Protest gegen die Räumung an der Rigaer – und gegen eine Koalition mit SPD und Grünen. Die Partei lässt sie gewähren.",
+   "time": "2026-12-30T16:16:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "politik",
+   "title": "News des Tages: Hacker-Angriff auf Google, Boris Pistorius, Preise für Sprit und Bahntickets",
+   "link": "https://www.spiegel.de/politik/deutschland/news-des-tages-hacker-angriff-auf-google-boris-pistorius-preise-fuer-sprit-und-bahntickets-a-cbe034e7-68b8-47bf-b46a-4e09e67f0acc#ref=rss",
+   "key": "https://www.spiegel.de/politik/deutschland/news-des-tages-hacker-angriff-auf-google-boris-pistorius-preise-fuer-sprit-und-bahntickets-a-cbe034e7-68b8-47bf-b46a-4e09e67f0acc",
+   "summary": "Hacker erbeuten womöglich Googles KI-Kronjuwelen. Pistorius bringt geheimen Militärplan vor Regierungsübernahme der AfD in Sicherheit. Und für Autofahrer und Bahnfahrer wird es teurer. Das ist die Lage am Mittwochabend.",
+   "time": "2026-12-30T16:05:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "politik",
+   "title": "„Namentliche Abstimmung hätte Siegmund-Wahl wohl verhindert“",
+   "link": "https://www.focus.de/politik/deutschland/namentliche-abstimmung-haette-siegmund-wahl-wohl-verhindert_33e8b761-72e1-40a9-80a2-86dd707cb3da.html",
+   "key": "https://www.focus.de/politik/deutschland/namentliche-abstimmung-haette-siegmund-wahl-wohl-verhindert_33e8b761-72e1-40a9-80a2-86dd707cb3da.html",
+   "summary": "SPD-Politiker Dirk Wiese fordert, dass Regierungschefs namentlich gewählt werden. Politikwissenschaftler Jürgen W. Falter von der Uni Mainz warnt im Interview mit FOCUS online vor einem gefährlichen Eingriff. Die geheime Wahl Siegmunds sei rechtmäßig.",
+   "time": "2026-12-30T15:57:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "politik",
+   "title": "Metas KI-Chef erklärt, warum Menschen überflüssig werden",
+   "link": "https://www.focus.de/politik/ausland/metas-ki-chef-erklaert-warum-menschen-ueberfluessig-werden_a0e2cc74-8e46-4e7c-950f-bcda912d6274.html",
+   "key": "https://www.focus.de/politik/ausland/metas-ki-chef-erklaert-warum-menschen-ueberfluessig-werden_a0e2cc74-8e46-4e7c-950f-bcda912d6274.html",
+   "summary": "Meta-Chef Mark Zuckerberg verspricht, dass KI Menschen bei der Arbeit unterstützen soll. Doch sein KI-Chef Alexandr Wang zeichnet hinter verschlossenen Türen ein ganz anderes Zukunftsbild.",
+   "time": "2026-12-30T15:54:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "politik",
+   "title": "Bundeswehr: Bund gibt ehemals militärische Liegenschaften für zivile Nutzung frei",
+   "link": "https://www.zeit.de/politik/deutschland/2026-12/bima-militaerische-liegenschaften-reserve-bundeswehr-moratorium-gxe",
+   "key": "https://www.zeit.de/politik/deutschland/2026-12/bima-militaerische-liegenschaften-reserve-bundeswehr-moratorium-gxe",
+   "summary": "Mit Ablauf eines Moratoriums gibt der Bund 99 ehemals militärische Liegenschaften frei. 115 Liegenschaften werden als Reserve für die Bundeswehr vorgehalten.",
+   "time": "2026-12-30T15:24:07+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "politik",
+   "title": "Panamakanal: Trump wird von Panamas Präsident korrigiert",
+   "link": "https://www.focus.de/politik/ausland/panamakanal-trump-wird-von-panamas-praesident-korrigiert_026b53ba-4b2b-4d4b-ba69-18e2042a2acc.html",
+   "key": "https://www.focus.de/politik/ausland/panamakanal-trump-wird-von-panamas-praesident-korrigiert_026b53ba-4b2b-4d4b-ba69-18e2042a2acc.html",
+   "summary": "US-Präsident Donald Trump sorgte mit einer Aussage zum Panamakanal für Widerspruch von Präsident José Raúl Mulino.",
+   "time": "2026-12-30T15:19:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "politik",
+   "title": "Baden-Württemberg: Bundesregierung behält sich nach geplantem Anschlag diplomatische Schritte vor",
+   "link": "https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-bundesregierung-behaelt-sich-nach-geplantem-anschlag-diplomatische-schritte-vor-a-b0ef8f14-6e05-41aa-82de-91f0fc18fe99#ref=rss",
+   "key": "https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-bundesregierung-behaelt-sich-nach-geplantem-anschlag-diplomatische-schritte-vor-a-b0ef8f14-6e05-41aa-82de-91f0fc18fe99",
+   "summary": "Nach einem geplanten Anschlag auf eine Rüstungsfirma in Südbaden führt die Spur nach Russland. Der Vorsitzende des Verteidigungsausschusses äußert sich alarmiert.",
+   "time": "2026-12-30T13:26:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "politik",
+   "title": "Kuba: Bundesregierung sieht keine völkerrechtliche Grundlage für US-Angriff auf Kuba",
+   "link": "https://www.spiegel.de/politik/deutschland/kuba-bundesregierung-sieht-keine-voelkerrechtliche-grundlage-fuer-us-angriff-auf-kuba-a-3e564d9b-920c-4887-ace0-f4bfa6ffa0dc#ref=rss",
+   "key": "https://www.spiegel.de/politik/deutschland/kuba-bundesregierung-sieht-keine-voelkerrechtliche-grundlage-fuer-us-angriff-auf-kuba-a-3e564d9b-920c-4887-ace0-f4bfa6ffa0dc",
+   "summary": "Die Bundesregierung war zunächst zögerlich mit Kritik am US-Angriff auf Kuba. Nun distanziert sich Deutschland stärker und fordert alle Beteiligten auf, das Völkerrecht zu achten.",
+   "time": "2026-12-30T12:28:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "politik",
+   "title": "Grenzkontrollen zu Luxemburg: Grenzkontrollen an deutsch-luxemburgischer Grenze 2025 rechtmäßig",
+   "link": "https://www.zeit.de/politik/deutschland/2026-12/grenzkontrollen-luxemburg-ovg-rheinland-pfalz-bundespolizei-gxe",
+   "key": "https://www.zeit.de/politik/deutschland/2026-12/grenzkontrollen-luxemburg-ovg-rheinland-pfalz-bundespolizei-gxe",
+   "summary": "Von März bis September 2025 kontrollierte Deutschland die Grenze zu Luxemburg – das war laut Oberverwaltungsgericht rechtmäßig. Die Vorinstanz hatte anders geurteilt.",
+   "time": "2026-12-30T12:15:29+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "politik",
+   "title": "AfD: Vier Tipps, wie gesunder Menschenverstand gegen die AfD wirkt - Kolumne",
+   "link": "https://www.spiegel.de/politik/deutschland/afd-vier-tipps-wie-gesunder-menschenverstand-gegen-die-afd-wirkt-a-8822de6e-4937-4725-b0af-7d47b9f83c4a#ref=rss",
+   "key": "https://www.spiegel.de/politik/deutschland/afd-vier-tipps-wie-gesunder-menschenverstand-gegen-die-afd-wirkt-a-8822de6e-4937-4725-b0af-7d47b9f83c4a",
+   "summary": "Es herrscht Unsicherheit, wie man mit der AfD umgehen sollte. Ein Ratgeber.",
+   "time": "2026-12-30T12:00:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "politik",
+   "title": "Klage von Asylbewerberinnen: Verfassungsgericht sieht Rechte zweier Asylbewerberinnen verletzt",
+   "link": "https://www.zeit.de/politik/deutschland/2026-12/verfassungsgericht-sieht-rechte-zweier-asylbewerberinnen-verletzt",
+   "key": "https://www.zeit.de/politik/deutschland/2026-12/verfassungsgericht-sieht-rechte-zweier-asylbewerberinnen-verletzt",
+   "summary": "In Grenzverfahren am Flughafen wurden Asylanträge zweier genitalverstümmelter Frauen abgelehnt. Sie zogen vor das Bundesverfassungsgericht, das ihrer Beschwerde stattgab.",
+   "time": "2026-12-30T10:07:40+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "wirtschaft",
+   "title": "Rente: Frührentner müssen mit höheren Abschlägen rechnen",
+   "link": "https://www.zeit.de/geld/2026-12/abschlaege-vorzeitiger-renteneintritt-rente-2025-reform",
+   "key": "https://www.zeit.de/geld/2026-12/abschlaege-vorzeitiger-renteneintritt-rente-2025-reform",
+   "summary": "Wer früher aus der Lohnarbeit austritt, muss mit immer höheren Kürzungen leben. Die Linke sieht darin »massive Folgen« für Rentnerinnen und Rentner.",
+   "time": "2026-12-30T23:10:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "wirtschaft",
+   "title": "Bali Time Chamber: Wehe, du kommst als Alphamann zurück!",
+   "link": "https://www.zeit.de/2027/01/bali-time-chamber-maennlichkeit-retreat-manosphere-frauen",
+   "key": "https://www.zeit.de/2027/01/bali-time-chamber-maennlichkeit-retreat-manosphere-frauen",
+   "summary": "Keine Frauen, aber ein Kilogramm Fleisch am Tag: Die Bali Time Chamber verspricht reinste Männlichkeit. Wer sucht die? Neben unserem Autor (letztes Steak vor 15 Jahren)?",
+   "time": "2026-12-30T19:39:41+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "wirtschaft",
+   "title": "„Seit etwa einem Jahr weht der Wind spürbar rauer“: Traditionscafé schließt endgültig nach neun Jahren",
+   "link": "https://www.focus.de/finanzen/seit-etwa-einem-jahr-weht-der-wind-spuerbar-rauer-traditionscafe-schliesst-endgueltig-nach-neun-jahren_26f4869c-4221-4904-b21b-4651c7433977.html",
+   "key": "https://www.focus.de/finanzen/seit-etwa-einem-jahr-weht-der-wind-spuerbar-rauer-traditionscafe-schliesst-endgueltig-nach-neun-jahren_26f4869c-4221-4904-b21b-4651c7433977.html",
+   "summary": "Nach dem vierten Advent ist Schluss: Das Hamburger Café Beerental schließt nach 15 Jahren. Wirtschaftliche Sorgen und Personalmangel zwangen Inhaberin Nicole Günther zur Aufgabe.",
+   "time": "2026-12-30T17:58:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "wirtschaft",
+   "title": "Chef vergleicht Gucci-Kunden mit Milchkühen: Aktie sackt ab",
+   "link": "https://www.focus.de/finanzen/news/chef-vergleicht-gucci-kunden-mit-milchkuehen-aktie-sackt-ab_bfdb1b8c-17d0-45f4-af02-cea99b289c28.html",
+   "key": "https://www.focus.de/finanzen/news/chef-vergleicht-gucci-kunden-mit-milchkuehen-aktie-sackt-ab_bfdb1b8c-17d0-45f4-af02-cea99b289c28.html",
+   "summary": "Reiche Kunden sind „Verrückte“ und können gemolken werden „wie Kühe“: Abfällige Bemerkungen von Kering-Chef Luca de Meo über gut betuchte Kunden der Luxusmarke Gucci haben der Aktie des französischen Konzerns zugesetzt.",
+   "time": "2026-12-30T17:53:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "wirtschaft",
+   "title": "Fluggesellschaft bot 50 Passagieren je 7469 Euro, wenn sie nicht von Dallas nach Shanghai mitfliegen",
+   "link": "https://www.focus.de/finanzen/fluggesellschaft-bot-50-passagieren-je-7469-euro-wenn-sie-nicht-von-dallas-nach-shanghai-mitfliegen_1c799af8-4cc0-4ce4-8a91-b404b4d9122e.html",
+   "key": "https://www.focus.de/finanzen/fluggesellschaft-bot-50-passagieren-je-7469-euro-wenn-sie-nicht-von-dallas-nach-shanghai-mitfliegen_1c799af8-4cc0-4ce4-8a91-b404b4d9122e.html",
+   "summary": "Wegen starker Gegenwinde musste American Airlines bei einem Flug nach Shanghai Gewicht einsparen. 50 Freiwillige verzichteten für bis zu 7469 Euro und einen Ersatzflug auf ihre Plätze.",
+   "time": "2026-12-30T17:12:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "wirtschaft",
+   "title": "Haustechnikfirma-Inhaber Marvin verdient 4000 Euro im Monat",
+   "link": "https://www.focus.de/finanzen/haustechnikfirma-inhaber-marvin-verdient-4000-euro-im-monat_54e65f20-8241-43ab-a04d-5225b08861f9.html",
+   "key": "https://www.focus.de/finanzen/haustechnikfirma-inhaber-marvin-verdient-4000-euro-im-monat_54e65f20-8241-43ab-a04d-5225b08861f9.html",
+   "summary": "Marvin ist Handwerker durch und durch, greift aber selbst nur noch selten zum Werkzeug: Der 32-Jährige führt seit 2022 eine Haustechnikfirma in Lübbecke. Die Verantwortung für das Unternehmen und lange Arbeitstage gehen zulasten seiner Familie. Doch das Gehalt stimmt.",
+   "time": "2026-12-30T17:11:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "wirtschaft",
+   "title": "Energiewende: Solarausbau steigt auf neuen Höchststand",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/solarenergie-photovoltaik-deutschland-rekord-pv-anlagen-2026",
+   "key": "https://www.zeit.de/wirtschaft/2026-12/solarenergie-photovoltaik-deutschland-rekord-pv-anlagen-2026",
+   "summary": "In diesem Jahr hat die Erzeugung von Solarstrom erstmals die Marke von 100 Terawattstunden überschritten. Die installierte Leistung ist um 15 Prozent gestiegen.",
+   "time": "2026-12-30T17:08:54+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "wirtschaft",
+   "title": "„Habe stundenlang Hamburger eingepackt“: Michael führt nach 44 Jahren 54 McDonald’s-Filialen",
+   "link": "https://www.focus.de/finanzen/karriere/habe-stundenlang-hamburger-eingepackt-michael-fuehrt-nach-44-jahren-54-mcdonald-s-filialen_16bd64f7-c712-4eee-9212-966895d1fcdd.html",
+   "key": "https://www.focus.de/finanzen/karriere/habe-stundenlang-hamburger-eingepackt-michael-fuehrt-nach-44-jahren-54-mcdonald-s-filialen_16bd64f7-c712-4eee-9212-966895d1fcdd.html",
+   "summary": "Nach 44 Jahren übergibt McDonald’s-Unternehmer Michael Heinritzi den Großteil seines Filialimperiums. Er hahttps://vibe.burda-forward.de/articlestte mit dem Einpacken von Burgern begonnen.",
+   "time": "2026-12-30T17:06:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "wirtschaft",
+   "title": "Lampantöl statt „extra nativ“ Olivenöl: Behörden stellen 931 Liter sicher",
+   "link": "https://www.focus.de/finanzen/lampantoel-statt-extra-nativ-olivenoel-behoerden-stellen-931-liter-sicher_41e5b6da-6d45-449e-ac19-a69908a91373.html",
+   "key": "https://www.focus.de/finanzen/lampantoel-statt-extra-nativ-olivenoel-behoerden-stellen-931-liter-sicher_41e5b6da-6d45-449e-ac19-a69908a91373.html",
+   "summary": "Im Hafen von Brindisi wurde Olivenöl als „extra nativ“ deklariert – doch die Analyse ergab Lampantöl. Die Behörden beschlagnahmten 931 Liter.",
+   "time": "2026-12-30T17:02:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "wirtschaft",
+   "title": "Hamburg: Hanseatic Bank meldet Cyberangriff",
+   "link": "https://www.zeit.de/geld/2026-12/cyberangriff-hanseatic-bank-hamburg-online-banking-kundendaten",
+   "key": "https://www.zeit.de/geld/2026-12/cyberangriff-hanseatic-bank-hamburg-online-banking-kundendaten",
+   "summary": "Ein Cyberangriff hat auch personenbezogene Daten von Kunden der Hanseatic Bank getroffen. Ein finanzieller Schaden sei aber nicht entstanden. Die Bank erstattete Anzeige.",
+   "time": "2026-12-30T16:34:16+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "wirtschaft",
+   "title": "Luca de Meo: Chef von Gucci-Konzern bezeichnet Stammkunden als »verrückt«",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/gucci-kering-francesca-bellettini-luca-de-meo-video-luxus",
+   "key": "https://www.zeit.de/wirtschaft/2026-12/gucci-kering-francesca-bellettini-luca-de-meo-video-luxus",
+   "summary": "Der Chef des Luxuskonzerns Kering muss sich für abschätzige Worte über Stammkunden entschuldigen. Er hatte sie mit Milchkühen verglichen, die »eine Art Krankheit« hätten.",
+   "time": "2026-12-30T16:14:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wirtschaft",
+   "title": "BGH: Tesla-Fahrer bekommt nach Unfall kein Extrageld für teureres Modell",
+   "link": "https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b#ref=rss",
+   "key": "https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b",
+   "summary": "Nach einem unverschuldeten Unfall wollte ein Tesla-Fahrer von der Versicherung ein neues Auto bezahlt bekommen. Sein bisheriges Modell war nicht lieferbar, er orderte ein teureres. Der BGH bremste den Mann nun.",
+   "time": "2026-12-30T14:52:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "wirtschaft",
+   "title": "Biotechnologie: Das Comeback der Biontech-Gründer beginnt mit einem Zerwürfnis",
+   "link": "https://www.sueddeutsche.de/wirtschaft/oezlem-tuereci-ugur-sahin-biontech-gruendung-arife-li.3602511",
+   "key": "https://www.sueddeutsche.de/wirtschaft/oezlem-tuereci-ugur-sahin-biontech-gruendung-arife-li.3602511",
+   "summary": "Uğur Şahin und Özlem Türeci wollen mit ihrer neuen Firma Arife noch einmal Großes wagen. Doch die Trennung von Biontech verläuft offenbar alles andere als harmonisch.",
+   "time": "2026-12-30T14:43:30+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "wirtschaft",
+   "title": "Luxusmarke Gucci: Kunden beleidigen? Keine gute Idee",
+   "link": "https://www.sueddeutsche.de/wirtschaft/gucci-kering-chef-aeusserungen-li.3603054",
+   "key": "https://www.sueddeutsche.de/wirtschaft/gucci-kering-chef-aeusserungen-li.3603054",
+   "summary": "Konzernchef de Meo nennt Gucci-Kunden „Verrückte“, die man „bis zur Erschöpfung wie die Kühe gemolken hat“. Das löst scharfe Kritik aus und lässt den Börsenkurs absacken.",
+   "time": "2026-12-30T14:10:14+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wirtschaft",
+   "title": "Solaranlagen: Noch keine EU-Genehmigung für Förderung ab 2027",
+   "link": "https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027-a-739a98eb-7994-4ebc-8ecb-e4f4e379bae7#ref=rss",
+   "key": "https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027-a-739a98eb-7994-4ebc-8ecb-e4f4e379bae7",
+   "summary": "Ab 1. Januar droht beim Kauf einer neuen Solaranlage eine Förderlücke. Grund ist die ausstehende EU-Genehmigung für das neue EEG. Die Grünen machen Wirtschaftsministerin Reiche verantwortlich.",
+   "time": "2026-12-30T14:03:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "wirtschaft",
+   "title": "Reden wir über Geld: „Ich muss so malen, auch wenn keiner meine Arbeiten kaufen würde“",
+   "link": "https://www.sueddeutsche.de/wirtschaft/reden-wir-ueber-geld-ich-muss-so-malen-auch-wenn-keiner-meine-arbeiten-kaufen-wuerde-li.3583010",
+   "key": "https://www.sueddeutsche.de/wirtschaft/reden-wir-ueber-geld-ich-muss-so-malen-auch-wenn-keiner-meine-arbeiten-kaufen-wuerde-li.3583010",
+   "summary": "Der Leipziger Maler Michael Triegel über seinen altmeisterlichen Stil, die Mechanismen des Kunstmarkts und darüber, warum er gerne das Porträt von Angela Merkel für das Bundeskanzleramt gemalt hätte.",
+   "time": "2026-12-30T13:03:04+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "wirtschaft",
+   "title": "Konsum: Schokolade im Supermarkt kostet mehr – doch die Kakaobauern verdienen weniger",
+   "link": "https://www.sueddeutsche.de/wirtschaft/schokolade-preis-kakao-elfenbeinkueste-ghana-fairtrade-li.3599520",
+   "key": "https://www.sueddeutsche.de/wirtschaft/schokolade-preis-kakao-elfenbeinkueste-ghana-fairtrade-li.3599520",
+   "summary": "Um 57 Prozent hat die Elfenbeinküste den staatlich garantierten Erzeugerpreis für Kakao gesenkt. So bleibt bei den Bauern noch weniger hängen als bisher schon. Sind Fairtrade-Vereinbarungen eine Lösung?",
+   "time": "2026-12-30T13:02:12+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "wirtschaft",
+   "title": "Technologie: Hackerangriff auf Googles Kronjuwelen",
+   "link": "https://www.sueddeutsche.de/wirtschaft/hackerangriff-google-gemini-ki-modelle-cybersicherheit-li.3602868",
+   "key": "https://www.sueddeutsche.de/wirtschaft/hackerangriff-google-gemini-ki-modelle-cybersicherheit-li.3602868",
+   "summary": "Am Weihnachtsabend stehlen Hacker Google womöglich zwei seiner fortschrittlichsten Sprachmodelle. Besonders eines davon kann in falschen Händen viel Schaden anrichten.",
+   "time": "2026-12-30T12:40:55+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "wirtschaft",
+   "title": "Energie: Spritpreisdeckel, Solarförderung, Stromsteuer: Das ändert sich 2027",
+   "link": "https://www.sueddeutsche.de/wirtschaft/spritpreisdeckel-stromsteuer-solarfoerderung-tankrabatt-2027-li.3599506",
+   "key": "https://www.sueddeutsche.de/wirtschaft/spritpreisdeckel-stromsteuer-solarfoerderung-tankrabatt-2027-li.3599506",
+   "summary": "Werden Kraftstoffe und Strom dann günstiger? Und wie schnell sollte man noch eine neue Photovoltaik-Anlage installieren? Ein Überblick zum Jahreswechsel.",
+   "time": "2026-12-30T12:38:10+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wirtschaft",
+   "title": "Luca de Meo: Gucci-Konzernchef zieht über seine besten Kunden her",
+   "link": "https://www.spiegel.de/wirtschaft/luca-de-meo-gucci-konzernchef-zieht-ueber-seine-besten-kunden-her-a-bbacbf14-7315-4498-bcdb-92969fabb47a#ref=rss",
+   "key": "https://www.spiegel.de/wirtschaft/luca-de-meo-gucci-konzernchef-zieht-ueber-seine-besten-kunden-her-a-bbacbf14-7315-4498-bcdb-92969fabb47a",
+   "summary": "»Es muss eine Art Pathologie vorliegen«: Was Luca de Meo über die elitären Vorzeigekunden von Gucci sagt, ist nicht schmeichelhaft. Und offenbar geschäftsschädigend.",
+   "time": "2026-12-30T11:52:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wirtschaft",
+   "title": "Vermögen: Wie unbekannte US-Millionäre zu ihrem Reichtum kommen",
+   "link": "https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen-a-6e3c6df9-063a-4399-8acd-5388b359a468#ref=rss",
+   "key": "https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen-a-6e3c6df9-063a-4399-8acd-5388b359a468",
+   "summary": "Multimilliardäre wie Elon Musk mögen superreich und berühmt sein. Doch das Vermögen weitgehend unbekannter US-Millionäre ist zusammengenommen um ein Vielfaches höher. Ihren Reichtum verdanken sie oft vergleichsweise langweiligen Firmen.",
+   "time": "2026-12-30T09:41:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wirtschaft",
+   "title": "Dinosaurier des Jahres: Negativpreis für Energiepolitik der Bundesregierung",
+   "link": "https://www.spiegel.de/wirtschaft/soziales/dinosaurier-des-jahres-negativpreis-fuer-energiepolitik-der-bundesregierung-a-34d289d7-3278-42ad-ab65-6ad4599cbef4#ref=rss",
+   "key": "https://www.spiegel.de/wirtschaft/soziales/dinosaurier-des-jahres-negativpreis-fuer-energiepolitik-der-bundesregierung-a-34d289d7-3278-42ad-ab65-6ad4599cbef4",
+   "summary": "Der Nabu zeichnet die Bundesregierung als »Dinosaurier des Jahres« aus. Neue Gaskraftwerke und Hürden für Wind- und Solarenergie gefährden aus seiner Sicht das Klima. Und das Wirtschaftswachstum.",
+   "time": "2026-12-30T07:04:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wirtschaft",
+   "title": "LNG: Was der Stopp russischer Gasimporte für die EU bedeutet",
+   "link": "https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94#ref=rss",
+   "key": "https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94",
+   "summary": "Die EU kappt mit dem neuen Jahr alle Gaslieferungen aus Russland. Damit endet eine 80-jährige Beziehung, die Europa erpressbar machte. Doch sehr viel besser wird die Lage nicht.",
+   "time": "2026-12-30T06:20:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "kultur",
+   "title": "Serienfinale: „Babylon Berlin“ verabschiedet sich mit Millionen-Erfolg",
+   "link": "https://www.focus.de/kultur/kino-tv/serienfinale-babylon-berlin-verabschiedet-sich-mit-millionen-erfolg_9db73dec-0a50-44a3-916e-8b0c951002f7.html",
+   "key": "https://www.focus.de/kultur/kino-tv/serienfinale-babylon-berlin-verabschiedet-sich-mit-millionen-erfolg_9db73dec-0a50-44a3-916e-8b0c951002f7.html",
+   "summary": "„Babylon Berlin“ gehört zu den erfolgreichsten Produktionen des Jahres in der ARD‑Mediathek. Knapp 18 Millionen Abrufe entfallen allein auf die acht Folgen der finalen Staffel.",
+   "time": "2026-12-30T21:31:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "kultur",
+   "title": "Erstmals nach Ralph Siegels Tod: Nicole singt „Ein bisschen Frieden“ beim „Silvester-Schlagerbooom“",
+   "link": "https://www.focus.de/kultur/kino-tv/erstmals-nach-ralph-siegels-tod-nicole-singt-ein-bisschen-frieden-beim-silvester-schlagerbooom_78a97704-b947-4bb5-86ff-06fdcfa7756b.html",
+   "key": "https://www.focus.de/kultur/kino-tv/erstmals-nach-ralph-siegels-tod-nicole-singt-ein-bisschen-frieden-beim-silvester-schlagerbooom_78a97704-b947-4bb5-86ff-06fdcfa7756b.html",
+   "summary": "Nicole steht beim Silvester-Schlagerbooom ein besonderer Auftritt bevor. Gemeinsam mit John Kelly singt sie erstmals seit dem Tod von Ralph Siegel „Ein bisschen Frieden“ im Fernsehen.",
+   "time": "2026-12-30T20:56:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "kultur",
+   "title": "Motsi Mabuse blickt auf ein bewegendes Jahr zurück: „Es hat unglaublich wehgetan“",
+   "link": "https://www.focus.de/kultur/stars/motsi-mabuse-blickt-auf-ein-bewegendes-jahr-zurueck-es-hat-unglaublich-wehgetan_0a75329f-4cd8-48bb-9133-35e0614f65be.html",
+   "key": "https://www.focus.de/kultur/stars/motsi-mabuse-blickt-auf-ein-bewegendes-jahr-zurueck-es-hat-unglaublich-wehgetan_0a75329f-4cd8-48bb-9133-35e0614f65be.html",
+   "summary": "Motsi Mabuse musste in diesem Jahr offenbar einige schmerzhafte Erfahrungen machen. Kurz vor dem Jahreswechsel blickt die „Let’s Dance“-Jurorin mit emotionalen Worten auf 2026 zurück.",
+   "time": "2026-12-30T20:20:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "kultur",
+   "title": "Nach Chemotherapie: Katy Karrenbauer zeigt Kurzhaar-Frisur - „Gewöhnungsbedürftig“",
+   "link": "https://www.focus.de/kultur/stars/nach-chemotherapie-katy-karrenbauer-zeigt-kurzhaar-frisur-gewoehnungsbeduerftig_4ca17fca-5c4b-41ad-867f-5751722ce889.html",
+   "key": "https://www.focus.de/kultur/stars/nach-chemotherapie-katy-karrenbauer-zeigt-kurzhaar-frisur-gewoehnungsbeduerftig_4ca17fca-5c4b-41ad-867f-5751722ce889.html",
+   "summary": "Katy Karrenbauer hat sich von ihren langen Haaren verabschiedet. Nach ihrer zweiten Chemotherapie trägt der „Hinter Gittern“-Star nun einen Kurzhaarschnitt. Auf Instagram spricht sie auch über die Nebenwirkungen der Behandlung.",
+   "time": "2026-12-30T19:58:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "kultur",
+   "title": "„Künstliche Stimmung“: Florian Silbereisen kritisiert aufgezeichnete Silvester-Shows",
+   "link": "https://www.focus.de/kultur/kino-tv/kuenstliche-stimmung-florian-silbereisen-kritisiert-aufgezeichnete-silvester-shows_39644baf-d465-443c-949e-f31c31069dc0.html",
+   "key": "https://www.focus.de/kultur/kino-tv/kuenstliche-stimmung-florian-silbereisen-kritisiert-aufgezeichnete-silvester-shows_39644baf-d465-443c-949e-f31c31069dc0.html",
+   "summary": "Florian Silbereisen will an Silvester echte Partystimmung statt Fernseh-Kulisse. Deshalb besteht er beim „Silvester-Schlagerbooom“ auf eine Live-Übertragung.",
+   "time": "2026-12-30T19:36:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "kultur",
+   "title": "Fabian Köster berichtet von Morddrohungen »nur nach Interviews mit AfD-Politikern«",
+   "link": "https://www.spiegel.de/kultur/tv/fabian-koester-berichtet-von-morddrohungen-nur-nach-interviews-mit-afd-politikern-a-43a964fa-9a2d-4f97-b7d5-58ce51700d7e#ref=rss",
+   "key": "https://www.spiegel.de/kultur/tv/fabian-koester-berichtet-von-morddrohungen-nur-nach-interviews-mit-afd-politikern-a-43a964fa-9a2d-4f97-b7d5-58ce51700d7e",
+   "summary": "ZDF-»heute-show«-Reporter Fabian Köster führt Politiker aller Parteien aufs Glatteis, aber nur manchmal erhält er extreme Reaktionen. Über die politische Lage im Land fällte der Comedian in einem Interview ein klares Urteil.",
+   "time": "2026-12-30T19:09:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "kultur",
+   "title": "„Yellowstone“-Star Marlin „Boots“ Southerland (†80) ist tot",
+   "link": "https://www.focus.de/kultur/stars/yellowstone-star-marlin-boots-southerland-80-ist-tot_5641919c-a9e8-46a5-9987-7bd55b6d3d99.html",
+   "key": "https://www.focus.de/kultur/stars/yellowstone-star-marlin-boots-southerland-80-ist-tot_5641919c-a9e8-46a5-9987-7bd55b6d3d99.html",
+   "summary": "Marlin „Boots“ Southerland ist im Alter von 80 Jahren gestorben. Ausgerechnet am ersten Weihnachtsfeiertag musste seine Familie Abschied von dem „Yellowstone“-Star nehmen. Seine Tochter machte seinen Tod öffentlich.",
+   "time": "2026-12-30T19:07:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "kultur",
+   "title": "Gudrun Ritter: Schauspielerin ist tot",
+   "link": "https://www.spiegel.de/kultur/schauspielerin-gudrun-ritter-ist-tot-a-352e98a2-eabc-4e40-85f0-f50f8caf8e96#ref=rss",
+   "key": "https://www.spiegel.de/kultur/schauspielerin-gudrun-ritter-ist-tot-a-352e98a2-eabc-4e40-85f0-f50f8caf8e96",
+   "summary": "Sie begann ihre Karriere am Deutschen Theater, später stand sie etwa für »Bella Block« oder den Film »Boxhagener Platz« vor der Kamera: Schauspielerin Gudrun Ritter ist im Alter von 90 Jahren gestorben.",
+   "time": "2026-12-30T17:09:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "kultur",
+   "title": "Dune 3: Nach abgesagter Premiere startet der Film doch in China",
+   "link": "https://www.spiegel.de/kultur/kino/dune-3-china-laesst-neuen-teil-nach-streit-um-dalai-lama-kostuem-anlaufen-a-77016d47-336d-4e8c-929a-f3167fb9d4f6#ref=rss",
+   "key": "https://www.spiegel.de/kultur/kino/dune-3-china-laesst-neuen-teil-nach-streit-um-dalai-lama-kostuem-anlaufen-a-77016d47-336d-4e8c-929a-f3167fb9d4f6",
+   "summary": "Die China-Premiere des dritten »Dune«-Films war überraschend abgesagt worden. Ein vom Dalai Lama inspiriertes Kostüm habe »eine rote Linie« überschritten, hieß es. Nun startet das Epos doch in den chinesischen Kinos.",
+   "time": "2026-12-30T14:01:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "kultur",
+   "title": "»Kochen mit Ketchup«: Kochen Sie doch mal was mit Ketchup!",
+   "link": "https://www.zeit.de/2027/01/kochen-mit-ketchup-holm-friebe-rainer-kirberg-buch",
+   "key": "https://www.zeit.de/2027/01/kochen-mit-ketchup-holm-friebe-rainer-kirberg-buch",
+   "summary": "Ist Ketchup Trash? Radikal? Oder die demokratischste Soße der Welt? Wir haben diese Fragen mit dem Sachbuchautor Holm Friebe diskutiert – beim Kochen.",
+   "time": "2026-12-30T13:44:06+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "kultur",
+   "title": "Deutsche Bahn: „Der Arschloch-Faktor in der 1. Klasse ist gewaltig“",
+   "link": "https://www.sueddeutsche.de/projekte/artikel/kultur/matthias-brandt-deutsche-bahn-interview-schauspieler-verspaetungen-e020747/",
+   "key": "https://www.sueddeutsche.de/projekte/artikel/kultur/matthias-brandt-deutsche-bahn-interview-schauspieler-verspaetungen-e020747",
+   "summary": "Matthias Brandt und die Bahn verbindet eine epische Beziehung: Inzwischen wählt der Schauspieler Auftritte im Land danach aus, wo die Bahn gerade (nicht) baut. Zeit für ein Gespräch über das Jahr auf den Schienen.",
+   "time": "2026-12-30T13:30:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "kultur",
+   "title": "ARD und ZDF: Welche Sender und Programme im neuen Jahr wegfallen",
+   "link": "https://www.spiegel.de/kultur/tv/ard-und-zdf-welche-sender-und-programme-im-neuen-jahr-wegfallen-a-99c98bce-2f5c-49c2-b897-e783aa1c862e#ref=rss",
+   "key": "https://www.spiegel.de/kultur/tv/ard-und-zdf-welche-sender-und-programme-im-neuen-jahr-wegfallen-a-99c98bce-2f5c-49c2-b897-e783aa1c862e",
+   "summary": "Zum Jahreswechsel werden die ARD-Spartensender One, ARD alpha und tagesschau24 eingestellt. Es sind nicht die einzigen großen Einschnitte im Angebot der Öffentlich-Rechtlichen – der Überblick.",
+   "time": "2026-12-30T13:29:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "kultur",
+   "title": "Ideengeschichte: Ein konservativer Optimist",
+   "link": "https://www.sueddeutsche.de/kultur/hermann-luebbe-100-geburtstag-philosoph-li.3602202",
+   "key": "https://www.sueddeutsche.de/kultur/hermann-luebbe-100-geburtstag-philosoph-li.3602202",
+   "summary": "Hermann Lübbe ist der Last Man Standing der skeptischen Generation der deutschen Philosophie. Heute feiert er seinen 100. Geburtstag. Sein nervenstarker Liberalismus verdient es, wiederentdeckt zu werden.",
+   "time": "2026-12-30T13:25:51+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "kultur",
+   "title": "Literatur: Kassensturz der Trauer",
+   "link": "https://www.sueddeutsche.de/kultur/elfriede-jelinek-letzter-text-achtung-abfahrt-homepage-li.3601879",
+   "key": "https://www.sueddeutsche.de/kultur/elfriede-jelinek-letzter-text-achtung-abfahrt-homepage-li.3601879",
+   "summary": "Elfriede Jelinek veröffentlicht auf ihrer Homepage mit „Achtung, Abfahrt!“ ein Requiem zum Tod ihres Mannes: intim, weltumspannend, bewegend. Es soll, sagt die Dichterin, ihr letzter literarischer Text gewesen sein.",
+   "time": "2026-12-30T13:21:43+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "kultur",
+   "title": "Kunst: Das Bodybildungsbürgertum",
+   "link": "https://www.sueddeutsche.de/kultur/kunst-museen-fitness-biennale-venedig-li.3590920",
+   "key": "https://www.sueddeutsche.de/kultur/kunst-museen-fitness-biennale-venedig-li.3590920",
+   "summary": "Zentraler Gegenstand des Ausstellungsjahres 2026 war der menschliche Körper. Er performte, machte Gymnastik oder stand sich die Beine in den Bauch. Ein letztes Aufbäumen des Humanismus?",
+   "time": "2026-12-30T13:18:28+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "kultur",
+   "title": "Chow-Chow im Vatikan: Der Hund Gottes",
+   "link": "https://www.sueddeutsche.de/kultur/papst-leo-haustier-der-hund-gottes-max-chow-chow-li.3602878",
+   "key": "https://www.sueddeutsche.de/kultur/papst-leo-haustier-der-hund-gottes-max-chow-chow-li.3602878",
+   "summary": "Bei Papst Leo XIV. wohnt neuerdings ein flauschiger Welpe namens Max. Er wird mit einem Patchwork-Modell umsorgt und darf im Vatikan wohnen, obwohl Haustiere dort eigentlich verboten sind. Warum das Hoffnung spendet.",
+   "time": "2026-12-30T13:15:41+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "kultur",
+   "title": "Jahresrückblicke: Der Druck, Musik so zu hören, dass man später damit angeben kann",
+   "link": "https://www.zeit.de/2027/01/jahresrueckblick-apps-musik-e-scooter",
+   "key": "https://www.zeit.de/2027/01/jahresrueckblick-apps-musik-e-scooter",
+   "summary": "Spotify Wrapped ist nichts anderes als eine alljährliche Leistungsschau des eigenen Geschmacks, findet unsere Autorin. Sie trumpft lieber mit ihrer E-Scooter-Performance.",
+   "time": "2026-12-30T12:40:23+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "kultur",
+   "title": "Tugan Sokhiev und das Neujahrskonzert: „Wieso müssen Künstler Verantwortung tragen für das, was andere verbrechen?“",
+   "link": "https://www.sueddeutsche.de/kultur/tugan-sokhiev-dirigent-neujahrskonzert-wiener-philharmoniker-russland-li.3599682",
+   "key": "https://www.sueddeutsche.de/kultur/tugan-sokhiev-dirigent-neujahrskonzert-wiener-philharmoniker-russland-li.3599682",
+   "summary": "Der aus Russland stammende Spitzendirigent hatte vier Jahre lang keinen Chefposten inne. Schuld daran war der Ukraine-Krieg. Am 1. Januar aber wird er den legendären Auftritt der Wiener Philharmoniker leiten.",
+   "time": "2026-12-30T11:09:10+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "kultur",
+   "title": "»Babylon Berlin«: Letzte Staffel erzielt Rekord mit 17 Millionen Abrufen",
+   "link": "https://www.spiegel.de/kultur/tv/babylon-berlin-holt-zum-abschied-17-millionen-abrufe-a-69856e65-f99a-4ece-949d-7e06fe6e924c#ref=rss",
+   "key": "https://www.spiegel.de/kultur/tv/babylon-berlin-holt-zum-abschied-17-millionen-abrufe-a-69856e65-f99a-4ece-949d-7e06fe6e924c",
+   "summary": "Mit der fünften Staffel ist die Erfolgsserie »Babylon Berlin« zu Ende gegangen – und hat Rekorde in der ARD-Mediathek aufgestellt. Auch »Die Friesenjunkies« und »Westend Girl« erreichten millionenfache Abrufe.",
+   "time": "2026-12-30T09:56:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "kultur",
+   "title": "»Prominent verwandt«: Was einen guten Fernsehbums im Trash-TV ausmacht",
+   "link": "https://www.spiegel.de/kultur/tv/im-trash-tv-wurde-2026-emsig-kopuliert-aber-nirgendwo-so-folgenreich-wie-bei-prominent-verwandt-was-macht-einen-guten-fernsehbums-aus-a-ab3ae91d-04a3-427e-94f7-7900b2a112fc#ref=rss",
+   "key": "https://www.spiegel.de/kultur/tv/im-trash-tv-wurde-2026-emsig-kopuliert-aber-nirgendwo-so-folgenreich-wie-bei-prominent-verwandt-was-macht-einen-guten-fernsehbums-aus-a-ab3ae91d-04a3-427e-94f7-7900b2a112fc",
+   "summary": "",
+   "time": "2026-12-30T06:12:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "wissen",
+   "title": "Depression und Entzündungen : Depressiv? Vielleicht ist eine Entzündung schuld",
+   "link": "https://www.zeit.de/gesundheit/2026-12/depression-entzuendungen-koerper-gehirn-ursachen",
+   "key": "https://www.zeit.de/gesundheit/2026-12/depression-entzuendungen-koerper-gehirn-ursachen",
+   "summary": "Entzündungen erfüllen im Körper wichtige Funktionen. Sie können sich aber auch auf Psyche und Gehirn auswirken. Was Fachleute über »entzündliche Depressionen« wissen.",
+   "time": "2026-12-30T17:58:01+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "wissen",
+   "title": "Forscher entdecken womöglich erdnächstes Schwarzes Loch",
+   "link": "https://www.focus.de/wissen/forscher-entdecken-womoeglich-erdnaechstes-schwarzes-loch_b5b22ff0-9b33-4abe-914b-254b18006026.html",
+   "key": "https://www.focus.de/wissen/forscher-entdecken-womoeglich-erdnaechstes-schwarzes-loch_b5b22ff0-9b33-4abe-914b-254b18006026.html",
+   "summary": "Ein unsichtbarer Begleiter zwingt einen ausgebrannten Stern auf eine ungewöhnliche Bahn. Seine Schwerkraft verrät ein mögliches Rekordobjekt.",
+   "time": "2026-12-30T17:18:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wissen",
+   "title": "Hilfe bei Migräne: So können Betroffene lernen, Attacken vorzubeugen",
+   "link": "https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen-a-bafac9f4-6913-4ae2-a68c-aed3ad046b2f#ref=rss",
+   "key": "https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen-a-bafac9f4-6913-4ae2-a68c-aed3ad046b2f",
+   "summary": "Rund zehn Millionen Menschen in Deutschland leiden unter Migräne. Viele Patienten sind nicht optimal versorgt. Dabei hat die Forschung längst gezeigt: Gezielte Methoden können Beschwerden lindern.",
+   "time": "2026-12-30T16:58:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wissen",
+   "title": "Wetterbilanz 2026 des DWD: Nie gab es an einem einzigen Tag so viele Tornados",
+   "link": "https://www.spiegel.de/wissenschaft/natur/wetterbilanz-2026-des-dwd-nie-gab-es-an-einem-einzigen-tag-so-viele-tornados-a-b0f4cba3-9a2e-4f5e-bc0d-5339fcf30cd3#ref=rss",
+   "key": "https://www.spiegel.de/wissenschaft/natur/wetterbilanz-2026-des-dwd-nie-gab-es-an-einem-einzigen-tag-so-viele-tornados-a-b0f4cba3-9a2e-4f5e-bc0d-5339fcf30cd3",
+   "summary": "Hitze und Trockenheit haben das Wetter in diesem Jahr bestimmt. Der Deutsche Wetterdienst registrierte gleich mehrere Extreme. Der Klimawandel trägt daran einen großen Anteil.",
+   "time": "2026-12-30T15:37:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "wissen",
+   "title": "Astronomie: 2027 bringt lange Sternschnuppennächte und die zweitlängste Sonnenfinsternis des Jahrhunderts",
+   "link": "https://www.focus.de/wissen/astronomie-2027-bringt-lange-sternschnuppennaechte-und-die-zweitlaengste-sonnenfinsternis-des-jahrhunderts_445028d8-7ee6-4251-bf70-99bbc19a5ed4.html",
+   "key": "https://www.focus.de/wissen/astronomie-2027-bringt-lange-sternschnuppennaechte-und-die-zweitlaengste-sonnenfinsternis-des-jahrhunderts_445028d8-7ee6-4251-bf70-99bbc19a5ed4.html",
+   "summary": "2027 wird ein spannendes Jahr für Himmelsbeobachter: Im August zieht eine totale Sonnenfinsternis über Spanien und Ägypten. Dazu gibt es Sternschnuppen, eine Mondfinsternis und gut sichtbare Planeten.",
+   "time": "2026-12-30T15:36:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "wissen",
+   "title": "Interaktive Karte zeigt, welche invasiven Arten vor Ihrer Haustür leben",
+   "link": "https://www.focus.de/wissen/interaktive-karte-zeigt-welche-invasiven-arten-vor-ihrer-haustuer-leben_af16d145-5a01-447f-b3c3-a2a0e1819778.html",
+   "key": "https://www.focus.de/wissen/interaktive-karte-zeigt-welche-invasiven-arten-vor-ihrer-haustuer-leben_af16d145-5a01-447f-b3c3-a2a0e1819778.html",
+   "summary": "Waschbären bedrohen seltene Schildkröten, Nilgänse verdrängen heimische Vögel und Asiatische Hornissen machen Jagd auf Bienen: Immer mehr fremde Arten breiten sich in Deutschland aus. Wo sie leben, welche Schäden sie anrichten – und was sich noch tun lässt.",
+   "time": "2026-12-30T13:42:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wissen",
+   "title": "Gesundheit: Warum geht jeder vierte Deutsche nicht zur Vorsorge?",
+   "link": "https://www.spiegel.de/wissenschaft/medizin/gesundheit-warum-geht-jeder-vierte-deutsche-nicht-zur-vorsorge-a-23970c31-0ab6-4692-976a-806abbddbd09#ref=rss",
+   "key": "https://www.spiegel.de/wissenschaft/medizin/gesundheit-warum-geht-jeder-vierte-deutsche-nicht-zur-vorsorge-a-23970c31-0ab6-4692-976a-806abbddbd09",
+   "summary": "Aktuelle Umfragen zeigen: Millionen Deutsche verzichten auf Vorsorgeuntersuchungen, obwohl sie ihnen zustehen. Woran könnte das liegen?",
+   "time": "2026-12-30T12:59:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "wissen",
+   "title": "Regionale Lebenserwartung: Warum Männer in Bayern länger leben als in Sachsen-Anhalt",
+   "link": "https://www.sueddeutsche.de/projekte/artikel/wissen/lebenserwartung-deutschland-bayern-sachsen-anhalt-regionale-unterschiede-e656567/",
+   "key": "https://www.sueddeutsche.de/projekte/artikel/wissen/lebenserwartung-deutschland-bayern-sachsen-anhalt-regionale-unterschiede-e656567",
+   "summary": "Die Lebenserwartung der Deutschen steigt weiter an, unterscheidet sich aber regional. Zwischen Sachsen-Anhalt und Bayern liegen für Männer mehr als drei Jahre. Warum ist das so? Eine Spurensuche.",
+   "time": "2026-12-30T12:43:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "wissen",
+   "title": "Psychologie: Ohne Mühe wird es fad",
+   "link": "https://www.sueddeutsche.de/wissen/psychologie-gute-vorsaetze-anstrengung-sinn-gewissenhaftigkeit-li.3602457",
+   "key": "https://www.sueddeutsche.de/wissen/psychologie-gute-vorsaetze-anstrengung-sinn-gewissenhaftigkeit-li.3602457",
+   "summary": "Gute Vorsätze scheitern oft daran, dass sie anstrengend sind. Dabei würden viele Menschen gerade aus Strapazen etwas Wichtiges schöpfen.",
+   "time": "2026-12-30T12:38:11+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wissen",
+   "title": "Demografie: Weltbevölkerung steigt auf 8,34 Milliarden Menschen",
+   "link": "https://www.spiegel.de/wissenschaft/mensch/weltbevoelkerung-auf-der-erde-leben-jetzt-geschaetzt-8-34-milliarden-menschen-a-505360f1-afd6-4b7e-baa6-5aa64e889969#ref=rss",
+   "key": "https://www.spiegel.de/wissenschaft/mensch/weltbevoelkerung-auf-der-erde-leben-jetzt-geschaetzt-8-34-milliarden-menschen-a-505360f1-afd6-4b7e-baa6-5aa64e889969",
+   "summary": "Die globale Bevölkerungszahl ist in diesem Jahr weiter gestiegen. Allerdings verlangsamt sich das Wachstum. Zwischen den Weltregionen gibt es enorme Unterschiede.",
+   "time": "2026-12-30T11:40:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wissen",
+   "title": "Silvester: Umweltbundesamt erwartet Rekordwerte bei Feinstaub",
+   "link": "https://www.spiegel.de/wissenschaft/medizin/feuerwerk-experten-rechnen-mit-feinstaub-rekord-in-der-silvesternacht-a-92e2b159-03e4-4cde-af20-d602f9516f86#ref=rss",
+   "key": "https://www.spiegel.de/wissenschaft/medizin/feuerwerk-experten-rechnen-mit-feinstaub-rekord-in-der-silvesternacht-a-92e2b159-03e4-4cde-af20-d602f9516f86",
+   "summary": "Böllern macht nicht nur Lärm, es verschmutzt auch die Luft: Das Umweltbundesamt rechnet an Silvester mit den höchsten Feinstaubwerten des Jahres. Immerhin ist das Wetter in diesem Jahr günstig.",
+   "time": "2026-12-30T11:34:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "wissen",
+   "title": "Form der Wechselwirkung: Stern saugt Atmosphäre eines Exoplaneten ab",
+   "link": "https://www.focus.de/wissen/weltraum/form-der-wechselwirkung-stern-saugt-atmosphaere-eines-exoplaneten-ab_5783e95d-fb1f-430a-b0c7-b4b34cacdd4b.html",
+   "key": "https://www.focus.de/wissen/weltraum/form-der-wechselwirkung-stern-saugt-atmosphaere-eines-exoplaneten-ab_5783e95d-fb1f-430a-b0c7-b4b34cacdd4b.html",
+   "summary": "Beobachtungen zeigen, dass das Magnetfeld eines Sterns die entweichende Atmosphäre eines Exoplaneten einfängt und zum Stern leitet.",
+   "time": "2026-12-30T10:59:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wissen",
+   "title": "SpaceX: Elon Musk plant Satelliteninternet für künftige Mondmissionen",
+   "link": "https://www.spiegel.de/wissenschaft/technik/elon-musk-und-seine-firma-spacex-planen-satelliteninternet-fuer-den-mond-a-eff2a034-4a76-4072-8fbb-08187412ac26#ref=rss",
+   "key": "https://www.spiegel.de/wissenschaft/technik/elon-musk-und-seine-firma-spacex-planen-satelliteninternet-fuer-den-mond-a-eff2a034-4a76-4072-8fbb-08187412ac26",
+   "summary": "Der Techmilliardär möchte auch den Mond mit Internet versorgen – als Vorbereitung für künftige Missionen. Hunderte Satelliten sind dafür vorgesehen. Die Europäer wollen eine eigene Konstellation aufbauen.",
+   "time": "2026-12-30T10:28:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "wissen",
+   "title": "Beruflicher Erfolg der Kinder: Ist Ihr Kind beruflich sehr erfolgreich?",
+   "link": "https://www.zeit.de/arbeit/2026-12/beruflicher-erfolg-kinder-eltern-erziehung-aufruf",
+   "key": "https://www.zeit.de/arbeit/2026-12/beruflicher-erfolg-kinder-eltern-erziehung-aufruf",
+   "summary": "Wenn der Nachwuchs beruflich erfolgreich ist, sind Eltern stolz – oft auch auf sich. Wir wollen von Ihnen wissen: Was haben Sie dazu beigetragen? Erzählen Sie uns davon.",
+   "time": "2026-12-30T09:14:13+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "gesellschaft",
+   "title": "Umweltverschmutzung: Großeinsatz gegen Ölteppich auf Südkoreas Ferieninsel Jeju",
+   "link": "https://www.sueddeutsche.de/panorama/oel-olteppich-umwelt-tanker-meeresschutz-meeresbiologie-li.3603187",
+   "key": "https://www.sueddeutsche.de/panorama/oel-olteppich-umwelt-tanker-meeresschutz-meeresbiologie-li.3603187",
+   "summary": "Nach einer Tankerkollision vor Jeju hat ein Ölteppich die Küste der Ferieninsel erreicht. Hunderte Helfer wurden mobilisiert.",
+   "time": "2026-12-31T02:34:57+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "gesellschaft",
+   "title": "Nick Park: Macher von »Wallace und Gromit« wird zum Ritter geschlagen",
+   "link": "https://www.spiegel.de/panorama/nick-park-macher-von-wallace-und-gromit-wird-zum-ritter-geschlagen-a-b366f201-d1bc-492b-8f14-8adf9b6b3713#ref=rss",
+   "key": "https://www.spiegel.de/panorama/nick-park-macher-von-wallace-und-gromit-wird-zum-ritter-geschlagen-a-b366f201-d1bc-492b-8f14-8adf9b6b3713",
+   "summary": "Seit Jahrzehnten erfreut Nick Park die Zuschauer mit seinen Knet-Animationen. Nun wird er für seine Verdienste mit dem Ritterschlag ausgezeichnet. Gerechnet hatte er damit nach eigenen Angaben nicht.",
+   "time": "2026-12-31T00:06:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "gesellschaft",
+   "title": "Mensch bei Auseinandersetzung verletzt – Polizei fahndet",
+   "link": "https://www.focus.de/panorama/welt/mensch-bei-auseinandersetzung-verletzt-polizei-fahndet_5ded59d2-1888-42f8-92e1-ffabf8716056.html",
+   "key": "https://www.focus.de/panorama/welt/mensch-bei-auseinandersetzung-verletzt-polizei-fahndet_5ded59d2-1888-42f8-92e1-ffabf8716056.html",
+   "summary": "In der Dresdner Johannstadt kommt es zu einem Streit. Am Ende kommt ein Mensch ins Krankenhaus. Ein anderer flüchtet, nach ihm fahndet die Polizei.",
+   "time": "2026-12-30T23:03:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "gesellschaft",
+   "title": "Unwetter in Kalifornien: Wintersturm in Kalifornien bringt Überschwemmungen und Stromausfälle",
+   "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-kalifornien-wintersturm-san-francisco-evakuierung-ueberschwemmungen",
+   "key": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/unwetter-kalifornien-wintersturm-san-francisco-evakuierung-ueberschwemmungen",
+   "summary": "Die Behörden in Kalifornien haben in mehreren Landkreisen Evakuierungen angeordnet. Der Wetterdienst warnt weiterhin vor starken Windböen.",
+   "time": "2026-12-30T22:40:49+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "gesellschaft",
+   "title": "Fünf Tonnen Pyrotechnik in Berlin beschlagnahmt",
+   "link": "https://www.focus.de/panorama/welt/fuenf-tonnen-pyrotechnik-in-berlin-beschlagnahmt_08e43933-69c2-4951-8c01-6af81d0915b7.html",
+   "key": "https://www.focus.de/panorama/welt/fuenf-tonnen-pyrotechnik-in-berlin-beschlagnahmt_08e43933-69c2-4951-8c01-6af81d0915b7.html",
+   "summary": "Seit Wochen versuchen Polizisten, illegale Böller sicherzustellen. Mehr als 100 Kugelbomben haben sie schon beschlagnahmt. Wenige Stunden vor Silvester kommen mehrere Lkw-Ladungen Pyrotechnik hinzu.",
+   "time": "2026-12-30T22:17:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "gesellschaft",
+   "title": "Uno: Mehr als 4400 Tote und Vermisste bei Bootsfluchten",
+   "link": "https://www.spiegel.de/panorama/uno-mehr-als-4400-tote-und-vermisste-bei-bootsfluchten-a-6cea8e4b-8214-4523-be47-b5a8b282689a#ref=rss",
+   "key": "https://www.spiegel.de/panorama/uno-mehr-als-4400-tote-und-vermisste-bei-bootsfluchten-a-6cea8e4b-8214-4523-be47-b5a8b282689a",
+   "summary": "Mindestens 4400 Menschen sind in diesem Jahr auf den wichtigsten Fluchtrouten weltweit gestorben oder werden vermisst. Ein aktuelles Schiffsunglück vor der Küste Tunesiens zeigt die dramatische Lage im Mittelmeer.",
+   "time": "2026-12-30T21:16:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "focus",
+   "topic": "gesellschaft",
+   "title": "„Es tut ein bisschen weh“: Klaas (78) sieht wie sein Lebenswerk unter den Hammer kommt",
+   "link": "https://www.focus.de/panorama/welt/es-tut-ein-bisschen-weh-klaas-78-sieht-wie-sein-lebenswerk-unter-den-hammer-kommt_46fa06a2-9e88-4525-8607-e4006337cebd.html",
+   "key": "https://www.focus.de/panorama/welt/es-tut-ein-bisschen-weh-klaas-78-sieht-wie-sein-lebenswerk-unter-den-hammer-kommt_46fa06a2-9e88-4525-8607-e4006337cebd.html",
+   "summary": "Klaas Veenstra arbeitete 46 Jahre lang in einer Fahrradfabrik. Dieser blieb er auch im Rentenalter verbunden. Doch jetzt werden die Räder wegen einer Insolvenz versteigert.",
+   "time": "2026-12-30T20:01:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "gesellschaft",
+   "title": "England: Ehepaar und Sohn nach Fund von 84 verwahrlosten Hunden verurteilt",
+   "link": "https://www.spiegel.de/panorama/justiz/england-ehepaar-und-sohn-nach-fund-von-84-verwahrlosten-hunden-verurteilt-a-fbc86fd3-9fe8-48f3-8bc7-c6c821f10be8#ref=rss",
+   "key": "https://www.spiegel.de/panorama/justiz/england-ehepaar-und-sohn-nach-fund-von-84-verwahrlosten-hunden-verurteilt-a-fbc86fd3-9fe8-48f3-8bc7-c6c821f10be8",
+   "summary": "In einem Haus im nordenglischen Doncaster haben Polizisten 84 unter erbärmlichen Bedingungen gehaltene Hunde entdeckt. Ein Gericht hat nun das Ehepaar und seinen Sohn verurteilt.",
+   "time": "2026-12-30T19:28:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "gesellschaft",
+   "title": "Migration: Mehr als 80 Menschen von Sea-Watch aus dem Mittelmeer gerettet",
+   "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/sea-watch-5-oelplattform-didon-mittelmeer-fluechtlinge",
+   "key": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/sea-watch-5-oelplattform-didon-mittelmeer-fluechtlinge",
+   "summary": "Die Hilfsorganisation Sea-Watch hat mehr als 80 Menschen von einer unbemannten Ölplattform im Mittelmeer gerettet. Überlebende berichteten von mindestens 25 Vermissten.",
+   "time": "2026-12-30T19:23:08+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "gesellschaft",
+   "title": "Leverkusen: Stadt erlässt Feuerwerksverbot rund um eingestürztes Haus",
+   "link": "https://www.spiegel.de/panorama/justiz/leverkusen-stadt-erlaesst-feuerwerksverbot-rund-um-eingestuerztes-haus-a-276cbcaa-7e7b-46ed-ba10-906f9873049d#ref=rss",
+   "key": "https://www.spiegel.de/panorama/justiz/leverkusen-stadt-erlaesst-feuerwerksverbot-rund-um-eingestuerztes-haus-a-276cbcaa-7e7b-46ed-ba10-906f9873049d",
+   "summary": "Nahe der Unglücksstelle in Leverkusen darf an Silvester kein Feuerwerk gezündet werden. Die Stadt will verhindern, dass benachbarte Gebäude in Brand geraten.",
+   "time": "2026-12-30T18:01:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "gesellschaft",
+   "title": "Bundesverfassungsgericht: Genitalverstümmelte Frauen siegen im Asylverfahren",
+   "link": "https://www.spiegel.de/panorama/gesellschaft/geas-reform-beschleunigtes-asylgrenzverfahren-von-bundesverfassungsgericht-geprueft-a-7788e66c-cdd0-43f4-9b3c-58f58e620172#ref=rss",
+   "key": "https://www.spiegel.de/panorama/gesellschaft/geas-reform-beschleunigtes-asylgrenzverfahren-von-bundesverfassungsgericht-geprueft-a-7788e66c-cdd0-43f4-9b3c-58f58e620172",
+   "summary": "Zwei Frauen, verschwundene Pässe und die drohende Zurückweisung: Das Bundesverfassungsgericht hat sich erstmals eingehend mit einem neuen, beschleunigten Asylverfahren beschäftigt. Die Beschlüsse dürften Folgen haben.",
+   "time": "2026-12-30T17:33:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "gesellschaft",
+   "title": "Silvester: Polizei findet tonnenweise Feuerwerkskörper für illegalen Verkauf",
+   "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/dortmund-feuerwerkskoerper-polizei-illegaler-verkauf-gxe",
+   "key": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/dortmund-feuerwerkskoerper-polizei-illegaler-verkauf-gxe",
+   "summary": "Bei einem 18-Jährigen in Dortmund sind zwei Tonnen Pyrotechnik sichergestellt worden. In der Nähe von Stuttgart fanden Ermittler zwölf Tonnen Feuerwerk in Containern.",
+   "time": "2026-12-30T17:01:11+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "gesellschaft",
+   "title": "Mühlhausen: 14-Jährige soll Jugendlichen zu Amoktat angestiftet haben",
+   "link": "https://www.spiegel.de/panorama/justiz/muehlhausen-14-jaehrige-soll-jugendlichen-zu-amoktat-angestiftet-haben-a-cbb213b2-73aa-4b69-be66-0495e60715f5#ref=rss",
+   "key": "https://www.spiegel.de/panorama/justiz/muehlhausen-14-jaehrige-soll-jugendlichen-zu-amoktat-angestiftet-haben-a-cbb213b2-73aa-4b69-be66-0495e60715f5",
+   "summary": "»Menschenverachtendes und rechtsextremes Gedankengut« bewog einen Teenager wohl zu der Gewalttat an einer Thüringer Schule. Der Anstoß kam offenbar von einer Onlinebekanntschaft.",
+   "time": "2026-12-30T16:38:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "gesellschaft",
+   "title": "Hauseinsturz in Leverkusen: Staatsanwaltschaft ermittelt jetzt wegen achtfachen Mordes",
+   "link": "https://www.sueddeutsche.de/panorama/leverkusen-hauseinsturz-tote-ermittlungen-staatsanwaltschaft-achtfacher-mord-li.3602804",
+   "key": "https://www.sueddeutsche.de/panorama/leverkusen-hauseinsturz-tote-ermittlungen-staatsanwaltschaft-achtfacher-mord-li.3602804",
+   "summary": "Ein Richter erlässt Haftbefehl gegen den 56-jährigen Tatverdächtigen, der derzeit im Koma liegt. Er soll Feuer in seiner Wohnung gelegt haben, das zu einer Explosion und zum Einsturz des Gebäudes führte.",
+   "time": "2026-12-30T16:24:12+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "gesellschaft",
+   "title": "Hauseinsturz in Leverkusen: Bewohner nach Hauseinsturz in Leverkusen unter Mordverdacht",
+   "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/haftbefehl-gegen-bewohner-nach-hauseinsturz-in-leverkusen-erlassen",
+   "key": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/haftbefehl-gegen-bewohner-nach-hauseinsturz-in-leverkusen-erlassen",
+   "summary": "Der bereits tatverdächtige Bewohner des eingestürzten Hauses in Leverkusen steht laut Ermittlern unter Mordverdacht. Das Amtsgericht Köln hat einen Haftbefehl erlassen.",
+   "time": "2026-12-30T15:45:45+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "gesellschaft",
+   "title": "Leverkusen: Als wäre das Haus weggesprengt worden",
+   "link": "https://www.sueddeutsche.de/panorama/leverkusen-explosion-hauseinsturz-vermisste-unglueck-li.3601878",
+   "key": "https://www.sueddeutsche.de/panorama/leverkusen-explosion-hauseinsturz-vermisste-unglueck-li.3601878",
+   "summary": "In Leverkusen ist ein vierstöckiges Haus explodiert, und es ist nichts mehr übrig, kein Fassadenrest, keine Mauerteile, nur Trümmer. Zwei Menschen sind gestorben, mehrere Menschen werden noch vermisst. Den Nachbarn fällt nur ein Wort ein: „Schock“.",
+   "time": "2026-12-30T14:57:06+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "gesellschaft",
+   "title": "Nepal: „Für die Leute ist das wie ein Friedhof“",
+   "link": "https://www.sueddeutsche.de/panorama/nepal-sturzflut-nuwakot-rasuwa-klimawandel-ueberlebende-ortsbesuch-li.3591952",
+   "key": "https://www.sueddeutsche.de/panorama/nepal-sturzflut-nuwakot-rasuwa-klimawandel-ueberlebende-ortsbesuch-li.3591952",
+   "summary": "Vier Monate nach der Sturzflut haben die Behörden in Nepal fast 4000 Vermisste für tot erklärt. Wie geht es jenen, die sich retten konnten? Zu Besuch bei Menschen, die um ein neues Leben kämpfen.",
+   "time": "2026-12-30T14:51:21+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "gesellschaft",
+   "title": "Streit um Gedenkstätte: Wie gedenkt man so vieler toter Jugendlicher?",
+   "link": "https://www.sueddeutsche.de/panorama/crans-montana-brand-gedenkstaette-schweiz-2026-li.3591000",
+   "key": "https://www.sueddeutsche.de/panorama/crans-montana-brand-gedenkstaette-schweiz-2026-li.3591000",
+   "summary": "Hier starben 41 Menschen, viele von ihnen noch fast Kinder. Vor einem Jahr brannte in der Neujahrsnacht die Bar „Le Constellation“ in Crans-Montana. Und nun? Soll eine Gedenkstätte entstehen. Doch nicht alle möchten das.",
+   "time": "2026-12-30T13:37:11+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "sz",
+   "topic": "gesellschaft",
+   "title": "Google-Bewertungen: Fast so beeindruckend wie die Niagarafälle",
+   "link": "https://www.sueddeutsche.de/panorama/google-maps-prank-england-manchester-levenshulme-waterfall-li.3602597",
+   "key": "https://www.sueddeutsche.de/panorama/google-maps-prank-england-manchester-levenshulme-waterfall-li.3602597",
+   "summary": "In Google-Maps-Bewertungen schwärmen Besucher von einem sensationellen Wasserfall bei Manchester. Touristen reisen extra aus Pakistan oder Spanien an – und trauen ihren Augen nicht.",
+   "time": "2026-12-30T13:12:50+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "ausland",
+   "title": "Zahl der Toten nach Explosionen in Serbien auf 21 gestiegen",
+   "link": "https://www.spiegel.de/ausland/zahl-der-toten-nach-explosionen-in-serbien-auf-21-gestiegen-a-a423bfad-44a4-4275-8c1b-5cfcb62cfa18#ref=rss",
+   "key": "https://www.spiegel.de/ausland/zahl-der-toten-nach-explosionen-in-serbien-auf-21-gestiegen-a-a423bfad-44a4-4275-8c1b-5cfcb62cfa18",
+   "summary": "Fast 200 Häuser wurden vollständig zerstört, als es in einem serbischen Sprengstoffwerk zu einer Serie von Detonationen kam. Nun ist ein weiteres Opfer im Krankenhaus gestorben.",
+   "time": "2026-12-31T02:08:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "ausland",
+   "title": "Serbien: Zahl der Toten nach Explosionen in Sprengstoffwerk steigt auf 21",
+   "link": "https://www.zeit.de/politik/ausland/2026-12/sprengstofffabrik-prva-iskra-baric-explosion-serbien-gru",
+   "key": "https://www.zeit.de/politik/ausland/2026-12/sprengstofffabrik-prva-iskra-baric-explosion-serbien-gru",
+   "summary": "Nach der Explosionskatastrophe in Serbien ist ein weiteres Opfer gestorben. Sachverständige zählen fast 200 vollständig zerstörte Häuser.",
+   "time": "2026-12-31T01:30:12+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "ausland",
+   "title": "Brasilien: Keine Haftverkürzung für Ex-Präsident Jair Bolsonaro",
+   "link": "https://www.spiegel.de/ausland/brasilien-keine-haftverkuerzung-fuer-ex-praesident-jair-bolsonaro-a-d4500705-964b-4148-9197-a4d7eaeea78a#ref=rss",
+   "key": "https://www.spiegel.de/ausland/brasilien-keine-haftverkuerzung-fuer-ex-praesident-jair-bolsonaro-a-d4500705-964b-4148-9197-a4d7eaeea78a",
+   "summary": "Kein Rabatt für Jair Bolsonaro: Brasiliens Justiz bleibt bei der vollen Strafe für den Putschversuch im Jahr 2022. Der Ex-Präsident verbringt seine Haft aus gesundheitlichen Gründen im Hausarrest.",
+   "time": "2026-12-30T23:22:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "ausland",
+   "title": "Kuba: Verbleib von Regierungskritiker Manuel Cuesta Morúa unklar - Papst mahnt Dialog an",
+   "link": "https://www.spiegel.de/ausland/kuba-verbleib-von-regierungskritiker-manuel-cuesta-morua-unklar-papst-mahnt-dialog-an-a-8671c035-c4dc-419e-bd84-b48d9e73cec9#ref=rss",
+   "key": "https://www.spiegel.de/ausland/kuba-verbleib-von-regierungskritiker-manuel-cuesta-morua-unklar-papst-mahnt-dialog-an-a-8671c035-c4dc-419e-bd84-b48d9e73cec9",
+   "summary": "»Wir haben weder einen Lebensbeweis noch wissen wir, wo er sich aufhält«: Angehörige bangen um den kubanischen Regierungskritiker Manuel Cuesta Morúa. Derweil fordert Papst Leo einen konstruktiven Dialog zwischen den USA und Kuba.",
+   "time": "2026-12-30T22:09:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "ausland",
+   "title": "US-Angriff auf Kuba: Kubas Präsident ruft sein Volk zur Einheit auf",
+   "link": "https://www.zeit.de/politik/ausland/2026-12/kuba-usa-miguel-diaz-canel-marco-rubio-raul-guillermo-rodriguez-castro",
+   "key": "https://www.zeit.de/politik/ausland/2026-12/kuba-usa-miguel-diaz-canel-marco-rubio-raul-guillermo-rodriguez-castro",
+   "summary": "»Kein Angriff wird uns auseinanderbringen«: Miguel Díaz-Canel ruft dazu auf, dem US-Druck standzuhalten. Laut Kubas Außenministerium gibt es derzeit keine Verhandlungen.",
+   "time": "2026-12-30T21:36:48+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "ausland",
+   "title": "Kuba wird nicht »vor dem Imperium knien«, schwört der Präsident im Radio",
+   "link": "https://www.spiegel.de/ausland/kuba-wird-nicht-vor-dem-imperium-knien-schwoert-der-praesident-im-radio-a-c162db71-58fe-4e2e-898b-385c44c0ebfd#ref=rss",
+   "key": "https://www.spiegel.de/ausland/kuba-wird-nicht-vor-dem-imperium-knien-schwoert-der-praesident-im-radio-a-c162db71-58fe-4e2e-898b-385c44c0ebfd",
+   "summary": "Miguel Díaz-Canel attackiert die Trump-Regierung – und die kubanische Exilgemeinde in Miami um US-Außenminister Marco Rubio. Die bezeichnet er als »Mafia«.",
+   "time": "2026-12-30T21:35:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "ausland",
+   "title": "Putschversuch nach Wahlniederlage: Gericht in Brasilien lehnt Haftverkürzung für Jair Bolsonaro ab",
+   "link": "https://www.zeit.de/politik/ausland/2026-12/jair-bolsonaro-haftstrafe-putschversuch-alexandre-de-moraes",
+   "key": "https://www.zeit.de/politik/ausland/2026-12/jair-bolsonaro-haftstrafe-putschversuch-alexandre-de-moraes",
+   "summary": "Der brasilianische Ex-Präsident muss seine Haftstrafe in ganzer Länge absitzen. Das oberste Gericht Brasiliens weist die von seinen Anwälten geforderte Verkürzung zurück.",
+   "time": "2026-12-30T21:20:21+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "ausland",
+   "title": "Ukraine-Russland-Krieg: Große Teile von Kyjiw ohne Strom – Wolodymyr Selenskyj fordert US-Reaktion",
+   "link": "https://www.spiegel.de/ausland/ukraine-russland-krieg-grosse-teile-von-kyjiw-ohne-strom-wolodymyr-selenskyj-fordert-us-reaktion-a-64d64c55-ceb8-48f6-976c-aa79f0e9c84e#ref=rss",
+   "key": "https://www.spiegel.de/ausland/ukraine-russland-krieg-grosse-teile-von-kyjiw-ohne-strom-wolodymyr-selenskyj-fordert-us-reaktion-a-64d64c55-ceb8-48f6-976c-aa79f0e9c84e",
+   "summary": "Kurz vor einer zweitägigen Waffenruhe beklagt die Ukraine einen großflächigen Angriff Russlands. Viele Bürger der Hauptstadt sitzen im Dunkeln. Präsident Selenskyj richtet deutliche Worte an Donald Trump.",
+   "time": "2026-12-30T20:58:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "ausland",
+   "title": "Krieg gegen die Ukraine: Großteil Kyjiws nach Raketenangriffen ohne Strom",
+   "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+   "key": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+   "summary": "Wenige Stunden vor Beginn einer Waffenruhe sind weite Teile Kyjiws von der Stromversorgung abgeschnitten. Russland kündigt neue Verhandlungen im Januar an. Das Liveblog",
+   "time": "2026-12-30T20:03:34+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "spiegel",
+   "topic": "ausland",
+   "title": "Brandkatastrophe Crans-Montana: »Ich sehe wieder ein wenig Licht«",
+   "link": "https://www.spiegel.de/ausland/brandkatastrophe-crans-montana-ich-sehe-wieder-ein-wenig-licht-a-842a7c18-ab89-47a0-8df3-703c627e6ab6#ref=rss",
+   "key": "https://www.spiegel.de/ausland/brandkatastrophe-crans-montana-ich-sehe-wieder-ein-wenig-licht-a-842a7c18-ab89-47a0-8df3-703c627e6ab6",
+   "summary": "Fünfzig Prozent seiner Haut sind verbrannt. Leonardo überlebte die Brandkatastrophe von Crans-Montana nur knapp, 41 Menschen starben in der Silvesternacht. Im Video spricht er über seinen Weg zurück ins Leben.",
+   "time": "2026-12-30T19:59:00+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "ausland",
+   "title": "Krieg gegen die Ukraine: Russland und Ukraine setzen großen Gefangenenaustausch fort",
+   "link": "https://www.zeit.de/politik/ausland/2026-12/gefangenenaustausch-ukraine-russland-belarus-kriegsgefangene-gxe",
+   "key": "https://www.zeit.de/politik/ausland/2026-12/gefangenenaustausch-ukraine-russland-belarus-kriegsgefangene-gxe",
+   "summary": "Je 350 Ukrainer und Russen kehren in ihre jeweilige Heimat zurück. Die Freilassung von insgesamt 3.404 Gefangenen soll um weitere 1.000 Menschen ausgeweitet werden.",
+   "time": "2026-12-30T15:23:32+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  {
+   "paper": "zeit",
+   "topic": "ausland",
+   "title": "US-Angriff auf Kuba: »Eine unmittelbare Bedrohung sehe ich nicht«",
+   "link": "https://www.zeit.de/politik/ausland/2026-12/us-angriff-kuba-donald-trump-drohnen-militaer-fabian-hoffmann",
+   "key": "https://www.zeit.de/politik/ausland/2026-12/us-angriff-kuba-donald-trump-drohnen-militaer-fabian-hoffmann",
+   "summary": "Donald Trump rechtfertigt den Angriff auf Kuba mit dem Drohnenprogramm des Landes. Der Militärexperte Fabian Hoffmann erklärt, warum er die Gefahr für überschaubar hält.",
+   "time": "2026-12-30T12:38:15+00:00",
+   "title_zh": "",
+   "summary_zh": ""
+  }
+ ],
+ "status": [
+  {
+   "paper": "faz",
+   "topic": "top",
+   "url": "https://www.faz.net/rss/aktuell/",
+   "ok": false,
+   "info": "HTTPError: HTTP Error 302: Moved Temporarily"
+  },
+  {
+   "paper": "faz",
+   "topic": "politik",
+   "url": "https://www.faz.net/rss/aktuell/politik/inland/",
+   "ok": false,
+   "info": "HTTPError: HTTP Error 302: Moved Temporarily"
+  },
+  {
+   "paper": "faz",
+   "topic": "ausland",
+   "url": "https://www.faz.net/rss/aktuell/politik/ausland/",
+   "ok": false,
+   "info": "HTTPError: HTTP Error 302: Moved Temporarily"
+  },
+  {
+   "paper": "faz",
+   "topic": "wirtschaft",
+   "url": "https://www.faz.net/rss/aktuell/wirtschaft/",
+   "ok": false,
+   "info": "HTTPError: HTTP Error 302: Moved Temporarily"
+  },
+  {
+   "paper": "faz",
+   "topic": "kultur",
+   "url": "https://www.faz.net/rss/aktuell/feuilleton/",
+   "ok": false,
+   "info": "HTTPError: HTTP Error 302: Moved Temporarily"
+  },
+  {
+   "paper": "faz",
+   "topic": "wissen",
+   "url": "https://www.faz.net/rss/aktuell/wissen/",
+   "ok": false,
+   "info": "HTTPError: HTTP Error 302: Moved Temporarily"
+  },
+  {
+   "paper": "faz",
+   "topic": "gesellschaft",
+   "url": "https://www.faz.net/rss/aktuell/gesellschaft/",
+   "ok": false,
+   "info": "HTTPError: HTTP Error 302: Moved Temporarily"
+  },
+  {
+   "paper": "sz",
+   "topic": "top",
+   "url": "https://rss.sueddeutsche.de/rss/Topthemen",
+   "ok": true,
+   "info": "5 Artikel"
+  },
+  {
+   "paper": "sz",
+   "topic": "politik",
+   "url": "https://rss.sueddeutsche.de/rss/Politik",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "sz",
+   "topic": "wirtschaft",
+   "url": "https://rss.sueddeutsche.de/rss/Wirtschaft",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "sz",
+   "topic": "kultur",
+   "url": "https://rss.sueddeutsche.de/rss/Kultur",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "sz",
+   "topic": "wissen",
+   "url": "https://rss.sueddeutsche.de/rss/Wissen",
+   "ok": true,
+   "info": "2 Artikel"
+  },
+  {
+   "paper": "sz",
+   "topic": "wissen",
+   "url": "https://rss.sueddeutsche.de/rss/Bildung",
+   "ok": true,
+   "info": "0 Artikel"
+  },
+  {
+   "paper": "sz",
+   "topic": "gesellschaft",
+   "url": "https://rss.sueddeutsche.de/rss/Panorama",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "zeit",
+   "topic": "top",
+   "url": "https://newsfeed.zeit.de/index",
+   "ok": true,
+   "info": "5 Artikel"
+  },
+  {
+   "paper": "zeit",
+   "topic": "politik",
+   "url": "https://newsfeed.zeit.de/politik/deutschland/index",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "zeit",
+   "topic": "ausland",
+   "url": "https://newsfeed.zeit.de/politik/ausland/index",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "zeit",
+   "topic": "wirtschaft",
+   "url": "https://newsfeed.zeit.de/wirtschaft/index",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "zeit",
+   "topic": "kultur",
+   "url": "https://newsfeed.zeit.de/entdecken/index",
+   "ok": true,
+   "info": "3 Artikel"
+  },
+  {
+   "paper": "zeit",
+   "topic": "wissen",
+   "url": "https://newsfeed.zeit.de/gesundheit/index",
+   "ok": true,
+   "info": "1 Artikel"
+  },
+  {
+   "paper": "zeit",
+   "topic": "wissen",
+   "url": "https://newsfeed.zeit.de/arbeit/index",
+   "ok": true,
+   "info": "1 Artikel"
+  },
+  {
+   "paper": "zeit",
+   "topic": "gesellschaft",
+   "url": "https://newsfeed.zeit.de/gesellschaft/index",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "top",
+   "url": "https://www.spiegel.de/schlagzeilen/tops/index.rss",
+   "ok": true,
+   "info": "5 Artikel"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "politik",
+   "url": "https://www.spiegel.de/politik/deutschland/index.rss",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "ausland",
+   "url": "https://www.spiegel.de/ausland/index.rss",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wirtschaft",
+   "url": "https://www.spiegel.de/wirtschaft/index.rss",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "kultur",
+   "url": "https://www.spiegel.de/kultur/index.rss",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "wissen",
+   "url": "https://www.spiegel.de/wissenschaft/index.rss",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "spiegel",
+   "topic": "gesellschaft",
+   "url": "https://www.spiegel.de/panorama/index.rss",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "focus",
+   "topic": "top",
+   "url": "https://rss.focus.de/",
+   "ok": true,
+   "info": "5 Artikel"
+  },
+  {
+   "paper": "focus",
+   "topic": "politik",
+   "url": "https://rss.focus.de/politik/",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "focus",
+   "topic": "wirtschaft",
+   "url": "https://rss.focus.de/finanzen/",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "focus",
+   "topic": "kultur",
+   "url": "https://rss.focus.de/kultur/",
+   "ok": true,
+   "info": "6 Artikel"
+  },
+  {
+   "paper": "focus",
+   "topic": "wissen",
+   "url": "https://rss.focus.de/wissen/",
+   "ok": true,
+   "info": "4 Artikel"
+  },
+  {
+   "paper": "focus",
+   "topic": "gesellschaft",
+   "url": "https://rss.focus.de/panorama/",
+   "ok": true,
+   "info": "6 Artikel"
+  }
+ ]
+}
